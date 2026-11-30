@@ -1,5 +1,5 @@
 {
-  "brief_count": 29,
+  "brief_count": 30,
   "briefs": [
     {
       "brief_id": "DAILY-20261101",
@@ -1319,7 +1319,7 @@
       "release_summary_image": "releases/DAILY-20261129-121312-bbd009d3/2026/11/assets/2026-11-29_GIS-AI期刊每日摘要_第29组.png",
       "report": "2026/11/2026-11-29_GIS-AI期刊每日轮检简报_第29组.html",
       "scheduled_date": "2026-11-29",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 29 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇（Computational Statistics 2026-V41-I6 官方 19 篇 DOI 集合与已简报一致，不重印）；登记网络首发/在编/未来期 27 条，重复抑制 214 条；Health & Place 官方目录直连与 Playwright 均为 Cloudflare 403，保持旧基线 2026-V99，Crossref/RSS 新登记 10 条发现记录，不 claim；Applied Artificial Intelligence 官方 Current Issue 为 2026-V40-I1 且仍 Issue In Progress，官方 TOC 86 篇，新登记 7 条，不 claim；Computational Statistics 官方卷期表最新为 Issue 7 December 2026（17 篇），今日尚未到正式月份，新登记 10 条，不 claim；I8 官方页 404。",
       "summary_image": "2026/11/assets/2026-11-29_GIS-AI期刊每日摘要_第29组.png",
       "summary_image_sha256": "fd0dac27d763854e2405be45811c50693d1b5a02c8dfb387c4d017886a94bb05",
@@ -1337,6 +1337,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 29 组",
       "updated_at": "2026-11-29T12:21:58.177767+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261130",
+      "commit_id": "DAILY-20261130-120017-b0af0689",
+      "completed_run_date": "2026-11-30",
+      "counts": {
+        "changed_journals": 3,
+        "complete_issues": 1,
+        "degraded_sources": 2,
+        "formal_articles": 26,
+        "formal_assignments": 26,
+        "journals": 3,
+        "online_first_updates": 51
+      },
+      "format": "HTML",
+      "group_id": 30,
+      "html_sha256": "15abc6cdeb8d239cc5379bc3ac12135e56335e065cdaa2ddd9084fccc5f316d7",
+      "index_anchor": "brief-DAILY-20261130",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-11-30",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/11/2026-11-30_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC30%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261130-120017-b0af0689/2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
+      "release_summary_image": "releases/DAILY-20261130-120017-b0af0689/2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
+      "report": "2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
+      "scheduled_date": "2026-11-30",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 30 组共检查 3 种正式期刊；确认 1 个新完整期次、26 篇正式论文（含归期 26 篇），已见表期次差异复核 0 篇（Artificial Intelligence Review 2026-V59-I10 官方 25 篇题名集合与已简报完全一致，不重印）；登记网络首发/在编/未来期 51 条，重复抑制 252 条；新完整期为 Artificial Intelligence Review 2026-V59-I11（官方封面 November 2026，目录 26 篇且已有后续官方期 I12，全部为账本已有网络首发归期）；I12 官方封面 December 2026，今日未到正式月份，只登记不 claim；Spatial and Spatio-temporal Epidemiology 与 Computational Statistics & Data Analysis 官方目录直连与 Playwright 均为 Cloudflare 403，保持旧基线 2026-V57 / 2026-V217，Crossref/RSS 仅作发现，不 claim。",
+      "summary_image": "2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
+      "summary_image_sha256": "158ebea0b9f7bd38df40d0054f11bc44517bf984ce82e56d040850c50e84b8f3",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261130-G30",
+          "coverage_month": "2026-11",
+          "group": 30,
+          "scheduled_date": "2026-11-30",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261130-G30",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 30 组",
+      "updated_at": "2026-11-30T12:14:11.895829+08:00"
     }
   ],
   "level": "MONTH",
@@ -1429,6 +1472,9 @@
     ],
     "2026-11-29": [
       "ROUTINE-20261129-G29"
+    ],
+    "2026-11-30": [
+      "ROUTINE-20261130-G30"
     ]
   },
   "schema_version": "2.1",
@@ -1698,9 +1744,18 @@
       "logical_date": "2026-11-29",
       "report": "2026/11/2026-11-29_GIS-AI期刊每日轮检简报_第29组.html",
       "scheduled_date": "2026-11-29"
+    },
+    "ROUTINE-20261130-G30": {
+      "anchor": "brief-DAILY-20261130",
+      "brief_id": "DAILY-20261130",
+      "commit_id": "DAILY-20261130-120017-b0af0689",
+      "completed_run_date": "2026-11-30",
+      "logical_date": "2026-11-30",
+      "report": "2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
+      "scheduled_date": "2026-11-30"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-11-29",
+  "updated_date": "2026-11-30",
   "year": 2026
 }
