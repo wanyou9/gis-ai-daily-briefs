@@ -19,8 +19,9 @@ class PublishedIndexRegressionTests(unittest.TestCase):
         self.assertEqual(month['task_index'][task]['brief_id'], 'DAILY-20261003')
 
     def test_homepage_exposes_latest_report(self):
-        month = json.loads((ROOT / 'index/2026/10.json').read_text())
-        self.assertIn(month['briefs'][-1]['report'], (ROOT / 'index.html').read_text())
+        root = json.loads((ROOT / 'brief_index.json').read_text())
+        latest = max(root['recent_briefs'], key=lambda b: (b.get('logical_date') or '', b.get('brief_id') or ''))
+        self.assertIn(latest['report'], (ROOT / 'index.html').read_text())
 
     def test_year_archive_exposes_october(self):
         self.assertIn('href="10/index.html"', (ROOT / '2026/index.html').read_text())
