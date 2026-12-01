@@ -1362,7 +1362,7 @@
       "release_summary_image": "releases/DAILY-20261130-120017-b0af0689/2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
       "report": "2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
       "scheduled_date": "2026-11-30",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 30 组共检查 3 种正式期刊；确认 1 个新完整期次、26 篇正式论文（含归期 26 篇），已见表期次差异复核 0 篇（Artificial Intelligence Review 2026-V59-I10 官方 25 篇题名集合与已简报完全一致，不重印）；登记网络首发/在编/未来期 51 条，重复抑制 252 条；新完整期为 Artificial Intelligence Review 2026-V59-I11（官方封面 November 2026，目录 26 篇且已有后续官方期 I12，全部为账本已有网络首发归期）；I12 官方封面 December 2026，今日未到正式月份，只登记不 claim；Spatial and Spatio-temporal Epidemiology 与 Computational Statistics & Data Analysis 官方目录直连与 Playwright 均为 Cloudflare 403，保持旧基线 2026-V57 / 2026-V217，Crossref/RSS 仅作发现，不 claim。",
       "summary_image": "2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
       "summary_image_sha256": "158ebea0b9f7bd38df40d0054f11bc44517bf984ce82e56d040850c50e84b8f3",
@@ -1756,6 +1756,6 @@
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-11-30",
+  "updated_date": "2026-12-01",
   "year": 2026
 }

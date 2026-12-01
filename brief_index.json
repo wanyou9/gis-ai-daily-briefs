@@ -1,57 +1,7 @@
 {
-  "brief_count": 111,
+  "brief_count": 112,
   "level": "ROOT",
   "recent_briefs": [
-    {
-      "brief_id": "AUDIT-20261031",
-      "commit_id": "AUDIT-20261031-115508-614dc701",
-      "completed_run_date": "2026-10-31",
-      "counts": {
-        "changed_journals": 0,
-        "complete_issues": 0,
-        "completed_journals": 50,
-        "degraded_journals": 48,
-        "degraded_sources": 48,
-        "delta_review": 0,
-        "duplicate_suppressed": 0,
-        "failed_journals": 0,
-        "formal_articles": 0,
-        "formal_assignments": 0,
-        "journals": 98,
-        "online_first_updates": 0,
-        "tasks": 1
-      },
-      "format": "HTML",
-      "group_id": null,
-      "html_sha256": "3b8c1a21ed007dea30c9768b180262992130c68a22b6e030a29b104b9b7fd6c5",
-      "index_anchor": "brief-AUDIT-20261031",
-      "kind": "MONTH_END_31_AUDIT",
-      "logical_date": "2026-10-31",
-      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/10/2026-10-31_GIS-AI%E6%9C%9F%E5%88%8A%E6%9C%88%E6%9C%AB%E5%85%A8%E5%88%8A%E6%9B%B4%E6%96%B0%E5%AE%A1%E8%AE%A1%E7%AE%80%E6%8A%A5.html",
-      "release_report": "releases/AUDIT-20261031-115508-614dc701/2026/10/2026-10-31_GIS-AI期刊月末全刊更新审计简报.html",
-      "release_summary_image": "releases/AUDIT-20261031-115508-614dc701/2026/10/assets/2026-10-31_GIS-AI期刊月末全刊更新审计摘要.png",
-      "report": "2026/10/2026-10-31_GIS-AI期刊月末全刊更新审计简报.html",
-      "scheduled_date": "2026-10-31",
-      "status": "PUBLISHED",
-      "summary": "北京时间 2026-10-31 MONTH_END_31_AUDIT：冻结 98 刊两遍审计；50 刊官方页面可达，48 刊有证据降级；未越界确认新完整期次/正式论文/网络首发（均为 0）；失败 0。",
-      "summary_image": "2026/10/assets/2026-10-31_GIS-AI期刊月末全刊更新审计摘要.png",
-      "summary_image_sha256": "f93beb5b27110e0f684d7c7d090a0c03ca3bcb01b59ea2221559464768e6abe1",
-      "task_type": "MONTH_END_31_AUDIT",
-      "tasks": [
-        {
-          "anchor": "task-AUDIT-20261031-ALL",
-          "coverage_month": "2026-10",
-          "group": null,
-          "group_id": null,
-          "scheduled_date": "2026-10-31",
-          "status": "COMPLETED",
-          "task_id": "AUDIT-20261031-ALL",
-          "task_type": "MONTH_END_31_AUDIT"
-        }
-      ],
-      "title": "GIS-AI 期刊月末全刊更新审计简报",
-      "updated_at": "2026-10-31T12:14:03.390649+08:00"
-    },
     {
       "brief_id": "DAILY-20261101",
       "commit_id": "DAILY-20261101-120853-003bfc7b",
@@ -1413,7 +1363,7 @@
       "release_summary_image": "releases/DAILY-20261130-120017-b0af0689/2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
       "report": "2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
       "scheduled_date": "2026-11-30",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 30 组共检查 3 种正式期刊；确认 1 个新完整期次、26 篇正式论文（含归期 26 篇），已见表期次差异复核 0 篇（Artificial Intelligence Review 2026-V59-I10 官方 25 篇题名集合与已简报完全一致，不重印）；登记网络首发/在编/未来期 51 条，重复抑制 252 条；新完整期为 Artificial Intelligence Review 2026-V59-I11（官方封面 November 2026，目录 26 篇且已有后续官方期 I12，全部为账本已有网络首发归期）；I12 官方封面 December 2026，今日未到正式月份，只登记不 claim；Spatial and Spatio-temporal Epidemiology 与 Computational Statistics & Data Analysis 官方目录直连与 Playwright 均为 Cloudflare 403，保持旧基线 2026-V57 / 2026-V217，Crossref/RSS 仅作发现，不 claim。",
       "summary_image": "2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
       "summary_image_sha256": "158ebea0b9f7bd38df40d0054f11bc44517bf984ce82e56d040850c50e84b8f3",
@@ -1431,6 +1381,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 30 组",
       "updated_at": "2026-11-30T12:14:11.895829+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261201",
+      "commit_id": "DAILY-20261201-120011-8f9bc2e4",
+      "completed_run_date": "2026-12-01",
+      "counts": {
+        "changed_journals": 4,
+        "complete_issues": 5,
+        "degraded_sources": 0,
+        "formal_articles": 127,
+        "formal_assignments": 75,
+        "journals": 4,
+        "online_first_updates": 10
+      },
+      "format": "HTML",
+      "group_id": 1,
+      "html_sha256": "8cba419ec728cf96e9df4babe4adcdeb4becb23d5be1e8a672c94a5f6e4c2409",
+      "index_anchor": "brief-DAILY-20261201",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-01",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-01_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC1%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261201-120011-8f9bc2e4/2026/12/2026-12-01_GIS-AI期刊每日轮检简报_第1组.html",
+      "release_summary_image": "releases/DAILY-20261201-120011-8f9bc2e4/2026/12/assets/2026-12-01_GIS-AI期刊每日摘要_第1组.png",
+      "report": "2026/12/2026-12-01_GIS-AI期刊每日轮检简报_第1组.html",
+      "scheduled_date": "2026-12-01",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 1 组共检查 4 种正式期刊；确认 5 个新完整期次、127 篇正式论文（含归期 75 篇），已见表期次差异复核 0 篇（地球信息科学学报 2026-V28-I10 官方 21 篇 DOI 集合与已简报完全一致，不重印）；登记网络首发/在编/未关闭年卷新条目 10 条，重复抑制 70 条；新完整期为地球信息科学学报 2026-V28-I11（刊出日期 2026-11-25，官方当期与 I11 目录一致，22 篇）、Computational Intelligence 2026-V42-I5（封面 October 2026，14 篇，已有后续正式期 I6）与 2026-V42-I6（封面 December 2026，已到正式月份且为官方 current，8 篇含 1 篇撤稿）、Statistics in Medicine 2026-V45-I23-24（封面 October 2026，42 篇，已有后续正式期 I25-27）与 2026-V45-I25-27（封面 November 2026，41 篇，官方 current，I28-30 不存在）；International Journal of Health Geographics 开放年卷 2026-V25-I1 官方封面 December 2026、目录 55 篇，但 Online first 仍有 25 篇未归期且尚无 Volume 26，年卷未关闭，不 claim。",
+      "summary_image": "2026/12/assets/2026-12-01_GIS-AI期刊每日摘要_第1组.png",
+      "summary_image_sha256": "3016fbf75092521ecc582b6ff952ecef5636d8d22e0dd14a0a31a4d468ac811d",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261201-G01",
+          "coverage_month": "2026-12",
+          "group": 1,
+          "scheduled_date": "2026-12-01",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261201-G01",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 1 组",
+      "updated_at": "2026-12-01T12:23:34.636249+08:00"
     }
   ],
   "retention": {
@@ -1449,13 +1442,13 @@
     "title": "GIS-AI 期刊每日轮检简报"
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-11-30",
+  "updated_date": "2026-12-01",
   "years": [
     {
-      "brief_count": 111,
+      "brief_count": 112,
       "index": "2026/index.html",
       "manifest": "index/2026.json",
-      "month_count": 5,
+      "month_count": 6,
       "year": 2026
     }
   ]
