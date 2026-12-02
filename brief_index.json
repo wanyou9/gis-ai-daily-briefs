@@ -1406,7 +1406,7 @@
       "release_summary_image": "releases/DAILY-20261202-115756-eec7124e/2026/12/assets/2026-12-02_GIS-AI期刊每日摘要_第2组.png",
       "report": "2026/12/2026-12-02_GIS-AI期刊每日轮检简报_第2组.html",
       "scheduled_date": "2026-12-02",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 2 组共检查 4 种正式期刊；确认 2 个新完整期次、2 篇正式论文（含归期 0 篇），已见表期次差异复核 4 篇（Annals of GIS 2026-V32-I3 官方当期仍为第 32 卷第 3 期、目录 9 篇，与 2026-10-02 已简报 11 篇集合不一致：官方新增 1 篇、3 篇已简报条目现仅出现在 Latest Articles 且无卷期；只输出差异并链原简报，不重印整期）；登记网络首发/在编新条目 4 条，重复抑制 11 条；新完整期为 JSS 2026-V117-I7 与 I8（各 1 篇，官方单文即一期）；测绘学报官方新平台连接关闭，镜像页仅为导航壳，保持基线 2026-V55-I6，结果 DEGRADED；IEEE Intelligent Systems 官方当期仍为 2026 年第 41 卷第 5 期（9–10 月）已见表不重印，第 6 期官方目录不存在，不 claim。",
       "summary_image": "2026/12/assets/2026-12-02_GIS-AI期刊每日摘要_第2组.png",
       "summary_image_sha256": "aa45f74b79660558f75577c9384eb6b4dd9372171d8af2208ee5ec037c5c8fdf",
