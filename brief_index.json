@@ -1,50 +1,7 @@
 {
-  "brief_count": 113,
+  "brief_count": 114,
   "level": "ROOT",
   "recent_briefs": [
-    {
-      "brief_id": "DAILY-20261102",
-      "commit_id": "DAILY-20261102-115627-facbdf2d",
-      "completed_run_date": "2026-11-02",
-      "counts": {
-        "changed_journals": 4,
-        "complete_issues": 2,
-        "degraded_sources": 1,
-        "formal_articles": 13,
-        "formal_assignments": 5,
-        "journals": 4,
-        "online_first_updates": 12
-      },
-      "format": "HTML",
-      "group_id": 2,
-      "html_sha256": "617362c2811bdb05f975f21eff42d6e621d43466d6c0223bf40f65ff5311b309",
-      "index_anchor": "brief-DAILY-20261102",
-      "kind": "DAILY_ROTATION",
-      "logical_date": "2026-11-02",
-      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/11/2026-11-02_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC2%E7%BB%84.html",
-      "release_report": "releases/DAILY-20261102-115627-facbdf2d/2026/11/2026-11-02_GIS-AI期刊每日轮检简报_第2组.html",
-      "release_summary_image": "releases/DAILY-20261102-115627-facbdf2d/2026/11/assets/2026-11-02_GIS-AI期刊每日摘要_第2组.png",
-      "report": "2026/11/2026-11-02_GIS-AI期刊每日轮检简报_第2组.html",
-      "scheduled_date": "2026-11-02",
-      "status": "PUBLISHED",
-      "summary": "第 2 组共检查 4 种正式期刊；确认 2 个新完整期次、13 篇正式期次论文、5 篇既有网络优先记录正式归期，以及 12 条网络优先/Latest Articles/Early Access 发现。IEEE Intelligent Systems CSDL 官方 TOC claim 2026-V41-I5（2026/05 Sep–Oct Current）；Journal of Statistical Software 官方 Vol.117 claim 2026-V117-I6（单文一期）；Annals of GIS 最新完整期仍为已 BRIEFED 的 V32-I3，Latest Articles 仅登记；测绘学报因 Sinomaps/CNKI 连接关闭且 rhhz 壳页无 TOC 降级，基线 2026-V55-I6 保持。其中 1 种期刊因官方源阻断降级完成。",
-      "summary_image": "2026/11/assets/2026-11-02_GIS-AI期刊每日摘要_第2组.png",
-      "summary_image_sha256": "f7e4d91a848b67887a2a3021333536b98df5e0644f90632214acb209b0e1c608",
-      "task_type": "ROUTINE",
-      "tasks": [
-        {
-          "anchor": "task-ROUTINE-20261102-G02",
-          "coverage_month": "2026-11",
-          "group": 2,
-          "scheduled_date": "2026-11-02",
-          "status": "COMPLETED",
-          "task_id": "ROUTINE-20261102-G02",
-          "task_type": "ROUTINE"
-        }
-      ],
-      "title": "GIS-AI 期刊每日轮检简报 · 第 2 组",
-      "updated_at": "2026-11-02T12:12:20.851345+08:00"
-    },
     {
       "brief_id": "DAILY-20261103",
       "commit_id": "DAILY-20261103-115008-fe3d4e5d",
@@ -1424,6 +1381,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 2 组",
       "updated_at": "2026-12-02T12:10:09.895109+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261203",
+      "commit_id": "DAILY-20261203-115909-0ab0017d",
+      "completed_run_date": "2026-12-03",
+      "counts": {
+        "changed_journals": 4,
+        "complete_issues": 1,
+        "degraded_sources": 2,
+        "formal_articles": 20,
+        "formal_assignments": 17,
+        "journals": 4,
+        "online_first_updates": 194
+      },
+      "format": "HTML",
+      "group_id": 3,
+      "html_sha256": "e8ba5e102dee0af0260a66df6ebd6a168b9b60a54f75e96143a11bc28bbfe1e4",
+      "index_anchor": "brief-DAILY-20261203",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-03",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-03_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC3%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261203-115909-0ab0017d/2026/12/2026-12-03_GIS-AI期刊每日轮检简报_第3组.html",
+      "release_summary_image": "releases/DAILY-20261203-115909-0ab0017d/2026/12/assets/2026-12-03_GIS-AI期刊每日摘要_第3组.png",
+      "report": "2026/12/2026-12-03_GIS-AI期刊每日轮检简报_第3组.html",
+      "scheduled_date": "2026-12-03",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 3 组共检查 4 种正式期刊；确认 1 个新完整期次、20 篇正式论文（含归期 17 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 194 条，重复抑制 362 条；新完整期为武汉大学学报（信息科学版）2026-V51-I12（官方当期与 /cn/article/2026/12 目录 20 篇学术论文，页码 2517–2739，其中归期 17 篇、新登记 3 篇；总目录为非学术条目未计入）；IEEE Computational Intelligence Magazine 官方 Current Issue 仍为 Volume 21 Issue 4 • Nov.-2026，gate=ALREADY_BRIEFED，不重印；Applied Geography 与 Environmental Modelling & Software 因 ScienceDirect 官方 Issues/卷页/AIP 直连与 Playwright 均为 Cloudflare 403 降级，已见表 2026-V192 与 2026-V202 保持，候选 2026-V193 与 2026-V203 不 claim。其中 2 种期刊因官方源阻断降级完成。",
+      "summary_image": "2026/12/assets/2026-12-03_GIS-AI期刊每日摘要_第3组.png",
+      "summary_image_sha256": "a8f21124be4147054d4afdff9033072b7c13110e320ce74dd756f88ab79e7071",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261203-G03",
+          "coverage_month": "2026-12",
+          "group": 3,
+          "scheduled_date": "2026-12-03",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261203-G03",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 3 组",
+      "updated_at": "2026-12-03T12:15:04.042017+08:00"
     }
   ],
   "retention": {
@@ -1442,10 +1442,10 @@
     "title": "GIS-AI 期刊每日轮检简报"
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-02",
+  "updated_date": "2026-12-03",
   "years": [
     {
-      "brief_count": 113,
+      "brief_count": 114,
       "index": "2026/index.html",
       "manifest": "index/2026.json",
       "month_count": 6,
