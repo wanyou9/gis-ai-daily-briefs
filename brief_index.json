@@ -1388,7 +1388,7 @@
       "release_summary_image": "releases/DAILY-20261206-115840-bb8c4568/2026/12/assets/2026-12-06_GIS-AI期刊每日摘要_第6组.png",
       "report": "2026/12/2026-12-06_GIS-AI期刊每日轮检简报_第6组.html",
       "scheduled_date": "2026-12-06",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 6 组共检查 4 种正式期刊；确认 4 个新完整期次、103 篇正式论文（含归期 63 篇），已见表期次差异复核 1 篇；登记网络首发/在编新条目 30 条，重复抑制 0 条。新完整期为遥感学报 claim 2026-V30-I11（24 篇，归期 2 篇）；Journal of Geovisualization and Spatial Analysis claim 2026-V10-I2（24 篇，归期 24 篇）；Journal of Intelligent Information Systems claim 2026-V64-I6（28 篇，归期 28 篇）；Nature Geoscience claim 2026-V19-I12（27 篇，归期 9 篇）。差异复核 1 条见正文。无期刊级扫描失败。",
       "summary_image": "2026/12/assets/2026-12-06_GIS-AI期刊每日摘要_第6组.png",
       "summary_image_sha256": "7ef0c9801ce9664d63b3d7b55c56710be6890f7253162fdd3684e6323c206fd1",
