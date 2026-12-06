@@ -1,5 +1,5 @@
 {
-  "brief_count": 5,
+  "brief_count": 6,
   "briefs": [
     {
       "brief_id": "DAILY-20261201",
@@ -197,7 +197,7 @@
       "release_summary_image": "releases/DAILY-20261205-120924-5407fc48/2026/12/assets/2026-12-05_GIS-AI期刊每日摘要_第5组.png",
       "report": "2026/12/2026-12-05_GIS-AI期刊每日轮检简报_第5组.html",
       "scheduled_date": "2026-12-05",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 5 组共检查 4 种正式期刊；确认 2 个新完整期次、18 篇正式论文（含归期 16 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 13 条，重复抑制 24 条；新完整期为 Journal of Geographical Systems 2026-V28-I4（官方 Volumes & Issues 与首页 Latest issue 指向 October 2026 专刊 The Regional Aspects of Biodiversity，官方 8 articles in this issue，解析 8 篇，归期 6 篇）以及 Geosciences Journal 2026-V30-I6（官方首页 Latest issue 为 December 2026，官方 10 articles in this issue，解析 10 篇且与 I5 规模相同，目录自 2026-11-05 起保持 10 篇，全部为归期）。New Generation Computing 已见表 2026-V44-I4 保持，候选 V45-I1 官方标注 February 2027，属未来期不 claim，仅登记在编条目。测绘通报因官方站与镜像不可达、rhhz 仅导航壳而降级，基线 2026-I6 保持。其中 1 种期刊因官方源阻断降级完成。",
       "summary_image": "2026/12/assets/2026-12-05_GIS-AI期刊每日摘要_第5组.png",
       "summary_image_sha256": "d210f8fd5e7fdb00dfd898159290c2fa44a4e21a54ec28ee2e33f4f21de7bd8f",
@@ -215,6 +215,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 5 组",
       "updated_at": "2026-12-05T12:16:06.392341+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261206",
+      "commit_id": "DAILY-20261206-115840-bb8c4568",
+      "completed_run_date": "2026-12-06",
+      "counts": {
+        "changed_journals": 4,
+        "complete_issues": 4,
+        "degraded_sources": 0,
+        "formal_articles": 103,
+        "formal_assignments": 63,
+        "journals": 4,
+        "online_first_updates": 30
+      },
+      "format": "HTML",
+      "group_id": 6,
+      "html_sha256": "02b26b8c678ba725cd7ef49bf52c1dfe2f4fc2166793190b0daa02aa13a0a342",
+      "index_anchor": "brief-DAILY-20261206",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-06",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-06_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC6%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261206-115840-bb8c4568/2026/12/2026-12-06_GIS-AI期刊每日轮检简报_第6组.html",
+      "release_summary_image": "releases/DAILY-20261206-115840-bb8c4568/2026/12/assets/2026-12-06_GIS-AI期刊每日摘要_第6组.png",
+      "report": "2026/12/2026-12-06_GIS-AI期刊每日轮检简报_第6组.html",
+      "scheduled_date": "2026-12-06",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 6 组共检查 4 种正式期刊；确认 4 个新完整期次、103 篇正式论文（含归期 63 篇），已见表期次差异复核 1 篇；登记网络首发/在编新条目 30 条，重复抑制 0 条。新完整期为遥感学报 claim 2026-V30-I11（24 篇，归期 2 篇）；Journal of Geovisualization and Spatial Analysis claim 2026-V10-I2（24 篇，归期 24 篇）；Journal of Intelligent Information Systems claim 2026-V64-I6（28 篇，归期 28 篇）；Nature Geoscience claim 2026-V19-I12（27 篇，归期 9 篇）。差异复核 1 条见正文。无期刊级扫描失败。",
+      "summary_image": "2026/12/assets/2026-12-06_GIS-AI期刊每日摘要_第6组.png",
+      "summary_image_sha256": "7ef0c9801ce9664d63b3d7b55c56710be6890f7253162fdd3684e6323c206fd1",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261206-G06",
+          "coverage_month": "2026-12",
+          "group": 6,
+          "scheduled_date": "2026-12-06",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261206-G06",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 6 组",
+      "updated_at": "2026-12-06T12:21:35.627480+08:00"
     }
   ],
   "level": "MONTH",
@@ -235,6 +278,9 @@
     ],
     "2026-12-05": [
       "ROUTINE-20261205-G05"
+    ],
+    "2026-12-06": [
+      "ROUTINE-20261206-G06"
     ]
   },
   "schema_version": "2.1",
@@ -283,9 +329,18 @@
       "logical_date": "2026-12-05",
       "report": "2026/12/2026-12-05_GIS-AI期刊每日轮检简报_第5组.html",
       "scheduled_date": "2026-12-05"
+    },
+    "ROUTINE-20261206-G06": {
+      "anchor": "brief-DAILY-20261206",
+      "brief_id": "DAILY-20261206",
+      "commit_id": "DAILY-20261206-115840-bb8c4568",
+      "completed_run_date": "2026-12-06",
+      "logical_date": "2026-12-06",
+      "report": "2026/12/2026-12-06_GIS-AI期刊每日轮检简报_第6组.html",
+      "scheduled_date": "2026-12-06"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-05",
+  "updated_date": "2026-12-06",
   "year": 2026
 }

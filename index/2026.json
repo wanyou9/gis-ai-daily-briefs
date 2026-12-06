@@ -1,5 +1,5 @@
 {
-  "brief_count": 116,
+  "brief_count": 117,
   "level": "YEAR",
   "months": [
     {
@@ -43,7 +43,7 @@
       "status": "READY"
     },
     {
-      "brief_count": 5,
+      "brief_count": 6,
       "index": "2026/12/index.html",
       "manifest": "index/2026/12.json",
       "month": "12",
@@ -53,6 +53,6 @@
   ],
   "schema_version": "2.1",
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-05",
+  "updated_date": "2026-12-06",
   "year": 2026
 }
