@@ -1370,7 +1370,7 @@
       "release_summary_image": "releases/DAILY-20261207-115512-1b8d4d33/2026/12/assets/2026-12-07_GIS-AI期刊每日摘要_第7组.png",
       "report": "2026/12/2026-12-07_GIS-AI期刊每日轮检简报_第7组.html",
       "scheduled_date": "2026-12-07",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 7 组共检查 4 种正式期刊；确认 2 个新完整期次、51 篇正式论文（含归期 8 篇），已见表期次差异复核 15 篇；登记网络首发/在编新条目 210 条，重复抑制 183 条。新完整期为地理学报 claim 2026-V81-I11（21 篇，归期 0 篇）；Science China Information Sciences claim 2026-V69-I12（30 篇，归期 8 篇）。Spatial Statistics 已见表 基线 保持；Knowledge-Based Systems 已见表 基线 保持。差异复核 15 条见正文。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-07_GIS-AI期刊每日摘要_第7组.png",
       "summary_image_sha256": "2e8690933ec009a73f82a1415cf91b2120ebc762af4b6aa759c8a01f4f964e16",
