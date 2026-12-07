@@ -70,8 +70,15 @@ class ValidationTests(unittest.TestCase):
         self.rejects('2026/index.html')
 
     def test_rejects_stale_homepage(self):
+        import re
         path = self.root / 'index.html'
-        path.write_text(path.read_text().replace('2026/11/2026-11-06_', '2026/11/2026-11-05_'))
+        text = path.read_text()
+        match = re.search(r'href="(20\d{2}/\d{2}/20\d{2}-\d{2}-\d{2}_GIS-AI[^"]+)"', text)
+        self.assertIsNotNone(match, 'homepage should contain a daily report href')
+        original = match.group(1)
+        stale = re.sub(r'20\d{2}-\d{2}-\d{2}', '2020-01-01', original, count=1)
+        self.assertNotEqual(original, stale)
+        path.write_text(text.replace(original, stale, 1))
         self.rejects('index.html')
 
     def test_rejects_missing_report(self):
