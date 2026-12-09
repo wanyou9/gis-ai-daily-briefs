@@ -369,7 +369,7 @@
       "release_summary_image": "releases/DAILY-20261209-115319-1564b360/2026/12/assets/2026-12-09_GIS-AI期刊每日摘要_第9组.png",
       "report": "2026/12/2026-12-09_GIS-AI期刊每日轮检简报_第9组.html",
       "scheduled_date": "2026-12-09",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 9 组共检查 3 种正式期刊；确认 2 个新完整期次、94 篇正式论文（含归期 30 篇），已见表期次差异复核 1 篇；登记网络首发/在编新条目 111 条，重复抑制 7 条。新完整期为Earth Science Informatics claim 2026-V19-I12（45 篇，归期 29 篇）；IEEE Transactions on Knowledge and Data Engineering claim 2026-V38-I12（49 篇，归期 1 篇）。地理科学 已见表 2026-V46-I9 保持。差异复核 1 条见正文。其中 1 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-09_GIS-AI期刊每日摘要_第9组.png",
       "summary_image_sha256": "02b18f954d802cc1c11fd48c1ed8a93df699721fb41474e3e78db5edd40abd7b",
