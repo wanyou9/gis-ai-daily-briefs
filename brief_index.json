@@ -1352,7 +1352,7 @@
       "release_summary_image": "releases/DAILY-20261210-115543-dc2934b1/2026/12/assets/2026-12-10_GIS-AI期刊每日摘要_第10组.png",
       "report": "2026/12/2026-12-10_GIS-AI期刊每日轮检简报_第10组.html",
       "scheduled_date": "2026-12-10",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 10 组共检查 3 种正式期刊；确认 1 个新完整期次、17 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 15 条，重复抑制 177 条。新完整期为地理科学进展 claim 2026-V45-I11（17 篇，归期 0 篇）。Geocarto International 已见表 2025-V40-I1 保持；ACM Transactions on Knowledge Discovery from Data 已见表 2026-V20-I5 保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-10_GIS-AI期刊每日摘要_第10组.png",
       "summary_image_sha256": "28525972c0520a742180334ff4704c13ab1643a70a1bacc41462609cf5c7ade1",
