@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-10 · 第 10 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 10 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 10 组</h1>
+<p class="lead">第 10 组共检查 3 种正式期刊；确认 1 个新完整期次、17 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 15 条，重复抑制 177 条。新完整期为地理科学进展 claim 2026-V45-I11（17 篇，归期 0 篇）。Geocarto International 已见表 2025-V40-I1 保持；ACM Transactions on Knowledge Discovery from Data 已见表 2026-V20-I5 保持。其中 2 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2026-12-10（北京时间）· 实际完成 2026-12-10 12:15 CST · 任务类型 ROUTINE · 第 10 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>1</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>17</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>15</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-09_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC9%E7%BB%84.html">上一篇：2026-12-09 第 9 组</a> · 下一篇计划：2026-12-11 第 11 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">新期次</span> <strong>地理科学进展</strong> — claim 2026-V45-I11，正式论文 17 篇（归期 0）。官方 Current 目录为 2026年45卷第11期（刊出日期 2026-11-28），多遍解析学术论文数 [17, 17, 17]（目录 18 条含书评 1 条），今日 claim 2026-V45-I11（正式论文 17 篇，归期 0 篇）。已简报 2026-V45-I10 官方 TOC 解析 15 篇，账本期次成员 15 条，差异复核 0 条（gate-issue=DELTA_REVIEW 核查时间 2026-12-10 12:15 CST。 <span class="evidence"><a href="https://www.progressingeography.com/CN/current" rel="noopener noreferrer">官方目录</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 一级证据</small></span> <span class="evidence"><a href="https://www.progressingeography.com/CN/Y2026/V45/I11" rel="noopener noreferrer">官方期次目录</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Geocarto International</strong> — T&amp;F 官方 Current（/toc/tgei20/current）、Vol 41 No 1、AXA、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 Cloudflare 挑战页（Just a moment...），无法取得官方目录页眉或「Issue In Progress」标注，因此不能确认 2026-V41-I1 是否已关闭，不作完 核查时间 2026-12-10 12:15 CST。 <span class="evidence"><a href="https://www.tandfonline.com/toc/tgei20/current" rel="noopener noreferrer">官方目录</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>ACM Transactions on Knowledge Discovery from Data</strong> — ACM DL 官方 TOC（/toc/tkdd/2026/20/5）、Just Accepted（/toc/tkdd/0/ja）、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 Cloudflare 挑战页（Just a moment...），无法取得官方完整目录，不得 claim V20-I6 及更新期（gate-issue 2026- 核查时间 2026-12-10 12:15 CST。 <span class="evidence"><a href="https://dl.acm.org/journal/tkdd" rel="noopener noreferrer">官方目录</a><small>dl.acm.org · 2026-12-10 12:15 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-010<br><strong>地理科学进展</strong></td><td>claim 2026-V45-I11（17 篇，归期 0）</td><td>1</td><td>17</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK_RSS_DEGRADED</code></td><td>COMPLETED</td></tr><tr><td>REG-040<br><strong>Geocarto International</strong></td><td>T&amp;F 官方 Current（/toc/tgei20/current）、Vol 41 No 1、AXA、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 Cloudflare 挑战页</td><td>0</td><td>0</td><td>0</td><td>0</td><td>15</td><td><code>OFFICIAL_403_CLOUDFLARE_RSS_OK</code></td><td>DEGRADED</td></tr><tr><td>REG-070<br><strong>ACM Transactions on Knowledge Discovery from Data</strong></td><td>ACM DL 官方 TOC（/toc/tkdd/2026/20/5）、Just Accepted（/toc/tkdd/0/ja）、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 C</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_CF_CHALLENGE</code></td><td>DEGRADED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="formal-reg-010-v45-i11"><h3>地理科学进展 · 2026-V45-I11 · 正式 17 篇</h3>
+<p>官方 Current（https://www.progressingeography.com/CN/current）页眉为 2026年, 45卷, 第11期，刊出日期 2026-11-28（不晚于扫描日 2026-12-10）；官方过刊目录最新列入 No. 11，I12 官方页为站点 HTTP404；多遍解析（curl×2 + Playwright）学术论文 [(&#x27;pass1/curl&#x27;, 17), (&#x27;pass1/playwright&#x27;, 17), (&#x27;pass2/curl&#x27;, 17)] 稳定；目录共 18 条，其中 1 条为「书评」栏目（无 DOI、无摘要），按既往期次口径不计入学术论文。gate-issue=NEW_ISSUE。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-010-V45-I11-001">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>美丽城市建设的理论基础及其研究进展与方向</h3>
+<p>方创琳; 赵鸿潇; 鲍超; 马海涛; 刘海猛</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.001</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.001" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.001" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>美丽城市建设的理论基础及其研究进展与方向</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.001 · 摘要来源：已核验来源</p><p class="abstract-body">美丽城市是从降碳、减污、扩绿、增长4个维度所形成的城市生态环境高水平保护、自然资源高效率利用、经济社会高质量发展、人与自然和谐共处的城市可持续发展新范式，是一种既富又美的可持续高韧性城市，是美丽中国建设之鼎。以人地耦合共生论为理论基础，以常美常富为奋斗目标，以城市更新为重要实践手段。国内外美丽城市研究在概念内涵认知、监测评估体系确立和多样化建设路径等方面取得了阶段性进展，但总体尚处在初级研究阶段。美丽城市建设的概念与内涵正在逐步深化、监测评估体系逐步确立、建设路径日趋多样，但还缺乏美丽城市建设的差异化指标体系与标准体系，绿色低碳发展标准引领不足。未来应重点开展美丽城市建设的差异化指标体系与智能跟踪评估的研究，核算美丽城市建设的生态安全阈值并进行智能协同调控，研发美丽城市建设的智能决策支持系统与绿色发展集成模式，协调好美丽城市建设中的“更美”与“更新”关系，以美丽城市为鼎推进美丽中国建设。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.001" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-002">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>美丽城市群不同类型城市的绿色低碳发展模式研究</h3>
+<p>马海涛; 刘宇轩</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.002</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.002" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.002" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>美丽城市群不同类型城市的绿色低碳发展模式研究</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.002 · 摘要来源：已核验来源</p><p class="abstract-body">美丽城市群是推进美丽中国建设的重要空间载体，而分类探索绿色低碳发展模式是美丽城市群建设的科学途径。以京津冀城市群为案例，论文运用熵权法与系统聚类方法识别出高质低碳引领型、均衡转型示范型、工业重载承压型与生态涵养屏障型4类城市，构建扩展STIRPAT (stochastic impacts by regression on population, affluence, and technology)模型解析各类城市碳排放的异质性驱动机制，并结合5类情景对2026—2035年碳排放趋势进行系统预测，深入探讨不同类型城市的绿色低碳发展模式。研究发现：① 区域绿色低碳发展呈现显著的结构性类型分化，“极核引领、屏障环绕、中部交错”的空间格局根植于资源禀赋差异与功能分工逻辑。② 各类城市碳排放驱动机制存在根本差异，引领型城市经济增长与碳排放的脱钩程度相对较高；承压型城市人口规模扩张对碳排放具有较强的正向锁定效应。③ 情景模拟揭示了不同发展路径的边界条件，引领型城市在经济优先情景下可于2026年前后达到碳排放峰值；示范型城市在常规情景下碳排放总体呈现平台期特征；承压型城市的情景间分化表明产业结构升级对其未来碳排放路径具有关键影响；屏障型城市对规模扩张的较高环境敏感性反映了生态阈值效应的现实约束。研究认为，可将京津冀美丽城市群的绿色低碳发展模式提炼成4类差异化模式，即“零碳创新引领”“协同稳健转型”“存量脱碳升级”“绿色价值实现”，以期为分类施策推进美丽城市群建设提供研究支撑。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.002" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-003">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>国家绿色发展示范区建设历程与监测评估指标体系研究——以北京城市副中心为例</h3>
+<p>李伟峰; 郝思嘉; 荣月静; 王国玉; 袁瑞; 周伟奇</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.003</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.003" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.003" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>国家绿色发展示范区建设历程与监测评估指标体系研究——以北京城市副中心为例</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.003 · 摘要来源：已核验来源</p><p class="abstract-body">北京城市副中心建设国家绿色发展示范区，是首都功能疏解、京津冀协同发展与城市绿色低碳转型多重战略耦合推进的重要实践。随着示范区建设持续推进，副中心绿色发展评价亟需从以建设目标落实和阶段性成效判断为主，转向兼顾动态监测、标准支撑、风险预警和协同治理的综合评估。现有指标体系以“绿色生产—绿色生活—绿色生态”为基本框架，为目标管理和成效评价提供了重要依据，但对气候适应、城市运行安全、跨区域生态环境共治及绿色制度创新等内容刻画不足，难以充分支撑示范区中长期评估和经验推广。论文在梳理国内外绿色发展实践与评价经验的基础上，结合北京城市副中心建设进程、下一阶段规划实施需求和绿色发展标准体系建设方向，提出以“绿色生产—绿色生活—绿色生态”为主体，以“安全韧性”和“协同共治”为支撑的“3+2”监测评估指标体系。其中，“三绿”维度与现有政策指标体系保持衔接，承担基础监测和成效评价功能；“安全韧性”和“协同共治”维度承担风险识别、跨界协同和制度创新诊断功能。该体系有助于推动副中心绿色发展评价由结果性考核向过程监测、风险预警和协同问效转变，为国家绿色发展示范区指标动态更新和城市绿色治理能力提升提供参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.003" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-004">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>全周期治理视角下美丽城市指标体系研究——以京津冀某市为例</h3>
+<p>吴丽娟; 张馨元; 霍子文; 陶俊搏; 詹晓洁</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.004</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.004" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.004" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>全周期治理视角下美丽城市指标体系研究——以京津冀某市为例</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.004 · 摘要来源：已核验来源</p><p class="abstract-body">美丽城市指标体系是量化美丽城市建设成效的重要治理工具。当前美丽城市指标体系研究存在指标构建方法有待优化，目标、指标与数据传导不明，指标监测预警反馈机制缺位等不足，难以有效支撑美丽城市建设。京津冀某市是中国生态敏感型、数字智慧型新城的典型代表，亟需构建一套契合城市资源禀赋、管理特征，适配城市全周期治理需求的美丽城市指标体系。论文聚焦将美丽城市建设目标转化为可持续监测和治理工具，从城市全周期治理视角，创新提出基于“根指标库—高频指标池”的双向交叉筛选路径，通过保留、转化、剔除、增补，形成美丽城市在地化指标集。在传统“维度层—目标层—指标层”三层指标架构基础上，提出增设“根指标层”，形成从建设理念、目标指标到监测数据传导的完整链条。同时，建立“数据采集—监测预警—反馈调整”运行管理机制，明确各指标对应的监测尺度、监测频次、适用阶段、预警条件与责任部门，推动指标体系嵌入城市治理过程。研究成果可为京津冀某市美丽城市建设、空间治理与数字化管控提供技术支撑，也能为国内同类生态敏感型、数字智慧型新城的美丽城市指标体系构建与全过程监测提供方法参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.004" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-005">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>京津冀美丽城市建设水平的时空演化与障碍因子诊断</h3>
+<p>邵俊清; 刘海猛; 鲍超</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.005</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.005" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.005" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>京津冀美丽城市建设水平的时空演化与障碍因子诊断</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.005 · 摘要来源：已核验来源</p><p class="abstract-body">美丽城市是美丽中国战略在城市尺度落实的关键载体，科学评估美丽城市建设成效对推动该战略实施具有重要意义。针对以往研究在指标体系、评价方法等方面的不足，论文从环境优美、生态宜居、绿色低碳、发展创新、安全韧性、智慧治理6个维度构建指标体系，融合多源异构数据，综合运用加权几何平均法、核密度估计、标准差椭圆及障碍度模型，测度2015—2025年京津冀美丽城市的建设水平，分析其空间格局演化及主要制约因素。结果表明：① 京津冀美丽城市建设水平显著提升，区域内部差距逐步缩小，环境优美与绿色低碳维度的持续改善是区域整体水平提升的关键因素。② 空间格局呈现稳固的核心—边缘结构，路径依赖特征明显。区域重心仅小幅移动，空间演化始终锚定京津石主轴线，整体格局已进入结构趋稳、局部微调的成熟阶段。③ 美丽城市建设均衡度随建设水平的提升呈现先降后升的非同步演进规律。京津核心区处于高水平、高均衡的协同阶段，节点城市经历单维突进导致的短期失衡后趋向高位协调，而部分外围城市建设水平提升与结构均衡改善并不同步。④ 主要障碍因子由生态环境等基础性约束向发展质量、技术创新、城市韧性与协同治理等结构性约束转变。灾害韧性与联防联控薄弱是核心城市进一步提升的主要制约，提质增效与社会韧性不足是边缘城市的长期短板，而创新产出不足是城市群共性障碍。论文构建的美丽城市建设评价体系可供其他地区参考，研究结论为京津冀美丽城市分类治理和美丽中国先行区建设提供科学依据。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.005" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-006">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>京津冀美丽城市建设成效评估与调控研究——基于SDGs本土化与融合视角</h3>
+<p>范育鹏; 刘惠吉誉</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.006</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.006" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.006" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>京津冀美丽城市建设成效评估与调控研究——基于SDGs本土化与融合视角</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.006 · 摘要来源：已核验来源</p><p class="abstract-body">“美丽城市”是中国生态文明建设与高质量发展的重要实践载体，也是联合国可持续发展目标(sustainable development goals，SDGs)在城市尺度的本土化实现路径。论文以地级市行政辖区作为评价单元，基于SDGs本土化与融合视角，高度契合“美丽城市”建设内涵，构建涵盖环境之美、经济之美、社会之美、制度之美与文化之美5个维度的综合评价体系；整合遥感与统计数据，采用熵权法与层次分析法耦合赋权，对2015—2025年京津冀美丽城市建设成效进行测度，并从时空演化、多维协同及驱动机制等方面展开分析，识别城市类型并提出差异化调控路径。研究表明：① 京津冀美丽城市建设水平持续提升，但核心—外围梯度格局显著，区域不均衡依然突出；② 5个维度间协同与权衡并存，环境与经济社会间矛盾最突出；③ 耦合协调度整体提高但空间分异仍明显；④ 产业结构升级的短期波动对美丽城市建设成效变化有显著影响，节能环保财政支出与城镇化率未形成有效传导路径，政策效果受制于城镇化质量与治理能力；⑤ 区域城市可分为创新驱动型、政策依赖型、转型攻坚型与稳步追赶型4类，发展路径与约束差异显著。最后提出差异化调控路径与区域协同发展策略。研究可为美丽城市建设成效评估提供方法支撑，并为其他国家推进城市可持续发展提供参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.006" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-007">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>跨区域绿色治理枢纽与空间协同机制研究——以北京城市副中心为例</h3>
+<p>荣月静; 李伟峰; 严岩; 王国玉</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.007</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.007" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.007" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>跨区域绿色治理枢纽与空间协同机制研究——以北京城市副中心为例</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.007 · 摘要来源：已核验来源</p><p class="abstract-body">在京津冀协同发展、北京非首都功能疏解和绿色低碳转型背景下，北京城市副中心的战略功能正由北京市域内部功能承接平台，逐步拓展为统筹北京城区、副中心与北三县一体化发展的区域组织枢纽，并进一步承担以绿色低碳发展和生态环境共治为导向的绿色治理枢纽职能。论文基于绿色发展、都市圈一体化和跨界生态环境协同共治视角，将北京城区—北京城市副中心—北三县作为一个连续复合地域系统，构建“功能重组—空间耦合—生态共治—制度协同”的分析框架，系统探讨三地绿色一体化的发展进程、现状特征、空间逻辑、协同机制与优化路径。研究表明：北京城市副中心不再只是承接北京中心城区疏解功能的空间平台，而是在三地一体化系统中承担功能转换、空间组织、生态接口和制度衔接等复合功能。北京城区、副中心与北三县通过非首都功能疏解、综合交通联通、公共服务重构、绿色产业协作、潮白河—北运河—大运河文化带生态廊道共建和跨界治理制度衔接，正在形成以副中心为枢纽的北京东部绿色协同治理系统。当前，该系统仍面临行政边界分割、功能承接与承载转型不匹配、跨界通勤碳排放压力较大、产业链协作层级偏低与生态空间衔接不足等问题与约束。未来应进一步强化北京城市副中心绿色治理枢纽功能，协同推进三地功能配置、交通组织、公共服务、绿色产业、生态环境和制度机制建设，构建北京东部绿色一体化高质量发展新格局。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.007" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-008">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>京津冀城市群资源环境效率的时空演变与驱动因素分析</h3>
+<p>闫宇星; 鲍超</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.008</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.008" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.008" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>京津冀城市群资源环境效率的时空演变与驱动因素分析</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.008 · 摘要来源：已核验来源</p><p class="abstract-body">科学识别京津冀城市群资源环境效率的时空演变特征及其驱动因素，对推进京津冀美丽城市群建设、促进资源高效利用与生态环境协同治理具有重要意义。论文基于2000—2023年京津冀城市群面板数据，结合模糊隶属度评价与XGBoost-SHAP可解释机器学习方法，揭示了资源环境综合效率及用地效率、用水效率、能源效率、生态效率和环境效率的时空演变特征，并识别了不同效率维度的主导驱动因素及其非线性影响。结果表明：① 2000—2023年，京津冀城市群资源环境效率综合指数由0.183提高至0.554，整体由低水平升至中等水平；各单要素效率均有所改善，其中用水效率长期保持较高水平。② 京津冀13个地级及以上城市的资源环境效率综合指数均有所提高，空间上长期呈现“核心高、外围低”的格局。高水平区域尚未扩展至全域，但中高值区域范围逐步扩大。③ 驱动因素分析表明，绿色创新和数字化水平是资源环境综合效率的主要驱动因素，不同单要素效率的主导因素存在差异，各因素作用普遍具有阈值效应和非线性特征。④ 驱动因素交互作用结果显示，绿色创新在多数高强度交互组合中发挥关键连接作用，尤其与产业结构升级、交通基础设施协同作用较强；用水效率和能源效率对多因素共同作用更为敏感。上述研究结论可为京津冀美丽城市群建设和差异化资源环境治理提供参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.008" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-009">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>树轮蓝光强度研究进展与展望</h3>
+<p>郑永宏; 杨妍; 李艳红</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.009</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.009" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.009" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>树轮蓝光强度研究进展与展望</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.009 · 摘要来源：已核验来源</p><p class="abstract-body">树轮蓝光强度(blue intensity，BI)是基于树轮图像蓝色波段灰度值的一种代用指标，具有测量效率高、成本较低、无需X射线设备等显著优势。近年来，BI指标发展迅速，已成为国际树轮气候学研究的重要前沿方向之一，并被广泛认可为树轮密度的有效经验代用指标。为进一步增进科研人员对BI技术的了解，推进BI技术的应用与发展，论文系统梳理了国内外BI研究的发展脉络，涵盖其技术演进、形成机制、区域拓展与应用进展，重点综述了自2019年以来在标准术语统一、图像获取技术、心材—边材色差校正、多指标体系构建及气候响应机制等方面的最新成果。研究表明，BI技术已形成涵盖树轮早材蓝光强度(earlywood blue intensity，EWBI)、晚材蓝光强度(latewood blue intensity，LWBI)及早晚材蓝光强度差值(delta blue intensity，DBI)在内的系统指标体系；研究区域从北半球高纬度地区逐步拓展至中低纬度及南半球；应用领域亦从夏季气温重建延伸至降水、干旱、光合有效辐射、冰川变化、森林扰动及木材定年等多个方向。尽管如此，当前BI研究仍面临若干挑战，包括心材—边材色差干扰、技术流程标准化不足、不同树种与生态区适用性差异，以及长年表区域分布不均衡等问题。未来研究应着力于加强标准术语与技术规范建设，完善高分辨率图像获取与色差校正方法，推动自动化识别、高光谱成像等新兴技术的应用；同时深化多指标融合与多圈层耦合研究，进一步提升BI在高分辨率古环境重建及地球系统科学中的应用潜力。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.009" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-010">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>食品环境对肥胖影响的研究进展及分析框架——基于时空行为的视角</h3>
+<p>尹春</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.010</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.010" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.010" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>食品环境对肥胖影响的研究进展及分析框架——基于时空行为的视角</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.010 · 摘要来源：已核验来源</p><p class="abstract-body">食品环境对肥胖的影响是健康地理学和行为地理学研究的前沿议题，而时空行为视角为深化该议题提供了重要分析思路。论文首先从指标测度、影响分析、机制研究三个方面回顾并评述当前食品环境与肥胖关系的理论及实证文献，指出既往研究未能精准测度居民真实食品环境暴露、鲜少关注食品环境影响肥胖的时空效应、未能阐明食品环境影响肥胖的行为机制和时空过程。为深化食品环境与肥胖关系的研究，论文基于时空行为视角提出了食品环境影响肥胖的分析框架。首先，精准刻画中国情境下居民真实食品环境暴露的时空间特征；然后，通过纵向研究设计识别食品环境与肥胖的因果关联及其时空效应；最后，分析膳食行为的中介作用并厘清“食品环境→膳食行为→肥胖状态”路径的时空形成过程。这一框架有望推进关于地理环境暴露与健康关系的理论发展，为城市食品环境优化提供以人为本的精细化干预思路。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.010" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-011">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>西方政治地理学中的冲突研究进展</h3>
+<p>侯璐璐; 马星雨</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.011</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.011" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.011" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>西方政治地理学中的冲突研究进展</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.011 · 摘要来源：已核验来源</p><p class="abstract-body">冲突是西方政治地理学解析空间权力关系的核心议题。论文基于主流英文地理学文献的系统梳理，围绕“冲突如何在空间中生成、隐伏并发生后期演化分异”这一核心问题，厘清了冲突的政治地理内涵，整合重构了直接冲突(物质空间)、结构性冲突(制度空间)与文化冲突(符号空间)的分析框架。研究指出，显性暴力中止后的冲突后期(即“后冲突”状态)并非冲突的终结，而是冲突发生空间解耦的错位状态：表层物质空间的直接冲突虽被强制中止，深层制度空间的结构性冲突与符号空间的文化冲突仍在持续发酵。进一步揭示了冲突后期是否陷入新一轮冲突的空间动态转化逻辑：外部干预主导的空间机械分割易固化深层对立，诱发制度与文化冲突向上尺度溢出并重燃直接冲突；内部力量主导的空间有机整合则更能推动三元空间协同去边界化，促使排斥性边界转化为共享网络，并最终消解冲突、走向“正和平”。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.011" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-012">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>新质生产力赋能中国城市旅游韧性的空间效应</h3>
+<p>闫闪闪; 唐承财</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.012</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.012" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.012" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>新质生产力赋能中国城市旅游韧性的空间效应</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.012 · 摘要来源：已核验来源</p><p class="abstract-body">提升旅游系统韧性是应对复杂外部冲击、实现旅游产业高质量发展的关键命题。新质生产力作为先进生产力质态，为重塑旅游产业抗逆机制提供了核心内生动力。论文基于2011—2023年中国278个地级及以上城市面板数据，结合随机森林算法构建多维评价体系，并综合运用空间面板杜宾模型，系统考察了新质生产力驱动城市旅游韧性提升的空间溢出效应。研究发现：① 空间演化上，新质生产力与旅游韧性存在显著的轨迹协同，共同呈现由“极化集聚”向“网络均衡”的多极演进特征。② 新质生产力不仅显著强化本地旅游韧性，更产生强烈的空间网络溢出，且具备多维非对称传导特征。其中，数字经济对适应与调整力发挥统领性驱动作用，绿色转型在更新与重构维度的溢出效应最为突出，自主创新则主导本地抵抗与恢复力的夯实。③ 该驱动效应呈现显著的核心—外围空间异质性与阶段激活的时间动态特征。大型城市扮演着区域韧性辐射源的关键角色，而在面临极端外部扰动时，新质生产力的总体驱动效应跃升，凸显了其系统稳定器功能。研究将新质生产力引入旅游韧性分析框架，揭示了其超地理溢出与网络共生的独特属性，为实施数字化靶向干预、构建跨域韧性共同体以及边缘城市差异化破局提供了精准的决策支撑。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.012" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-013">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>工业用地容积率规制对工业绿色发展的影响及其传导机制</h3>
+<p>魏靖阳; 邹旭; 石晓平; 毕佳港; 林树高</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.013</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.013" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.013" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>工业用地容积率规制对工业绿色发展的影响及其传导机制</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.013 · 摘要来源：已核验来源</p><p class="abstract-body">探究工业用地容积率规制对工业绿色发展的作用机理，可为优化土地要素配置和助推工业绿色转型提供科学参考。论文基于2009—2022年中国281个地级及以上城市面板数据，采用超效率SBM-DEA模型测算兼顾减污降碳的工业绿色发展水平，构建固定效应、机制检验和门槛效应模型检验工业用地容积率规制对工业绿色发展的影响与传导机制。结果表明：① 研究期内，各城市容积率规制强度和工业绿色发展水平均显著提升，长三角、珠三角城市群将规制强度提升至1.445以上并渐进形成带状集聚，工业绿色发展高值区持续向区域产业优势城市聚拢，峰值由初期的0.301跃升至1.116。② 容积率规制有效推动了工业绿色发展，且该赋能效应因区位禀赋和行业属性不同而存有差异。③ 容积率规制可通过优化土地配置结构和激发绿色技术创新，间接驱动地区工业绿色发展，同时，该政策的绿色转型效应伴随城市内企业数字化转型发展还呈现递增规律。地方政府应立足城市演进阶段与行业特征，推行“因地制宜、分类施策”的工业用地容积率规制策略，健全土地配置优化与绿色技术创新协同机制，夯实数字赋能底座，充分释放容积率规制的绿色转型潜能。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.013" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-014">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>广州市大型商圈吸引力空间格局识别及其影响因素对比</h3>
+<p>罗碧瑜; 肖露子; 柳林; 宋广文; 陈智源</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.014</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.014" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.014" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>广州市大型商圈吸引力空间格局识别及其影响因素对比</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.014 · 摘要来源：已核验来源</p><p class="abstract-body">随着城市化进程的加速，城市商业格局从单中心逐渐向双中心、多中心演变，而现有研究对多中心趋势下不同类型商圈吸引力空间格局及其影响因素差异的探讨尚有不足。论文以广州市不同城市化时期规划并建成的三个大型商圈——传统步行街商圈北京路—海珠广场、成熟高端商圈天河路—珠江新城和新晋热门商圈长隆—万博为研究对象，基于多源数据刻画各商圈的商业结构及吸引力特征，并构建负二项回归模型，探讨社区社会属性、社区商业建成环境、社区交通可达性等因素对商圈客流量的影响程度差异，发现：① 三个商圈在客流量、可达性和商业构成上有明显差异，成熟高端商圈的客流量最多、可达性最好、设施量最多且多样性最高；新晋热门商圈的客流量最少、可达性最差、设施量最少且多样性最低；② 不同商圈的服务范围呈现显著的空间分异特征，成熟高端商圈的服务范围最大，新晋热门商圈的服务范围最小且其距离衰减也最为明显；③ 社区至商圈的流动距离是制约社区至商圈客流量的首要因素，社区年龄结构及拥有汽车比例对不同商圈的客流影响有所差异。其中，社区拥有汽车比例制约前往传统步行街商圈的客流量，但促进前往成熟高端商圈和新晋热门商圈的客流量。成熟高端商圈吸引青年和中年群体，但新晋热门商圈主要吸引青年群体，所有商圈都不吸引老年群体。研究对比了广州市不同定位商圈的特征及客流量影响因素，有利于更好地认识城市商业布局及发展历程，并为未来广州市商业功能区规划提供切实的建议与优化策略。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.014" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-015">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>传统商业街区居民地方认同与空间正义感知研究——基于表征与非表征视角</h3>
+<p>王静文; 常昱</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.015</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.015" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.015" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>传统商业街区居民地方认同与空间正义感知研究——基于表征与非表征视角</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.015 · 摘要来源：已核验来源</p><p class="abstract-body">传统商业街区作为具有深厚历史文化内涵的商业区域，发展至今已成为当地的记忆符号与特殊象征。如何平衡商业开发与在地留存，顺应人本规划的发展趋势以进一步实现空间正义与强化居民地方认同，是其更新重点。结合现有城市发展目标及城市更新理念，在假设街区表征、非表征与居民地方认同相互作用的理论框架基础上引入街区居民空间正义感知，构建传统商业街区环境、居民行动与态度作用关系的概念模型，将北京市隆福寺商业街区这一典型城市更新实践作为研究案例，运用结构方程模型加以验证，并通过问卷调研、扎根理论及IPA (importance-performance analysis)-Kano模型对研究区域的后续更新优化方向及策略进行补充，相较于以往研究方法更为科学、全面。研究结果表明： ① 街区表征、非表征及街区居民空间正义感知均显著影响街区居民地方认同，通过空间符号、空间体验、空间感知作用于街区居民的空间情感； ② 居民空间正义感知在“表征、非表征—地方认同”作用路径中起到部分中介作用，且其对地方认同的影响作用最强； ③ 通过IPA-Kano模型构建街区表征、非表征要素显隐性重要性矩阵，确定了历史留存、文化活动、风俗习惯及街区议事为隆福寺商业街区后续核心优化要素。研究验证了概念模型的科学性与适配性，可为传统商业街区更新提供可参考路径。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.015" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-016">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>从“主体”到“共主体”：义工与地方旅游企业价值共创路径分析</h3>
+<p>陶慧; 刘丰润; 孙业红; 陈欣萌</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.016</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.016" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.016" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>从“主体”到“共主体”：义工与地方旅游企业价值共创路径分析</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.016 · 摘要来源：已核验来源</p><p class="abstract-body">随着大众旅游需求迭代与消费形态多元化，以“以工换宿”为代表的弹性用工模式正在重塑旅游目的地的劳动力组织方式与个体旅行者的地方实践。论文以丽江背包十年青年旅社这一地方旅游企业的典型代表为案例，运用自我民族志、半结构化访谈等质性方法，将价值共创理论与主体间性理论进行创新性结合来建立框架，考察个体旅行者在异地的劳动嵌入如何成为其与地方企业协同创造价值的机制。研究发现，在地方旅游企业的弹性用工实践中，以劳动换宿为形式的义工与青年旅社的价值共创包含4个相互关联的维度：经济协同是物质基础，义工通过劳动置换节省食宿成本，青年旅社获得弹性劳动力；社交融合是关系纽带，义工社交圈层拓展，青年旅社文化活力再生；形象共建是符号媒介，义工在他人目光中确认自我价值，青年旅社品牌借助个体叙事获得传播；价值拓展是最终归宿，多方主体突破角色边界，形成价值共同体。在此基础上，双方关系经历从“价值共识”到“价值共赢”再到“价值共生”的三阶段演进，并形成“共识—共赢—共生—新共识”的动态循环。研究的理论贡献在于丰富了价值共创理论与主体间性理论在旅游领域的应用，拓展了人地关系在非标准化就业情境下的解释边界，也为理解新时代旅游劳动力流动、地方文化再生产与小微企业经营转型提供了新的分析框架。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.016" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-010-V45-I11-017">
+<p class="kicker">地理科学进展 · FORMAL_ISSUE</p>
+<h3>雅鲁藏布江流域冰前湖1990—2025年悬浮物浓度变化及影响因素研究</h3>
+<p>武襄君; 朱立平; 黄磊; 杨弘毅; 刘翀; 鞠建廷</p>
+<dl>
+<div><dt>卷期</dt><dd>V45 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.18306/dlkxjz.2026.11.017</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.017" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.18306/dlkxjz.2026.11.017" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>雅鲁藏布江流域冰前湖1990—2025年悬浮物浓度变化及影响因素研究</strong></p><p class="abstract-meta">期刊：地理科学进展 · DOI：10.18306/dlkxjz.2026.11.017 · 摘要来源：已核验来源</p><p class="abstract-body">冰前湖悬浮物浓度变化能够直接反映冰川融水携带的悬浮沉积物含量，是气候变化引起冰川消融与侵蚀的敏感指标。论文以雅鲁藏布江流域冰前湖为研究对象，结合野外实测浊度数据( n =110)与实验室测定的悬浮物浓度(suspended sediment concentration，SSC)数据( n =47)，构建了基于Landsat系列影像的“浊度遥感反演—SSC转换估算”两步法框架，波段敏感性分析表明红光波段(B4)对高浑浊水体响应最强( r =0.73)。多种函数模型对比结果显示，S曲线模型在反演精度与稳定性方面表现最优( R 2 =0.57，RMSE=8.16 FNU)，SSC和浊度之间的非线性关系预测结果与实测结果基本一致( R 2 =0.80，RMSE=10.0 mg/L)，据此实现了1990—2025年冰前湖SSC的长时序重建。结果表明，流域尺度冰前湖SSC整体呈现显著下降趋势，其中春季降幅最为明显。空间上，冰前湖SSC表现出显著异质性，整体呈“上游高、下游低”的分布格局。结合气象资料的初步分析表明，流域增温引起的水热条件变化是冰前湖SSC变化的关键驱动力。气温升高通过调节积雪融化节律，强化冰川融水稀释效应，进而影响物源供给与湖泊水动力过程，共同控制了冰前湖SSC的长期演变。高原冰前湖SSC的演变机制较为复杂，研究为认识雅江流域悬浮物的循环过程及其未来变化提供了重要依据，也为高原冰前湖悬浮物动态监测与冰冻圈变化影响评估提供了方法支撑与区域证据。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.progressingeography.com/CN/10.18306/dlkxjz.2026.11.017" rel="noopener noreferrer">官方论文页面</a><small>www.progressingeography.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-040"><h3>Geocarto International · 网络首发 15 条</h3>
+<p>以下为 T&amp;F 官方 RSS（etoc）中账本尚未登记的条目，RSS 标注「Volume 41, Issue 1, December 2026」（在编年度卷，Issue In Progress 状态无法由官方目录页复核），仅登记为网络首发/在编，不作为完整期 claim。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-040-OF-001">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Advancing spatial hurricane storm surge risk assessment using machine learning and simulations under changing climate scenarios</h3>
+<p>Maha Arachchige, Sameera; Pradhan, Biswajeet</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2756760</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2756760" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2756760" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Advancing spatial hurricane storm surge risk assessment using machine learning and simulations under changing climate scenarios</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2756760 · 摘要来源：已核验来源</p><p class="abstract-body">Hurricane risk assessments under climate change are essential for resilient infrastructure planning, yet they remain constrained by limited and inconsistent historical damage records. This study develops a spatial framework for assessing storm surge-induced hurricane building damage under future climate scenarios. Ten thousand years of synthetic hurricane tracks and storm-surge simulations were generated and overlaid with building-level insurance data. A machine learning model trained on historical insurance losses was then applied to the simulated hurricane dataset to estimate building-level damage under RCP-4.5 and RCP-8.5 scenarios. The results indicate a spatial shift in projected hurricane damage from the western Florida coastline toward the eastern Atlantic coast. Although hurricane frequency is projected to decrease, storm intensity increases substantially, with Category 5 hurricanes rising by 58% under RCP-4.5 and 104% under RCP-8.5. Miami emerges as the highest-risk location. The proposed framework integrates synthetic hazard simulation and machine learning to support climate-resilient spatial risk assessment.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2756760" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-002">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Parcel-based soil moisture retrieval in karst mountainous areas via SAR-optical temporal transformation</h3>
+<p>Lv, Wenhao; Wu, Tianjun; Luo, Jiancheng; Ren, Zhiyuan; Zhou, Zhongfa; Zhang, Xin; Hu, Xiaodong; Liao, Yanmei</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2741460</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2741460" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2741460" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Parcel-based soil moisture retrieval in karst mountainous areas via SAR-optical temporal transformation</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2741460</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2741460" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-003">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>IAOFG-Road: intersection-aware orientation field guided road network extraction from high-resolution remote sensing imagery</h3>
+<p>Li, Runsheng; Li, Zhen; Zhi, Lu</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2758970</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2758970" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2758970" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>IAOFG-Road: intersection-aware orientation field guided road network extraction from high-resolution remote sensing imagery</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2758970</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2758970" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-004">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Landslide susceptibility assessment in the monsoon-dominated Sikkim Himalayan region using state-of-the-art models</h3>
+<p>Biswas, Tanmoy; Pal, Subodh Chandra; Saha, Asish; Pande, Chaitanya Baliram; Sengupta, Debasis; Islam, Aznarul; Alam, Edris</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2682726</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2682726" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2682726" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Landslide susceptibility assessment in the monsoon-dominated Sikkim Himalayan region using state-of-the-art models</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2682726</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2682726" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-005">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>An entropy-based geometric feature fusion framework for automatic extraction of cartographic entities from digital map data</h3>
+<p>He, Hongwei; Peng, Hui; Ye, Binbin; Li, Zhe; Deng, Qingqing; Zheng, Fei</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2747512</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2747512" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2747512" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An entropy-based geometric feature fusion framework for automatic extraction of cartographic entities from digital map data</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2747512</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2747512" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-006">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Weather-specific detector fusion for ship detection in adverse-weather airborne imagery</h3>
+<p>Oh, Jeonghyo; Ngoc An, Bui; Oh, Youngon; Lee, Impyeong</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2765050</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2765050" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2765050" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Weather-specific detector fusion for ship detection in adverse-weather airborne imagery</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2765050</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2765050" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-007">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Multi-sensor land cover analysis of heterogeneous wetland landscapes: assessing the scalability from Sentinel-2A to Landsat 8</h3>
+<p>Kefitlhile, Poloko; Cassidy, Lin; Gondo, Reniko</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2746830</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2746830" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2746830" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Multi-sensor land cover analysis of heterogeneous wetland landscapes: assessing the scalability from Sentinel-2A to Landsat 8</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2746830</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2746830" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-008">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Research on skeleton line extraction method for polygonal hydrological elements with complex boundaries</h3>
+<p>Di, Wang; Haizhong, Qian</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2769678</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769678" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2769678" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Research on skeleton line extraction method for polygonal hydrological elements with complex boundaries</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2769678</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769678" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-009">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management</h3>
+<p>Singh, Yogeshwar; Kumar, Rahul; Kumar, Manoj; Singh, Shiv Vendra; Kumar, Pavan; Srivastav, Manish; Singh, AK; Turyasingura, Benson</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2765616</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2765616" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2765616" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Artificial intelligence-driven root-zone soil moisture prediction for drought monitoring and agricultural water management</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2765616</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2765616" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-010">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Comparing Gaussian analytic hierarchy process and factorial principal component analysis-based frameworks for socio-environmental flood vulnerability assessment</h3>
+<p>Guerra, Franciele Caroline; Ribeiro, Maria Carolina Hernandez; Gonçalves, Roger Dias; Oliveira, Regina Celia de; Siegle, Eduardo; Ferreira, Anderson Targino da Silva</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2758975</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2758975" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2758975" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Comparing Gaussian analytic hierarchy process and factorial principal component analysis-based frameworks for socio-environmental flood vulnerability assessment</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2758975</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2758975" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-011">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Geosimulation of urban densification and its association with surface urban heat island effects</h3>
+<p>van Duynhoven, Alysha; Schiele Rivacoba, Gus; Dragićević, Suzana</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2746843</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2746843" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2746843" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Geosimulation of urban densification and its association with surface urban heat island effects</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2746843</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2746843" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-012">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Cropland mapping and spatiotemporal dynamics in Mozambique from 2001 to 2024</h3>
+<p>Yang, Yan-Peng; Xu, Shang-Shang; Shu, Pei-Ning; Madal, Artur; Liang, Qin-Ou; Guo, Hao</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2770250</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2770250" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2770250" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Cropland mapping and spatiotemporal dynamics in Mozambique from 2001 to 2024</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2770250</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2770250" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-013">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Spatiotemporal patch transformer with differentiable soft feature gating for NDVI cloud-gap filling</h3>
+<p>Chenyu, You; Yaxiong, Wang; Lv, Zhou; Yazi, Xiao; Bingbo, Jiang; Xuanyu, Long; Yiyi, Xie</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2769677</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769677" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2769677" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Spatiotemporal patch transformer with differentiable soft feature gating for NDVI cloud-gap filling</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2769677</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769677" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-014">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Geospatial mapping and knowledge-graph-constrained explanation of relative drought–desertification susceptibility in the Shiyang River Basin, Northwest China</h3>
+<p>Wang, Sili; Ren, Heng</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2769682</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769682" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2769682" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Geospatial mapping and knowledge-graph-constrained explanation of relative drought–desertification susceptibility in the Shiyang River Basin, Northwest China</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2769682</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769682" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-040-OF-015">
+<p class="kicker">Geocarto International · ONLINE_FIRST</p>
+<h3>Topographic zoning-mediated scale effects on land-cover classification in fragmented karst landscapes using multi-resolution GF-2 imagery</h3>
+<p>Lu, Huanhuan; Zhou, Zhongfa; Huang, Denghong; Li, Ya; Fan, Ruiqi; Dai, Qingqing; Luo, Ying; Huang, Changyan; Yu, Yuexing</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/10106049.2026.2769680</dd></div>
+<div><dt>证据层级</dt><dd>DISCOVERY_OFFICIAL_RSS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769680" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-10 12:15 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/10106049.2026.2769680" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-10 12:15 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Topographic zoning-mediated scale effects on land-cover classification in fragmented karst landscapes using multi-resolution GF-2 imagery</strong></p><p class="abstract-meta">期刊：Geocarto International · DOI：10.1080/10106049.2026.2769680</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2769680" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>地理科学进展</strong>：新完整期 2026-V45-I11，具体题名与摘要见完整期次卡片；网络首发新登记 0 条。</li><li><strong>Geocarto International</strong>：官方目录页未取得，基线/已见表 2025-V40-I1 保持；官方 RSS 发现源新登记网络首发/在编 15 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>ACM Transactions on Knowledge Discovery from Data</strong>：官方目录未完整取得，基线/已见表 2026-V20-I5 保持，本批无新题名可提示。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>地理科学进展（REG-010）：官方 Current 目录为 2026年45卷第11期（刊出日期 2026-11-28），多遍解析学术论文数 [17, 17, 17]（目录 18 条含书评 1 条），今日 claim 2026-V45-I11（正式论文 17 篇，归期 0 篇）。已简报 2026-V45-I10 官方 TOC 解析 15 篇，账本期次成员 15 条，差异复核 0 条（gate-issue=DELTA_REVIEW_REQUIRED）。优先出版（Just Accepted）页显示「没有找到与条件相符合的文章」，无网络首发新登记。官方 RSS 两遍均为错误页（HTTP 500、200），改用 HTML 目录差分。 源健康 <code>OFFICIAL_PAGE_OK_RSS_DEGRADED</code>，结果 COMPLETED。</li><li>Geocarto International（REG-040）：T&amp;F 官方 Current（/toc/tgei20/current）、Vol 41 No 1、AXA、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 Cloudflare 挑战页（Just a moment...），无法取得官方目录页眉或「Issue In Progress」标注，因此不能确认 2026-V41-I1 是否已关闭，不作完整期 claim（gate-issue=NEW_ISSUE，候选期保持 2026-V41-I1）。官方 RSS（showFeed etoc）HTTP 200，192 条，卷期分布 {&#x27;V41-I1&#x27;: 源健康 <code>OFFICIAL_403_CLOUDFLARE_RSS_OK</code>，结果 DEGRADED。</li><li>ACM Transactions on Knowledge Discovery from Data（REG-070）：ACM DL 官方 TOC（/toc/tkdd/2026/20/5）、Just Accepted（/toc/tkdd/0/ja）、LOI：curl 两遍 HTTP 403，Playwright（headless 与 Xvfb 有头）均为 Cloudflare 挑战页（Just a moment...），无法取得官方完整目录，不得 claim V20-I6 及更新期（gate-issue 2026-V20-I6=NEW_ISSUE、2026-V20-I9=NEW_ISSUE）。官方 RSS（showFeed etoc）HTTP 200，16 条，卷期分布 {&#x27;V20-I9&#x27;: 16}，其中账本已 源健康 <code>OFFICIAL_CF_CHALLENGE</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=2）：REG-043 job 69（PENDING，due_on=2026-08-13）、REG-073 job 83（PENDING，due_on=2026-08-13）、REG-014 job 55（PENDING，due_on=2026-08-14）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 10 组任务。本组对账作业：job 1157 完成（官方目录已复核）；job 1182 保持 PENDING（官方目录 Cloudflare 403）、job 1206 保持 PENDING（官方目录 Cloudflare 403）。有界对账 4 项（REG-043 job 69 PENDING、REG-073 job 83 PENDING、REG-014 job 55 PENDING、REG-017 job 58 FAILED_RETRYABLE）保持原状态，newly_enqueued=2，不替代当天组扫描。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-09，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 10 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=11，并将 schedule_reconciled_through 推进到 2026-12-10。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>dc2934b1-de40-47d6-a8fe-cd5ed0978e12</code></li>
+<li>Commit ID：<code>DAILY-20261210-115543-dc2934b1</code></li>
+<li>Brief ID：<code>DAILY-20261210</code></li>
+<li>去重抑制：177 · 增量复核：0 · 对账任务：4 · 官方源失败计数：2 · 降级期刊：2 · 勘误撤稿：0</li>
+<li>正式期刊：REG-010、REG-040、REG-070 · 本批 claim REG-010:2026-V45-I11</li>
+<li>下一次计划扫描日：2026-12-11（第 11 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 11</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 17/17 · 网络首发摘要 1/15</li>
+</ul></details>
+<p><img src="assets/2026-12-10_GIS-AI期刊每日摘要_第10组.png" width="1600" height="900" alt="第10组每日摘要图：3刊，有更新2，新完整期1，正式论文17，归期0，网络首发15，降级2，重复抑制177"></p>
+</section>
+</main>
+</body>
+</html>
