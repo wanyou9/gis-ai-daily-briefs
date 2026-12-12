@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-12 · 第 12 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 12 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 12 组</h1>
+<p class="lead">第 12 组共检查 3 种正式期刊；确认 1 个新完整期次、12 篇正式论文（含归期 9 篇），已见表期次差异复核 14 篇；登记网络首发/在编新条目 26 条，重复抑制 117 条。新完整期为 International Journal of Geographical Information Science claim 2026-V40-I12（12 篇，归期 9 篇）。Big Earth Data 已见表 2026-V10-I3 保持；Data Mining and Knowledge Discovery 已见表 2026-V40-I6 保持。差异复核 14 条见正文。无期刊级扫描失败。</p>
+<p>逻辑日期 2026-12-12（北京时间）· 实际完成 2026-12-12 12:10 CST · 任务类型 ROUTINE · 第 12 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>1</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>12</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>26</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-11_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC11%E7%BB%84.html">上一篇：2026-12-11 第 11 组</a> · 下一篇计划：2026-12-13 第 13 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">新期次</span> <strong>International Journal of Geographical Information Science</strong> — claim 2026-V40-I12，正式论文 12 篇（归期 9）。T&amp;F 官方 Current issue 为 Volume 40, No 12；Volume 40 卷次目录列出 Issue 1–12。Issue 12 目录两遍各 12/12 篇正式论文，DOI 集合一致=True，页码 3767-3794 至 4105；Crossref 印刷日期 published-print=2026-12-02，不晚于扫描日 2026-12-12，claim 2026-V 核查时间 2026-12-12 12:10 CST。 <span class="evidence"><a href="https://www.tandfonline.com/toc/tgis20/40/12" rel="noopener noreferrer">官方目录</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 一级证据</small></span> <span class="evidence"><a href="https://www.tandfonline.com/toc/tgis20/40/12" rel="noopener noreferrer">官方期次目录</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 一级证据</small></span></li>
+<li><span class="tag">差异复核</span> <strong>Data Mining and Knowledge Discovery</strong> — 已见表期次出现 14 条差异，不重印整期。核查时间 2026-12-12 12:10 CST。 <span class="evidence"><a href="https://link.springer.com/journal/10618/volumes-and-issues/40-6" rel="noopener noreferrer">官方目录</a><small>link.springer.com · 2026-12-12 12:10 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-012<br><strong>International Journal of Geographical Information Science</strong></td><td>claim 2026-V40-I12（12 篇，归期 9）；网络首发新登记 9 条</td><td>1</td><td>12</td><td>9</td><td>0</td><td>9</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-042<br><strong>Big Earth Data</strong></td><td>保持已见表 2026-V10-I3；网络首发新登记 15 条</td><td>0</td><td>0</td><td>0</td><td>0</td><td>15</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-072<br><strong>Data Mining and Knowledge Discovery</strong></td><td>保持已见表 2026-V40-I6；网络首发新登记 2 条；差异复核 14 条</td><td>0</td><td>0</td><td>7</td><td>14</td><td>2</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="formal-reg-012-v40-i12"><h3>International Journal of Geographical Information Science · 2026-V40-I12 · 正式 12 篇；其中归期 9 篇</h3>
+<p>T&amp;F 官方 Current issue 为 Volume 40, No 12（页面标题「International Journal of Geographical Information Science: Vol 40, No 12 (Current issue)」）；Volume 40 卷次目录列出 Issue 1–12，Issue 12 为最新期。Issue 12 目录两遍各 12/12 篇，DOI 集合一致=True，页码 3767-3794–4105 与第 11 期末页 3765 连续。Crossref published-print=2026-12-02，不晚于扫描日 2026-12-12（11-12 核查时为未来期，仅保留候选）。gate-issue=NEW_ISSUE。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-012-V40-I12-001">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>A generative deep learning approach with multi-perspective map representations for simulating land use changes</h3>
+<p>Da Wang; Min Deng; Yan Shi; Minghui Li; Zhong’an Tang; Luo Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2663121</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2663121" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2663121" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A generative deep learning approach with multi-perspective map representations for simulating land use changes</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2663121 · 摘要来源：已核验来源</p><p class="abstract-body">Land-use simulation is essential for understanding future spatiotemporal changes on the Earth’s surface. Most existing methods simulate land use change by modelling dynamic processes among cell labels, often overlooking the landscape-scale patterns that emerge from these cells. Moreover, reliably constructing evolutionary rules and key parameters to simulate future land use change remains a fundamental challenge. We proposed MapsGT, a novel generative deep learning approach for the simulation of land use change over multiple classes. The framework consists of two core components: MapsVAE, which learns compact landscape encodings to capture spatial information from historical maps of land-use and geographic environment; and EMTrans, which models spatiotemporal dependencies within these encodings to generate future maps of land use. Experiments in the Pearl River Delta and the Changsha-Zhuzhou-Xiangtan urban agglomerations showed that MapsGT excels in short-term simulation, achieving a high Figure of Merit and User’s Accuracy. Additionally, a newly developed regional consistency index (RCI) reveals the model’s ability to capture and reproduce complex landscape patterns with high spatial authenticity. MapsGT provides a valuable framework for geospatial artificial intelligence that complements existing simulation methods of land use change.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2663121" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-002">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>A prompt tuning approach based on pre-trained cross-city graph neural networks for zero-shot flow generation</h3>
+<p>Zhipeng Wang; Chenfan Li; Tong Zhang; Yu&#x27;ang Zhu; Jing Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2642382</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2642382" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2642382" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A prompt tuning approach based on pre-trained cross-city graph neural networks for zero-shot flow generation</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2642382 · 摘要来源：已核验来源</p><p class="abstract-body">Accurately modeling human mobility flows between urban regions is crucial for urban sustainability. However, estimating such flows in cities lacking any observed mobility data remains a fundamental challenge. Existing models typically rely on transferring city-specific mobility patterns to target cities, limiting their generalizability. We propose a novel cross-city mobility modeling framework that departs from conventional approaches: rather than learning city-specific mobility patterns, we learn transferable spatial priors that drive mobility formation from readily available geographic data. Specifically, we first construct a cross-city graph neural network (GNN) and pre-train it on large-scale urban population and location data from diverse cities, without using mobility data, to learn a mobility prior representation that encodes how population distribution shapes the potential for human mobility. We then introduce a lightweight graph prompt mechanism to adapt this generic prior to the unique mobility patterns of a target city by fine-tuning the pre-trained GNN. Flow generation is treated as a downstream task of the adapted model. Extensive experiments demonstrate that our approach significantly outperforms state-of-the-art methods in both accuracy and cross-city generalization.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2642382" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-003">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>Tokenization and representation learning of contour data using bidirectional encoder representations from transformers (BERT)</h3>
+<p>Bo Kong; Tinghua Ai; Ziyu Dai; Xinyu Liao; Lingrui Yan; Tianyuan Xiao; Min Yang; Huafei Yu</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2643000</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2643000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2643000" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Tokenization and representation learning of contour data using bidirectional encoder representations from transformers (BERT)</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2643000 · 摘要来源：已核验来源</p><p class="abstract-body">Large language models have demonstrated a transformative capability in advancing intelligence across multiple domains. In geoscience, vector map data serves as a fundamental data source but faces challenges in information mining. Contour data constitute a graphic language for terrain representation and exhibit a sequential structure analogous to text in natural language processing, making integration with transformer-based models (TBMs) possible. This study adopts a TBM to enhance the representation and information mining of contour data. Similar to a text corpus composed of words and sentences, we tokenized contour data from 40 regions into a Contour Corpus composed of tokens and sequences. Then, a Bidirectional Encoder Representations from Transformers (BERT) model was pre-trained on this corpus, termed Contour-BERT. Intrinsic evaluation metrics and representation analysis confirmed that the model could capture meaningful representations. Finally, the model was applied to three downstream tasks: terrain feature recognition, contour pattern classification, and geomorphological unit classification. The experimental results demonstrated that Contour-BERT outperformed the other methods. This study proposes a novel framework for the tokenization and representation learning of contour data, offering an alternative avenue for integrating vector map data with AI technologies.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2643000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-004">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>UniTopRank : a scalable and language-independent method for toponym resolution</h3>
+<p>Xuke Hu; Yao Sun; Tobias Hecking; Jens Kersten; Friederike Klan</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2645831</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2645831" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2645831" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>UniTopRank : a scalable and language-independent method for toponym resolution</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2645831 · 摘要来源：已核验来源</p><p class="abstract-body">Toponym resolution is essential for extracting geographic information from unstructured texts. Although recent deep learning and large language model (LLM)–based methods achieve strong performance, they typically require substantial computational resources and have slow inference speeds, limiting their practicality for resource-constrained, large-scale or time-sensitive applications. Moreover, most existing approaches are developed for English or a limited set of languages, restricting their cross-lingual applicability. To fill the gaps, we propose UniTopRank, a universal, scalable, and language-independent method based on rule-driven ranking. It operates in two steps: first, candidate locations for all toponyms in a text are retrieved from gazetteers; second, the candidates are ranked using name similarity, population, administrative level, and spatial relationships among toponyms through beam search. We evaluate UniTopRank on 25 datasets in 14 languages and 7 text types, covering 186,100 toponyms worldwide. For 11 English datasets, we compare it with 21 existing methods, including deep learning– and LLM-based models, and for non-English datasets, with 12 representative approaches. Results show that UniTopRank attains accuracy comparable to state-of-the-art methods—though not the best—and generalizes well across different languages, while being significantly faster and much more resource-efficient. Running entirely on standard CPUs, it is well-suited for large-scale, multilingual, or resource-constrained applications.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2645831" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-005">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>A multi-stage hierarchical aggregation model for localized damage restoration of historical maps based on deep learning</h3>
+<p>Danhe Feng; Yaolong Zhao</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2647032</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2647032" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2647032" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A multi-stage hierarchical aggregation model for localized damage restoration of historical maps based on deep learning</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2647032 · 摘要来源：已核验来源</p><p class="abstract-body">Historical maps serve as vital repositories of historical geographic information, capturing urban development, territorial boundaries and hydrological–geomorphological processes. However, due to aging and preservation challenges, these maps often suffer from localized damage such as stains, insect perforation, tears and fading. Physical restoration methods are often limited, while historical GIS (HGIS) research requires extensive map collections with complete information. Manual restoration is inefficient, and traditional machine learning methods are largely ineffective for such damaged maps. To address this challenge, this research proposed MapMender, a deep learning framework designed specifically for the restoration of localized damage in historical maps. The multi-stage convolutional network integrates multi-scale features to effectively capture both the global structure and fine details of historical maps. Through interstage feature transmission, combined with channel and spatial attention mechanisms, the network enhances contextual reasoning and improves restoration accuracy. We comprehensively evaluated the performance of MapMender across five key dimensions: damage shape, area, degree, area-degree coordination and spatial geographic features. The experimental results demonstrate that MapMender significantly outperforms existing models, with an improvement of 28%, achieving state-of-the-art (SOTA) accuracy. This innovative method offers a highly precise solution for restoring the completeness of damaged maps.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2647032" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-006">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>An entropogram-based Random Field model for categorical geospatial data prediction</h3>
+<p>Wen-Bin Zhang; Yong Ge; Xuan Wan; Shengjie Lai; Peter M. Atkinson</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2650365</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2650365" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2650365" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>An entropogram-based Random Field model for categorical geospatial data prediction</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2650365 · 摘要来源：已核验来源</p><p class="abstract-body">Categorical geospatial data underpin applications from biodiversity monitoring to land-use planning, yet existing approaches often fail to recover rare classes while preserving realistic patch structures. We introduced an Entropogram-based Random Field (ERF) model that integrates intrinsic randomness from local class probabilities with entropogram-derived spatial dependence, balancing local class proportions with global neighborhood associations. Using a 10-class, 1-km land-cover map of Northern Ireland, we compared ERF against Indicator Kriging (IK), multi-phase Indicator Kriging (MIK), Compositional Data Analysis (CoDA) and a spatial multinomial logistic (SMLM) model. ERF matches IK and MIK in overall accuracy but achieves higher recall and F1 scores for minority classes, reducing the loss of small, coherent patches. While CoDA ensures compositional validity, it underperforms on rare classes and increases spatial aggregation; MIK improves rare-class recovery but still favors dominant types. SMLM performs comparably to ERF but with far higher computational demand. Landscape metrics showed that ERF and SMLM best preserved patch diversity and realistic geometry, whereas IK and CoDA produced more aggregated patterns. Together, these results highlight ERF as a computationally efficient, scalable and balanced solution for categorical mapping, particularly in applications where minority-class recovery and spatial realism are critical for biodiversity monitoring, habitat connectivity and land-use planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2650365" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-007">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>Reworking assumptions of vertical accessibility modelling within critical GIS through autoethnography</h3>
+<p>Tian Zeng; Ho-Yin Chan; Yingying Xu; Dawei Cheng; Anthony Chen; Xintao Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2653000</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2653000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2653000" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Reworking assumptions of vertical accessibility modelling within critical GIS through autoethnography</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2653000 · 摘要来源：已核验来源</p><p class="abstract-body">GIS-based pedestrian accessibility models commonly assume bodily uniformity, infrastructural stability and route redundancy. In vertically complex cities, these premises overlook how mobility depends on the operation and orientation of lifts and escalators. This article reconceptualises vertical accessibility as a socio-technical condition shaped by infrastructural reliability and embodied capacity rather than as a purely geometric attribute of three-dimensional networks. Grounded in fourth-wave critical GIS and disability scholarship, we integrate Hong Kong’s 3D pedestrian network modelling with collaborative autoethnography, using lived experiences of disability, caregiving and ageing to inform structural revisions to network representation, including escalator directionality and facility-specific vulnerability simulation. Geo-computational analysis reveals concentrated facility dependence: a single lift appears in up to 20 shortest paths for mobility-limited groups, and simulated outages generate vulnerability scores nearly seven times higher for wheelchair users than for individuals without limited mobility. Excluding operational attributes systematically overstates accessibility, while uphill-oriented escalators can produce 30–50-m downward detours that reallocate bodily effort and risk in ways conventional impedance-based models cannot capture. By situating experiential insight upstream of computational design, the study reworks vulnerability as infrastructural dependence and positions accessibility modelling as a reflexive practice that shapes how independence, resilience, and exclusion are organised in vertical cities.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2653000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-008">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>Vision2Slope: estimating urban road slopes with street view imagery</h3>
+<p>Yang Chen; Zicheng Fan; Hao Li; Wufan Zhao; Xin Yang; Guoan Tang; Filip Biljecki</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2656269</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2656269" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2656269" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Vision2Slope: estimating urban road slopes with street view imagery</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2656269 · 摘要来源：已核验来源</p><p class="abstract-body">Road slopes shape mobility patterns and drive the reliability of urban simulations. Yet in most cities, road-level slope information remains scarce. We introduce Vision2Slope, a framework that leverages panoramic street view imagery to estimate road slopes using computer vision techniques. The workflow consists of three steps: (i) projecting panoramic images into road-aligned views; (ii) semantic-prompted image deskewing to correct geometric distortion induced by camera orientation; and (iii) a two-level slope estimation strategy that extracts point- and segment-level slope and relief characteristics from road-edge geometry and iterative regression to reduce outliers. Using Google Street View images from San Francisco and New York City, the framework estimates slopes for over 60,000 locations and 17,000 street segments. Point- and segment-level MAEs are 0.81°/0.57° and 0.72°/0.78°, respectively, with segment relief errors of 1.70 and 1.66 m. Conditional bias analysis reveals the influence of street-level environmental features on estimation accuracy. The proposed framework significantly outperforms the omnipresent 30 m digital elevation models and maintains robustness under simulated changes in camera orientation and imaging conditions. As an open and scalable workflow, Vision2Slope emphasizes the potential of street view imagery for cost-effective, detailed urban road slope mapping, enriching foundational data for vertical-aware urban analytics.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2656269" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-009">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>SECT: a spatiotemporal explicit causal transformer for path-faithful spatiotemporal attribution</h3>
+<p>Jikun Liu; Zhe Zhang; Nanzhou Hu; Yuan Niu</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2656266</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2656266" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2656266" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>SECT: a spatiotemporal explicit causal transformer for path-faithful spatiotemporal attribution</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2656266 · 摘要来源：已核验来源</p><p class="abstract-body">Spatiotemporal prediction remains a central challenge in geographical information science, particularly when both accurate forecasts and causally grounded explanations are required. Existing sequence and graph models capture dependencies across time and space but typically aggregate spatial context into latent representations and provide coarse or non-conserved attributions, limiting traceability to specific neighbors, variables, and lags. This paper introduces the Spatiotemporal Explicit Causal Transformer (SECT), a dual-stream architecture that encodes self and neighbor sequences with causal convolutions and temporal transformers, integrates spatial self-information (SSI) as a localized anomaly metric, and fuses the streams with attention-based pooling. Interpretability is achieved through layer-wise relevance propagation with conservation checks, ensuring attribution is preserved and comparable at the neighbor–variable–lag (NVL) level. In a winter storm outage case study, SECT achieves competitive predictive performance relative to strong temporal and spatial baselines while preserving explicit neighbor identity and lag structure. Multi-seed ablation, knockout, and falsification experiments demonstrate that the model’s performance degrades systematically when temporal order, neighbor alignment, or anomaly structure are perturbed, supporting the structural validity of its learned pathways. These results position SECT as a framework that integrates predictive modeling with experimentally testable, pathway-level spatiotemporal attribution.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2656266" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-010">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>Generating geospatial trajectories with incomplete data using graph inverse reinforcement learning</h3>
+<p>Zi Hen Lin; A. Yair Grinberger; Daniel Felsenstein</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2658065</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2658065" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2658065" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Generating geospatial trajectories with incomplete data using graph inverse reinforcement learning</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2658065 · 摘要来源：已核验来源</p><p class="abstract-body">Geographic simulations of human systems often rely on trajectory generation to model agent behavior. This paper addresses trajectory generation under conditions of limited data. We demonstrate how deep learning can reproduce representative urban mobility patterns using two datasets for Jerusalem: a GPS-based travel survey and a GIS dataset of all buildings. To mitigate data mismatch between both datasets, we apply information propagation via multi-dimensional clustering. To exploit the underlying geospatial network structure characterized by transition matrices, we use graph neural networks (GNNs) as reward function approximators and compare them with linear method and multi-layer perceptron as baselines. For the baselines, transition probabilities dominate behavior, while GNNs learn from global data patterns or local neighborhood structures. Results show that GNN-derived rewards correlate more strongly with building floorspace, influencing transition probabilities. We test several initial and terminal state configurations to generate trajectories based on learned policies. In the absence of a universally accepted evaluation method, we assess trajectories using aggregated performance indicators rather than individual trajectory similarity. Findings indicate that GNN-based rewards can improve the realism of simulated trajectories, though further refinement is needed.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2658065" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-011">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>USGT: an unsupervised spatial graph transformer for detecting spatial communities in human mobility data</h3>
+<p>Meihua Chen; Qiliang Liu; Jie Yang; Yuxuan Chen; Zhengyang Zhou; Min Deng</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2660985</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2660985" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2660985" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>USGT: an unsupervised spatial graph transformer for detecting spatial communities in human mobility data</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2660985 · 摘要来源：已核验来源</p><p class="abstract-body">Spatially embedded graphs derived from human mobility data are usually sparse and noisy, making it difficult for existing statistical methods to detect underlying spatial communities. Graph embedding techniques have been used to obtain low-dimensional representations for community detection; however, they often fail to preserve modular structure and rarely incorporate spatial constraints inherent in spatially embedded graphs. To overcome these limitations, we proposed an Unsupervised Spatial Graph Transformer (USGT) for spatial community detection. To incorporate spatial constraints into the model, we designed a spatial encoding scheme that explicitly encodes spatial proximity between spatial units. To preserve the modular structure in graphs, we developed a structure-aware self-attention mechanism that captures both global and local information. A data masking strategy was further employed to facilitate unsupervised learning. Experiments on synthetic datasets, evaluated using Adjusted Rand Index and Normalized Mutual Information, demonstrated that USGT outperformed six state-of-the-art methods. A case study on taxi GPS trajectory data in Beijing further showed that the spatial communities identified by USGT can enhance the understanding of mobility patterns and offer insights into the polycentric urban structure.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2660985" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-V40-I12-012">
+<p class="kicker">International Journal of Geographical Information Science · FORMAL_ISSUE</p>
+<h3>A geographically neural network weighted regression with spatial autoregressive model: model design, estimation, and variable selection</h3>
+<p>Feng Chen; Qin Hu; Yu Zhou</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I12</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2662374</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2662374" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2662374" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A geographically neural network weighted regression with spatial autoregressive model: model design, estimation, and variable selection</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2662374 · 摘要来源：已核验来源</p><p class="abstract-body">Geographically weighted regression model with a spatially autoregressive term of the response variable (abbreviated to GWR-SAR model) is a powerful tool to tackle spatial nonstationarity in spatial autocorrelation and regression relationships. Generally, its estimation uses the weighted least squares. However, these weights are usually determined by the predetermined function in simple forms, which may compromise estimation accuracy for complex spatial relationships. The variable selection is important for the GWR-SAR model to decide whether the SAR term should be included to account for spatial autocorrelation and whether some of its coefficients should be identified as zero for constructing a more appropriate model. Taking these two issues into consideration, we design a data-driven model–the geographically neural network weighted regression with spatial autoregressive (GNNWR-SAR) model. Our model combines the spatial two-stage least squares and neural networks to adaptively capture complex spatial relationships for better estimation, and uses the adaptive Lasso to select variables for model specification. A simulation study demonstrates that our proposed GNNWR-SAR model outperforms the GWR-SAR model in fit, estimation, identifying the pre-designed zero coefficients for the data generated with multicollinearity, and handling spatial autocorrelation. The Boston housing price analysis justifies the applicability of our proposed GNNWR-SAR model.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2662374" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<section class="issue" id="delta-reg-072"><h3>Data Mining and Knowledge Discovery · 2026-V40-I6 · 差异 14 条</h3>
+<p>已见表期次出现目录差异，只列出增量，不重印整期。 原简报：<a href="../../../../releases/DAILY-20261012-115608-25d232eb/2026/10/2026-10-12_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC12%E7%BB%84.html">2026-10-12 第 12 组</a>（Commit_ID DAILY-20261012-115608-25d232eb）。</p>
+<article class="paper" id="REG-072-DELTA-001">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Feature selection for partial multi-label learning via noise removal and dynamic label correlation</h3>
+<p>Zhenzhen Sun; Shuhao Shan; Yuanlong Yu</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01279-8</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01279-8" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01279-8" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Feature selection for partial multi-label learning via noise removal and dynamic label correlation</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01279-8 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">As an emerging weakly supervised learning paradigm, partial multi-label learning (PML) aims to derive robust predictors from multi-label data with noisy labels. However, apart from label noise, multi-label data usually contain thousands of feature dimensions. Existing PML methods overlook the curse of dimensionality caused by high-dimensional features, which prevents their models from achieving optimal performance. To address the above issues, this paper proposes a novel partial multi-label feature selection method named PMFS-NRDLC, which unifies label noise removal and dimensionality reduction within a single optimization framework. First, by fully utilizing the exclusive prior of PML label noise, we construct a position-constrained regression model with strict zero constraints on noise terms corresponding to non-candidate labels, which fundamentally avoids spurious confidence assignment and achieves precise label denoising. Second, we introduce feature-space manifold topology under the smoothness assumption to regularize label confidence learning, ensuring consistent local structural characteristics between original features and estimated label confidences. Meanwhile, we design an iterative dynamic label graph update strategy to capture time-varying latent label correlations, and further regularize feature weights to guarantee that correlated labels share similar feature importance. Finally, we adopt the l_2,1-norm to impose sparse constraints on feature weights to implement embedded feature selection. Extensive experiments on various benchmark datasets demonstrate that PMFS-NRDLC consistently outperforms state-of-the-art competitors.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01279-8" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-002">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>NoDE: noise-decorrelation embedding for robust long-term multivariate time series forecasting</h3>
+<p>Minhyuk Lee; Hyekyung Yoon; Myungjoo Kang</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01281-0</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01281-0" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01281-0" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>NoDE: noise-decorrelation embedding for robust long-term multivariate time series forecasting</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01281-0 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">In long-term multivariate time–series forecasting, longer input windows are often assumed to help. However, on some standard benchmarks we observe that, for certain model–dataset combinations, performance becomes non-monotonic and unstable as the look-back length grows. Taking a data-mining perspective, we first characterize correlated input noise on the Weather benchmark, a widely used multivariate forecasting dataset. Residual-denoising analyses on this dataset show that, for some variables and time periods, input perturbations exhibit substantial short-lag autocorrelation rather than behaving as white noise. Building on this evidence, we provide a window-conditional second-order interpretation that relates whole-window embeddings to variance inflation (for linear forecasters) and curvature-dependent bias (for nonlinear forecasters) arising from residual lag covariance under temporally correlated perturbations, and discuss how this interpretation connects to both squared and absolute error criteria used in evaluation. To address this issue in real-world datasets, we introduce NoDE (Noise-Decorrelation Embedding), a simple and model-agnostic structured linear embedding that reduces effective lag covariance via downsampling, permutation-based reshaping (shuffle/unshuffle), and shared affine mappings, while preserving a drop-in interface to common backbones. Our protocol automatically selects the downsampling window in a data-driven manner through a two-stage procedure: candidate resolutions are proposed based on ACF-energy statistics, and the final choice is made via a lightweight quick-train validation. An explicit no-op option is included to disable NoDE when downsampling is not beneficial. Comprehensive experimental evaluations validate that NoDE stabilizes performance under long look-back windows across multiple datasets and backbone families (Transformer, CNN, and MLP). In addition, the protocol’s ability to automatically activate or deactivate NoDE via a no-op option allows it to support standard, patch-wise, and multi-scale front-ends through the same selection interface, enabling robust and architecture-agnostic deployment. Code and models are open-source at https://github.com/lmh9507/NoDE.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01281-0" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-003">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Meta additive model: interpretable sparse learning with auto weighting</h3>
+<p>Xuelin Zhang; Xinyue Liu; Hong Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01274-z</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01274-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01274-z" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Meta additive model: interpretable sparse learning with auto weighting</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01274-z · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Sparse additive models have attracted much attention in high-dimensional data analysis due to their flexible representation and strong interpretability. However, most existing models are limited to single-level learning under the mean-squared error criterion, whose empirical performance can degrade significantly in the presence of complex noise, such as non-Gaussian perturbations, outliers, noisy labels, and imbalanced categories. The sample reweighting strategy is widely used to reduce the model’s sensitivity to atypical data. However, it typically requires prespecifying the weighting functions and manually selecting additional hyperparameters. To address this issue, we propose a new meta additive model (MAM) based on the bilevel optimization framework, which learns data-driven weights of individual losses by parameterizing the weighting function via an MLP trained on meta data. MAM is capable of a variety of learning tasks, including variable selection, robust regression estimation, and imbalanced classification. Theoretically, MAM provides guarantees for optimization convergence, algorithmic generalization, and variable selection consistency under mild conditions. Empirically, MAM outperforms several state-of-the-art additive models on both synthetic and real-world data under various types of corruption. The implementation is available at https://github.com/zxlml/MAM.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01274-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-004">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Self-distilled label graph learning for adaptive multi-label feature selection in biological data</h3>
+<p>GuoRong Chen; Na Wu; Chen Hao</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01280-1</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01280-1" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01280-1" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Self-distilled label graph learning for adaptive multi-label feature selection in biological data</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01280-1 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Multi-label feature selection (MFS) is vital for high-dimensional biological data analysis, where samples such as genes or proteins are annotated with multiple functional labels. A major challenge in this setting is that MFS methods must identify informative features while simultaneously modeling complex, and often noisy,inter-label dependencies. Existing MFS methods, however, suffer from three critical limitations in real-world biological applications: (i) prevalent annotation noise, which compromises model reliability; (ii) limited integration of domain-specific knowledge, leading to biologically implausible or spurious label dependencies; and (iii) instability in hierarchical dependency modeling, which propagates errors across prediction stages. To address these challenges, we propose Self-Distilled Label Graph Learning for Adaptive Multi-Label Feature Selection (SDMFS), a unified optimization framework that simultaneously performs feature selection and adaptive label graph learning. First, a self-distillation mechanism generates temporally smoothed teacher targets from the model’s own historical predictions, mitigating annotation noise and stabilizing optimization. Second, an adaptive prior-guided label graph learning module integrates empirical label prior knowledge with data-driven label dependency discovery, ensuring the learned structures are both reliable and interpretable. Finally, the framework jointly leverages these modules to select discriminative features that preserve functional relationships across labels. We develop an efficient alternating minimization algorithm with guaranteed convergence and demonstrate, through extensive experiments on seven benchmark biological datasets, that SDMFS consistently outperforms state-of-the-art MFS methods in predictive performance, robustness, and biological interpretability.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01280-1" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-005">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Weighting disagreements with likelihood for boolean matrix factorization and correlation clustering</h3>
+<p>Nikolaj Tatti; Florian Adriaens</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01278-9</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01278-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01278-9" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Weighting disagreements with likelihood for boolean matrix factorization and correlation clustering</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01278-9 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Boolean matrix factorization is a popular technique for summarizing a binary matrix. The goal in such summary is to find k tiles that are denser than the rest of the data: a typical objective is to minimize the number of (weighted) disagreements with the input data. Another instance of minimizing weighted disagreements is correlation clustering, where we are given a graph with signed edges and are asked to partition a graph minimizing the negative intra edges and the positive inter edges. We argue that weighting disagreements in both cases is crucial, especially for sparse datasets. This leads to a problem of selecting an appropriate weight: a non-trivial problem as we cannot use the original objective directly. To solve this issue we propose an alternative strategy: we search for results that maximize the likelihood of a simple model, based on two Bernoulli variables. We then show that we can find good solutions using a grid search. We develop 2 grid search strategies. The first approach requires O( (1 + ε ⁻¹) log ℓ ) queries, where ℓ is the size of the input, and yields (1 + ε )α guarantee if we can α-approximate the original weighted disagreement problem. The second approach is a pruning technique, based on fractional programming, that reduces the number of queries significantly in practice, especially for small ε. This approach yields (1 + ε ) approximation guarantees, if we can solve the original weighted disagreement problem exactly. We demonstrate empirically that weighting disagreements produces more accurate results, and study the cases where the grid search yields better likelihood scores than the selected baselines.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01278-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-006">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Core-driven local community detection in multiplex networks via seed optimization and multilayer modularity</h3>
+<p>Yuxian Zhang; Haiyan Guo; Jing Xiao</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01283-y</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01283-y" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01283-y" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Core-driven local community detection in multiplex networks via seed optimization and multilayer modularity</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01283-y · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Local community detection in multiplex networks faces two critical challenges. First, the result is sensitive to the query seed position. A core seed yields more accurate detection than a peripheral one. Second, nodes near community boundaries often have ambiguous memberships, making their community assignment difficult. These issues limit the accuracy and robustness of existing methods. To address these issues, this paper proposes MLCD-CND (Local Community Detection in Multiplex Networks via Core Node Detection), a two-stage method for local community detection in multiplex networks. In the first stage, MLCD-CND mitigates seed dependency by detecting high-quality core nodes through a novel Node Relation Strength metric, which integrates cross-layer structural similarity (via Jaccard Similarity Coefficient) and interaction density (via Node Influence Area Density). These core nodes replace the initial query seed to form a robust initialization. In the second stage, the algorithm expands the community by optimizing a hybrid metric that balances multiplex local modularity and community relation strength, effectively preventing over-expansion into sparse regions. The experimental results demonstrate that MLCD-CND improves the performance of the F-score by up to 72% compared to the baseline model. The method effectively addresses seed dependency and over-expansion, offering robust performance across diverse networks.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01283-y" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-007">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Extending PPCEF: probabilistically plausible counterfactual explanations for regression and heterogeneous tabular data</h3>
+<p>Oleksii Furman; Ł.ukasz Lenkiewicz; Maciej Zięba</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01286-9</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01286-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01286-9" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Extending PPCEF: probabilistically plausible counterfactual explanations for regression and heterogeneous tabular data</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01286-9 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">The contribution of PPCEF, introduced in our earlier conference paper, generates probabilistically plausible counterfactual explanations for differentiable classifiers on numerical tabular data by combining an unconstrained optimization objective with conditional Normalizing Flow density estimation. This article extends that framework in three directions. First, it adapts the validity objective to regression, enabling counterfactuals to target continuous outcomes while satisfying a density-based plausibility condition. Second, it supports heterogeneous tabular data through dequantization, Gumbel-Softmax relaxation, and post-optimization quantization of categorical features. Third, it incorporates optional actionability constraints for immutable and monotonic features. We evaluate the regression and mixed-data extensions on five additional mixed-type classification datasets and five regression datasets, using linear and non-linear predictors and corresponding mixed-data and regression baselines, and provide new regression-regularization and density-threshold sensitivity analyses. Across the added settings, PPCEF generally achieves high validity and probabilistic plausibility.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01286-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-008">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>ASE-TS: adaptive spectral enhancement for time series forecasting with deep learning models</h3>
+<p>Jiayi Zhu; Zhihua Ding; Weiqiang Sun</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01287-8</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01287-8" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01287-8" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>ASE-TS: adaptive spectral enhancement for time series forecasting with deep learning models</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01287-8 · 摘要来源：已核验来源</p><p class="abstract-body">Time series forecasting is crucial in many fields. Mid-to-high-frequency components capture short-term variations in a time series, thus are important for improved forecasting performance. Existing representative models tend to under-utilize low-amplitude mid-to-high-frequency when the spectrum is dominated by low-frequency energy. This leads to suboptimal forecasting performance. To tackle these issues, we propose ASE-TS, a novel multivariate time series forecasting framework based on Adaptive Spectral Enhancement (ASE). ASE consists of two core modules: the Spectral Enhancement Module, which adaptively amplifies informative low-energy mid-to-high-frequency components to reduce their under-utilization, and the Spectral Restoration Module, which restores the original spectral energy distribution and prevents distortion. Owing to its modular design, ASE serves as a general frequency-domain enhancement strategy that can be integrated into various time series forecasting models. Extensive experiments on eight real-world datasets show that ASE-TS achieves superior forecasting accuracy and empirically reduces the under-utilization of low-energy mid-to-high-frequency components. To ease reproducibility, the code is available at https://github.com/zhujiayi18161778290/ASE_TS.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01287-8" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-009">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Fast federated time series classification using rocket kernels and closed-form classifiers</h3>
+<p>Casella, Bruno; Fonio, Samuele; Sciandra, Lorenzo; Gallicchio, Claudio; Aldinucci, Marco; Polato, Mirko; Esposito, Roberto</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01282-z</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01282-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01282-z" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Fast federated time series classification using rocket kernels and closed-form classifiers</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01282-z · 摘要来源：已核验来源</p><p class="abstract-body">Fed2RC is a fully federated, gradient-free method for Time Series Classification (TSC) that leverages Rocket kernels and the exact aggregation of ridge regression statistics through the closed-form solution. We propose two extended versions of Fed2RC: Fed2RC⁺and MiniFed2RC. Fed2RC⁺is more accurate than Fed2RC in the multiclass scenario as it enhances the feature selection step via a confidence score for each one-versus-rest classifier. MiniFed2RCemploys MiniRocket, a fast and nearly deterministic version of Rocket, for feature extraction by averaging the biases, the sole source of randomness. Extensive experiments on the UCR benchmark demonstrate that Fed2RC⁺and MiniFed2RCachieve state-of-the-art results, under both i.i.d. and non-i.i.d. distributions, cross-silo and cross-device scenarios, and with low computation and communication costs. Code to reproduce the experiments can be found at: https://github.com/CasellaJr/Fed2RC.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01282-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-010">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Sentiment analysis in the last decade: review of state of the art and open research challenges</h3>
+<p>Devshri Oza; Ankit Thakkar</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01293-w</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01293-w" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01293-w" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Sentiment analysis in the last decade: review of state of the art and open research challenges</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01293-w · 摘要来源：已核验来源</p><p class="abstract-body">Sentiment Analysis (SA) has become an essential research area in Natural Language Processing (NLP), enabling the automatic identification and classification of opinions, emotions, and attitudes expressed in text. This survey uniquely synthesizes a comprehensive overview of SA by discussing dataset collection, feature representation methods such as Bag of Words (BoW), TF-IDF, word embeddings, and contextual embeddings, along with classification approaches ranging from traditional Machine Learning (ML) to Deep Learning (DL), hybrid, transformer-based models, and Large-Language Models (LLMs). Furthermore, diverse application domains, including customer review analysis, social media monitoring, politics, healthcare, finance, fake news detection, and recommendation systems, are examined. Finally, the paper outlines current challenges such as handling mixed sentiments, sarcasm, domain adaptation, and low-resource languages, while presenting future research directions. This work aims to serve as a deeper understanding of the evolution, applications, and emerging trends in SA.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01293-w" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-011">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>A new paradigm for cross-document information integration: multi-document QA via knowledge graph structuring with multi-dimensional semantic alignment</h3>
+<p>Huige Liang; Nanchang Cheng</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01288-7</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01288-7" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01288-7" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A new paradigm for cross-document information integration: multi-document QA via knowledge graph structuring with multi-dimensional semantic alignment</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01288-7 · 摘要来源：已核验来源</p><p class="abstract-body">Cross-document information integration for multi-document question answering (MDQA) requires preserving document context while aligning evidence across sources. We propose an ontology-guided knowledge graph framework that coordinates dual-chain entity-event modeling, entity canonicalization, spatiotemporal normalization, and hybrid graph-vector retrieval. The framework preserves document-level structure and links related evidence through a typed semantic schema. We evaluate it on 6709 QA instances across Finance, Medical, and Law in Chinese and English, using retrieval and generation metrics, baseline comparisons, question-type analysis, and module ablations. The reported comparisons show improvements in aggregate retrieval performance, while individual metrics and question types reveal remaining weaknesses. Ablations indicate that removing core modules substantially reduces Recall, even when local hit rates remain high. Deployment analysis identifies offline preprocessing and graph materialization as the principal costs. These findings support coordinated graph construction, normalization, and retrieval for MDQA within the evaluated settings.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01288-7" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-012">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Balancing quality and efficiency in large-scale GNN explainability via reinforcement annealing</h3>
+<p>Chen, Liangzhe; Shao, Sisi; Xu, Yinsong; Fu, Nan; Ming, Zhao</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01284-x</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01284-x" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01284-x" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Balancing quality and efficiency in large-scale GNN explainability via reinforcement annealing</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01284-x · 摘要来源：已核验来源</p><p class="abstract-body">The core challenge of explainability in Graph Neural Networks (GNNs) lies in balancing explanation quality and computational efficiency, particularly in large-scale graph tasks. Existing methods either rely on continuous relaxation, which suffers from non-convex optimization and local optima, or adopt heuristic search strategies that incur high computational cost and slow convergence. To address these limitations, we propose a scalable GNN explainability framework, termed Reinforcement Annealing (RA). Unlike conventional simulated annealing, which depends on random perturbations for state transitions, RA reformulates the search paradigm by explicitly modeling the marginal contributions of candidate substructures. This enables the construction of a biased sampling distribution that preferentially generates high-value candidates, thereby improving search efficiency without sacrificing exploration diversity. Furthermore, RA incorporates a policy-driven dynamic pruning mechanism. By treating the explanatory contribution of substructures as a feedback signal, this mechanism simultaneously guides the evolution of the sampling distribution and adaptively compresses the search space. As a result, the exploration process is transformed from an unstructured search into a goal-directed and progressively refined optimization procedure. Extensive experiments demonstrate that RA achieves superior explanation quality while significantly reducing computational cost in real-world large-scale scenarios, including large-scale graph tasks (e.g., recipe region prediction) and small-scale graph tasks (e.g., molecular structure classification).</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01284-x" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-013">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Hypergraph reasoning and clustering-based aspect enhancement for explainable recommendation</h3>
+<p>Nguyen, Quang-Huy; Pham, Duc-Hoang; Nguyen, Huy-Son; Nguyen, Cam-Van Thi; Le, Duc-Trong; Le, Hoang-Quynh</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01289-6</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01289-6" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01289-6" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Hypergraph reasoning and clustering-based aspect enhancement for explainable recommendation</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01289-6 · 摘要来源：已核验来源</p><p class="abstract-body">Explainable recommendation requires identifying the aspect-level rationales that drive user preferences, yet most existing methods rely on shallow interaction graphs or coarse-grained embeddings and thus fail to capture heterogeneous, higher-order dependencies among users, items, and aspects. We present H-CLARE, a graph-based framework that unifies hypergraph reasoning with cluster-aware representation learning to improve both interpretability and scalability. H-CLARE constructs a user-item-aspect hypergraph to model triadic semantic relations and applies a dual-stage attention mechanism to propagate information between nodes and hyperedges, producing expressive aspect-level embeddings. To mitigate data sparsity and computational cost, a multi-scale clustering module groups users and items into semantically coherent clusters, enabling efficient retrieval of aspect descriptors. Retrieved cluster-level evidence is integrated into a retrieval-augmented fine-tuning pipeline for a large language model, aligning generation with verifiable aspect signals and reducing hallucination. Experimental results on Amazon, Yelp, and Google datasets show that H-CLARE performs competitively in terms of explanation quality across diverse baselines, achieving gains of up to 4.58% in BERTScore-Precision and 8.48% in BLEURTScore while maintaining stable performance across datasets. These results demonstrate that modeling heterogeneous dependencies through hypergraph reasoning, coupled with clustering-enhanced scalability, offers a principled and effective path toward interpretable and efficient graph-based recommendation. Resources are publicly available at: https://github.com/L2R-UET/H-CLARE.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01289-6" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-DELTA-014">
+<p class="kicker">Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Granularity misalignments in time series anomaly detection</h3>
+<p>Amaia Abanda; Izaskun Oregi; Javier Del Ser</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01296-7</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01296-7" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01296-7" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Granularity misalignments in time series anomaly detection</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01296-7 · 摘要来源：已核验来源</p><p class="abstract-body">In time series anomaly detection (TSAD), the concept of anomaly granularity—whether anomalies are defined at the point or sequence level—has been widely recognized and adopted from a data-centric perspective. In this work we argue that this view is incomplete: data, models, and evaluation metrics each operate at an intrinsic granularity level, and their misalignment may affect the reliability of the reported performance comparisons and the validity of the conclusions drawn from them. To support our claims, we show that a central inconsistency observed in the literature stems from the widespread use of point-wise TSAD models (particularly forecasting- and reconstruction-based methods) to detect sequence-anomalies. These models assign scores at the level of individual timestamps, implicitly assuming that anomalous behavior manifests as isolated deviations throughout the time series. However, many sequence-anomalies are inherently collective phenomena, whose individual points may appear normal in isolation despite all being annotated as belonging to the anomalous sequence. As a result, point-wise detectors are fundamentally mis-specified for this task, leading to fragmented detections and systematic distortions in performance assessment. We formalize two classes of granularity misalignment: between data and detectors, and between detectors themselves. Through systematic experiments, we demonstrate that these misalignments substantially change the outcome of performance comparisons and can lead to conclusions that do not serve the target problem, an effect largely driven by how detection metrics reward point-wise coverage versus sequence-level consistency. Our results show that the relative standing of point-wise and sequence-wise detectors depends strongly on the granularity of the evaluation metric and on the internal structure of the labeled anomalies, so that conclusions drawn under one evaluation objective need not hold under another. Based on these findings, we argue that granularity should be treated as a primary design dimension in TSAD studies, with detectors and evaluation metrics chosen to match both the nature of the anomalies and the decision goal of the application, and that published comparisons between methods should be re-examined from this perspective.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01296-7" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-012"><h3>International Journal of Geographical Information Science · 网络首发 9 条</h3>
+<p>以下为 T&amp;F 官方 Latest articles 列表中自 11-12 核查以来新增的网络首发条目。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-012-OF-001">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>DGGS-Q: a multi-agent framework for traceable natural language querying over DGGS-indexed geospatial data</h3>
+<p>Mingke Erin Li; Steve H. L. Liang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2772039</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772039" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2772039" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>DGGS-Q: a multi-agent framework for traceable natural language querying over DGGS-indexed geospatial data</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2772039 · 摘要来源：已核验来源</p><p class="abstract-body">Natural language interfaces widen access to geospatial data, but their answers are rarely tied to explicit spatial units, and querying heterogeneous datasets requires grounding locations, resolving thematic classifications, and recovering from coverage mismatches. This paper presents DGGS-Q, a multi-agent framework that grounds natural language queries in the rHEALPix Discrete Global Grid System (DGGS). Each question specifies spatial, temporal, and thematic extents, locations resolve to cell identifiers, and spatial containment reduces to prefix matching, so aggregation, comparison, trend, and extremum queries become operations on cells. Specialized agents plan each query, replan when a step fails, and record the cells, SQL query, and validator verdict behind every answer. Evaluated on 137 benchmark queries over a peer-reviewed DGGS collection of methane emission datasets, DGGS-Q reached 96.3% single-turn task success, against 15.0% for a single agent with the same tools, and returned usable answers to all 10 dataset-mismatch queries. Locations and years were resolved almost without error, and every remaining single-turn error arose in mapping sector descriptions to a classification hierarchy. DGGS grounding makes natural language answers traceable to explicit spatial units, and aligning questions with classification hierarchies is the principal remaining challenge identified in the evaluation.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772039" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-002">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>A Voronoi-based boundary-sensitive framework for analyzing spatial accessibility across administrative and functional living areas</h3>
+<p>Jinhee Park; Hee-Chung Lee</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2771327</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2771327" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2771327" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Voronoi-based boundary-sensitive framework for analyzing spatial accessibility across administrative and functional living areas</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2771327 · 摘要来源：已核验来源</p><p class="abstract-body">This study presents a Voronoi-based boundary-sensitive framework for evaluating accessibility across administrative and functional living areas, applied to public library access in Seoul’s 116 living areas. Administrative boundaries are widely used in planning, yet accessibility measured within them differs from accessibility measured under unrestricted nearest-facility choice. We compare three analytical constructs built on a single global Voronoi tessellation: ADMIN, the administrative living-area polygons; INT, the union of the Voronoi cells generated by libraries whose home zone is the same living area; and EXT, the union of the cells intersecting each administrative zone while preserving the resident population of ADMIN. These measures are also compared with E2SFCA and V2SFCA accessibility models. Relative to the home-zone-restricted ADMIN scenario, the unrestricted EXT scenario reduces the mean minimum distance, averaged across the 116 living areas, from 310.91 m to 282.67 m and raises mean 800 m coverage from 0.9671 to 0.9879. INT delineates supply-attribution territories and is not an estimate of resident accessibility. FCA-based and Voronoi-based measures agree moderately in overall ranking but less in identifying underserved zones, indicating that boundary definition affects priority-area identification. Boundary choice should therefore be treated as a substantive analytical condition in accessibility analysis and planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2771327" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-003">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>Self-supervised urban parcel representation considering multi-semantic feature fusion of POIs</h3>
+<p>Guicheng Li; Yao Yao; Zhihui Hu; Qia Zhu; Kunkun Zhu; Chenglong Zeng; Qingfeng Guan</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2772035</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772035" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2772035" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Self-supervised urban parcel representation considering multi-semantic feature fusion of POIs</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2772035 · 摘要来源：已核验来源</p><p class="abstract-body">Precise parcel representation is essential for urban planning, resource allocation, and socioeconomic forecasting. Relying on single semantic features and annotated data limits both the quality and generalizability of parcel representations in most existing POI-based methods. This study proposes PMSF-PR, a self-supervised parcel representation learning method that incorporates multi-semantic POI feature fusion. PMSF-PR integrates POI geographic semantics, hierarchical category semantics, and textual features derived from a large language model (LLM) through a multi-semantic feature fusion mechanism that captures geographic heterogeneity. Trained via self-supervised contrastive learning without using labeled data, PMSF-PR enables large-scale parcel representation across China. In the parcel retrieval task, we built an efficient vector database and accurately identified parcels with similar functional attributes. Quantitative evaluations on three downstream tasks show that PMSF-PR outperforms single semantic baselines, improving land use classification accuracy by 3.30%–8.83%, and increasing Pearson’s R by 28.37%–46.31% for GDP estimation and 4.00%–5.58% for population density estimation. Ablation experiments further validate the effectiveness of geographic heterogeneity modeling and the integration of multiple semantic features. This study provides a scalable and label-free parcel representation method for urban spatial analysis, with promising applications in smart city development and socioeconomic forecasting.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772035" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-004">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>GELR: geographic attribution of multi-species pollen assemblages with gated attention and language-enhanced location representations</h3>
+<p>Haoyu Wang; Gengchen Mai; K. C. Arrowsmith; Shalene Jha; Jennifer A. Miller</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2772031</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772031" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2772031" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>GELR: geographic attribution of multi-species pollen assemblages with gated attention and language-enhanced location representations</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2772031 · 摘要来源：已核验来源</p><p class="abstract-body">Geographic attribution links observations to candidate locations. When the observation is a biological assemblage, such as a pollen assemblage containing multiple plant taxa, the task becomes the spatial inverse of species distribution modeling: rather than predicting species occurrence at known locations, it ranks candidate locations from an observed assemblage. Existing approaches aggregate independently modeled species distributions but do not capture assemblage-level co-occurrence and are often dominated by broadly distributed species that receive high predicted suitability across large areas, diluting the signal from geographically restricted ones. We developed Gated Attention Language-Enhanced Location Representation (GELR), a framework for direct geographic attribution. GELR uses text-derived embeddings and gated attention to down-weight broadly distributed taxa and emphasize geographically informative ones. We evaluated the framework on field-collected samples, georeferenced plant records, and simulated assemblages. On 116 held-out samples, GELR ranked the true location within the top 0.01% of the global terrestrial study area for 49.3% of samples and within the top 0.005% for 41.2%, compared with 7.8 and 4.3%, respectively, for the strongest aggregation baseline. Overall, this framework supported prediction for taxa absent during training and produced high-ranking candidate regions across six published forensic cases.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772031" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-005">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>Modeling nonlinear spatial regimes: a systematic benchmark of classical and XAI-driven approaches</h3>
+<p>Chuan Chen; Peng Luo; Liqiu Meng</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2769469</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2769469" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2769469" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Modeling nonlinear spatial regimes: a systematic benchmark of classical and XAI-driven approaches</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2769469 · 摘要来源：已核验来源</p><p class="abstract-body">Identifying discrete spatial heterogeneity (spatial regimes) is an increasingly recognized research challenge, yet most existing approaches remain tied to the linear regression paradigm, limiting their ability to detect genuinely nonlinear spatial processes. Many studies also simulate process heterogeneity without constraining variable distributions, so detected regimes may reflect form-based artifacts rather than true mechanism shifts. To address these gaps, we propose an explainable artificial intelligence (XAI) framework that integrates nonlinear predictive modeling with XAI-driven mechanism profiling to delineate spatial regimes. We evaluate it with a systematic benchmark covering key data-generating conditions, including various spatial patterns, process types (linear, nonlinear, and hybrid), and noise levels, whose critical feature is the enforcement of strict process conditions where regions exhibit different X–Y relationships while sharing approximately the same Y-value distribution. Across 3,564 experimental scenarios comparing nine algorithms, classical methods excel under predominantly linear conditions, and under hybrid ones when heterogeneity is strictly process-based, while XAI-driven approaches consistently outperform others when the process is nonlinear. Real-world applications further show that XAI methods yield spatially coherent and interpretable regimes, revealing complex mechanisms that conventional linear models fail to capture.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2769469" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-006">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>A graph attention reinforcement learning method for urban land use optimization</h3>
+<p>Runze Wu; Kai Cao; Zhong Wang; Xia Li; Wenwen Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2765811</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2765811" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2765811" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A graph attention reinforcement learning method for urban land use optimization</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2765811 · 摘要来源：已核验来源</p><p class="abstract-body">As a central element of urban planning, land use optimization is vital for the sustainable development and livability of cities. Conventional land use optimization methods are computationally expensive, non-generalizable, and struggle to capture complex spatial dependencies. This study proposes the Graph Attention Reinforcement Learning-based Land Use Optimization (GARL-LUO) model, which integrates a Graph Attention Network (GAT) with Deep Reinforcement Learning (DRL). By framing land use optimization (LUO) as a sequential graph decision-making process, the model captures multi-scale spatial relationships and learns a transferable policy that eliminates the need for repetitive de novo computation. The optimization objective focuses on maximizing spatial accessibility and compatibility. Extensive experiments on synthetic datasets demonstrated that GARL-LUO consistently outperformed the Genetic Algorithm (GA) and other benchmarks. Notably, by shifting the optimization paradigm from iterative search to a direct constructive process, GARL-LUO accelerated computation by orders of magnitude while maintaining superior solution quality, exhibiting robust zero-shot generalization. A real-world case study in Singapore further confirmed the model’s robustness and its potential as a high-performance tool for adaptive, intelligent urban planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2765811" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-007">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>Spatial pattern entropy: a symbolic measure for continuous spatial data</h3>
+<p>Yangyang Lei; Wenbo Lyu; Pengcheng Zhang; Daming Xu; Zehua Zhang; Xiao Li; Yongze Song; Yiming Qin; Tianyu Yuan; Wufan Zhao</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2757205</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2757205" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2757205" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatial pattern entropy: a symbolic measure for continuous spatial data</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2757205 · 摘要来源：已核验来源</p><p class="abstract-body">Quantifying structural information in spatial data remains a fundamental challenge, particularly for continuous variables whose complexity is not adequately captured by discretization-based entropy measures. Existing spatial entropy formulations mainly target categorical data or rely on ad hoc binning, which may obscure fine-scale organization and weaken structural signals. This study introduces spatial pattern entropy (SPE), an information-theoretic measure designed for continuous spatial data. SPE reconstructs the phase space of a continuous spatial variable and encodes local structural variations through differential operations, classifying successive changes into ascending, descending, or stationary patterns. Information-theoretic quantities are subsequently derived from the distribution of these symbolic patterns. The resulting entropy is theoretically bounded by the finite number of admissible symbolic patterns, ensuring numerical stability and enabling direct comparison of complexity across datasets. By transforming continuous magnitudes into symbolic patterns, SPE avoids arbitrary class boundaries while retaining essential configurational information. Experiments on synthetic and real-world data show that SPE captures complexity with greater discriminability than conventional entropy measures and effectively detects nonlinear associations, supporting its use as a scalable method for analyzing continuous spatial data.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2757205" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-008">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>GeoProbe: layer-wise probing of core geospatial concepts in large language models</h3>
+<p>Bing Zhou; Junbo Wang; Yifan Yang; Lei Zou; Yuhao Kang; Xiao Huang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2756583</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2756583" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2756583" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>GeoProbe: layer-wise probing of core geospatial concepts in large language models</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2756583 · 摘要来源：已核验来源</p><p class="abstract-body">Whether large language models (LLMs) encode geographic knowledge or merely reproduce statistical associations among place names is an open question. Existing geospatial benchmarks score end-to-end outputs and rarely diagnose where and how established geospatial concepts reside within the model. This paper introduces GeoProbe, a concept-driven, layer-wise probing framework that trains linear and multi-layer perceptron probes on the frozen hidden states of LLMs. The probes target four core geospatial concepts: distance decay, local spatial autocorrelation, hierarchical containment, and topological relations. We probed every layer of 20 open-weight models (BERT-large, 340 M; Llama-3.x and Qwen-2/3, 0.5B–72B parameters) under three prompt levels. We found that geospatial signals concentrate at characteristic depths, that recoverability scales with prompt complexity and generally with model size, and that Llama outperformed Qwen at matched scale on most tasks, though the gap narrowed or reversed on topology and under complex prompts. BERT remained a strong baseline, beating the largest LLMs on topological relations and on hierarchical containment under naïve and simple prompts. These findings provide the first layer-wise account of where geospatial concepts reside in foundation models, guide backbone and layer choice for GeoAI, and motivate spatially explicit design.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2756583" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-012-OF-009">
+<p class="kicker">International Journal of Geographical Information Science · ONLINE_FIRST</p>
+<h3>CartoGenT: a generative multiscale transformer framework for the amalgamation of vector-based building footprints</h3>
+<p>Haitao Wang; Haoran Wang; Yongyang Xu; Liang Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/13658816.2026.2760880</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2760880" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/13658816.2026.2760880" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>CartoGenT: a generative multiscale transformer framework for the amalgamation of vector-based building footprints</strong></p><p class="abstract-meta">期刊：International Journal of Geographical Information Science · DOI：10.1080/13658816.2026.2760880 · 摘要来源：已核验来源</p><p class="abstract-body">The amalgamation of buildings is a key operation in cartographic generalization for producing clear and coherent multiscale maps. Existing learning-based approaches either process rasterized representations, leading to geometric precision loss during raster-to-vector conversion, or employ discriminative models that frame amalgamation as classification or component selection, resulting in topologically inconsistent outputs when matching discrete geometric elements. In this study, we proposed CartoGenT, a generative Transformer framework for amalgamating vector-based building footprints. CartoGenT encodes building groups with coordinate-level spatial features and a scale-adaptive abstraction module to capture contextual dependencies across scales. It then reconstructs amalgamated polygons by jointly predicting vertex coordinates and their connectivity through matching, supporting connectivity-aware vector polygon generation. Experiments using Great Britain vector data showed that CartoGenT achieved an SBR IoU of 0.812, an IoU of 0.754, a TFD of 0.448 radians, and a VCR of 0.901, while producing no null predictions in the main experiment. Results demonstrated that generative modeling enables direct synthesis of connectivity-aware vector geometries, overcoming the precision loss of raster-to-vector conversion and the selection dilemma of discriminative approaches, thereby offering a promising paradigm for cartographic generalization.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2760880" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-042"><h3>Big Earth Data · 网络首发 15 条</h3>
+<p>以下为 T&amp;F 官方 Latest articles 列表中自 11-12 核查以来新增的网络首发条目。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-042-OF-001">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>A high-spatial-resolution (30 m) dataset of collectable crop straw resources in China</h3>
+<p>Jingying Fu; Jianglei Zhang; Gang Lin; Yitong Yin; Xuanye Wu; Weiwei Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2740847</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2740847" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2740847" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A high-spatial-resolution (30 m) dataset of collectable crop straw resources in China</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2740847 · 摘要来源：已核验来源</p><p class="abstract-body">Crop straw is an important agricultural biomass resource for bioenergy production, nutrient cycling, and carbon cycle research. However, existing datasets for China are mostly limited to annual statistics at administrative-unit scales, constraining spatially explicit and seasonal analyses. Here, we present a high-spatial-resolution (30 m) dataset of collectable crop straw resources in China. Using 2022 prefecture-level production statistics for 25 major crop types, we estimated straw resources based on Straw-to-Grain Ratio (SGR) and Collection Ratio (CR) parameters compiled from published studies and official technical documents. A statistics-driven framework was developed in which annual crop-specific resources were first temporally disaggregated using regional crop calendar information and then aggregated into corresponding cropland allocation classes. The resulting prefecture-level monthly resource amounts were then uniformly allocated to eligible 30 m cropland pixels under multiple land use/land cover (LUCC) constraints. Multiple SGR scenarios and five LUCC-constrained allocation pathways were designed to characterize SGR-related parameter sensitivity and LUCC-related spatial allocation uncertainty. Under the mean-SGR scenario, the theoretical straw resource, representing total straw generation before collection constraints, was estimated at approximately 1.05 × 10⁹ t, while the collectable straw resource, after accounting for crop-specific collection ratios, reached approximately 8.20 × 10⁸ t. The released products include statistical summaries, parameter tables, LUCC data, and annual and monthly 30 m raster datasets in GeoTIFF and NetCDF formats, supporting biomass energy assessment, waste valorization, and regional carbon cycle research.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2740847" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-002">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Ontology-guided knowledge graph construction and Graph-CoT inference for Earth-Mars analogical research</h3>
+<p>Kaiyue Luo; Sicong Liu; Xiaohua Tong; Jiang Long; Yonggang Xiong; Kecheng Du; Jie Zhang; Jiaxi Liang; Yanmin Jin</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2750007</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2750007" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2750007" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Ontology-guided knowledge graph construction and Graph-CoT inference for Earth-Mars analogical research</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2750007 · 摘要来源：已核验来源</p><p class="abstract-body">Comparative planetology elucidates the complex history of Martian systems by comparing them with well-understood terrestrial analogues. This Earth-Mars analogical approach forms the foundation for understanding Martian evolution and habitability. However, current research relies heavily on manual, qualitative expert comparisons, which are difficult to scale and prone to semantic fragmentation. Furthermore, the growing volume of literature and disparate interdisciplinary terminology impede efficient synthesis. Existing automated extraction techniques struggle with conceptual mismatches between Earth science and planetary science, while general-purpose Large Language Models (LLMs) lack rigorous factual constraints, often generating scientific hallucinations. To address these bottlenecks, we introduce the Mars-Earth Analogy Knowledge Graph (MEA-KG), an ontology-guided neuro-symbolic framework designed for precise, automated knowledge discovery. Specifically, a multi-scale domain ontology serves as a cognitive skeleton to coordinate a dual-pipeline extraction mechanism. This core integrates Schema-Retrieval-Augmented Generation (Schema-RAG) via a fine-tuned LLM with a deterministic self-correction protocol. Quantitative evaluations demonstrate that this constrained strategy achieves a Micro-F1 score of 0.7792, significantly outperforming traditional supervised baselines and unconstrained foundational models. The resulting knowledge graph, comprising over 12,000 entities, transforms unstructured scientific literature into a highly structured semantic network. Crucially, coupled with interactive visualizations, MEA-KG incorporates a novel Graph-Augmented Chain-of-Thought (Graph-CoT) reasoning engine. By grounding inferences in explicit topological evidence, the framework shifts the paradigm from manual keyword searches to automated, hallucination-free hypothesis generation, thereby empowering the scientific interpretation of Martian data and offering robust decision support for future deep space exploration. The code is available at https://github.com/Keiyoo0102/MEA-KG.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2750007" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-003">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>GeoAI for urban analytics: opportunities and challenges</h3>
+<p>Ting Han; Meiliu Wu; Yimin Chen; Mingshu Wang; Mingyu Zhu; Zixin Feng; Qunshan Zhao; Fengjiao Li; Quang Cuong Doan</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2726000</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2726000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2726000" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>GeoAI for urban analytics: opportunities and challenges</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2726000 · 摘要来源：已核验来源</p><p class="abstract-body">Geospatial Artificial Intelligence (GeoAI) has rapidly emerged as a powerful paradigm for understanding complex urban systems by integrating multi-source geospatial data with advanced artificial intelligence techniques. The growing availability of urban big data has created unprecedented opportunities for large-scale and fine-grained urban analysis. However, research in this field remains fragmented across heterogeneous data ecosystems, methodological paradigms, and disciplinary communities. This review synthesizes recent advances in GeoAI for urban analytics from a unified perspective. We first examine the comprehensive urban data ecosystem and discuss how diverse geospatial data sources collectively enable new forms of urban observation. We then review emerging GeoAI learning paradigms, with particular attention to the development of geospatial foundation models (GFMs) that support transferable spatial representation learning across heterogeneous data modalities. Building on these developments, we discuss how GeoAI reshapes the analytical framework of urban research by enabling scalable knowledge extraction, spatial reasoning, and data-driven urban intelligence. Finally, we highlight key challenges for responsible GeoAI. By integrating perspectives across data, models, and urban systems, this review provides a conceptual framework for understanding the evolving role of GeoAI in urban science and outlines future directions toward scalable, trustworthy, and foundation-model-driven urban intelligence.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2726000" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-004">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Strait of Hormuz ship dataset (2026): Sentinel-1 monitoring with integrated AI and thresholding method</h3>
+<p>Wenxing He; Libo Wang; Yinxia Cao; Fenzhen Su; Dongjie Fu; Qinyou Hu; Nan Xu; Haoyu Wang; Yifu Ou; Chunpeng Chen; Junjie Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2749201</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2749201" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2749201" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Strait of Hormuz ship dataset (2026): Sentinel-1 monitoring with integrated AI and thresholding method</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2749201 · 摘要来源：已核验来源</p><p class="abstract-body">The Persian Gulf and its outlet, the Strait of Hormuz, are critical maritime corridors for global energy transportation. The escalation of the US-Iran conflict in late February 2026 and the consequent disruption of maritime navigation in the Strait of Hormuz have raised an urgent demand for timely monitoring of vessel activities across the Persian Gulf. This study constructs a ship dataset by interpreting all available Sentinel-1 radar images (628 scenes) covering the Persian Gulf and the adjacent Strait of Hormuz from February 1 to April 25, 2026. We propose a dual-branch ship detection method that integrates a lightweight AI-based branch and a threshold-based branch. Ship detection results obtained from the two branches are post-processed through ocean masking, morphological filtering, and intersection-over-union-based matching to suppress false alarms and improve detection reliability. The processed ship data are further aggregated into regular 0.1° grids. For each grid cell, we calculate the observed average count (OAC) metric by normalizing ship counts with the number of valid satellite observations, thereby mitigating biases caused by uneven satellite revisit frequency. Manual validation over 40 randomly selected 0.5° × 0.5° regions demonstrates that the finalized ship dataset achieves a user’s accuracy of 92.4%, a producer’s accuracy of 94.0%, and an F1-score of 93.2%. This dataset provides an independent and reproducible basis for monitoring shipping disruptions, assessing geopolitical risks, and supporting research on maritime safety, ship emissions, and energy transport security under evolving geopolitical crises. The dataset introduced in this study is available at https://doi.org/10.5281/zenodo.22335182.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2749201" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-005">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>From the Swiss Data Cube to Living Switzerland – a first step towards a national Digital Twin of the Environment</h3>
+<p>Gregory Giuliani; Charlotte Poussin; Richard Lucas; Sébastien Chognard; Bruno Chatenoux; Yaniss Guigoz; Audrey Lambiel; Mona Bonnier; Pablo Timoner; Florian Franziskakis; Ioannis Manakos; Nataliia Kussul; Andrii Shelestov; Anthony Lehmann; Carole Planque</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2759389</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759389" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2759389" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>From the Swiss Data Cube to Living Switzerland – a first step towards a national Digital Twin of the Environment</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2759389 · 摘要来源：已核验来源</p><p class="abstract-body">Over the past decade, Earth Observation Data Cubes (EODCs) have transformed environmental monitoring by providing standardized access to satellite data in an analysis-ready data (ARD) format and enabling large-scale, reproducible Earth Observation (EO) analytics. However, most EODCs remain primarily focused on data access and retrospective analysis, while environmental challenges increasingly require integrated, dynamic, forward-looking and decision-oriented information systems. In response to this challenge, Switzerland is evolving the Swiss Data Cube (SDC), a national EODC operating since 2016, towards Living Switzerland, a next-generation Digital Twin (DT) of the environment based on the Living Earth framework. The conceptual foundations, system architecture, and initial proof-of-concept implementation of Living Switzerland are presented here. Building on the SDC infrastructure and leveraging EO foundation models, Environmental Descriptors (ED), and semantically explicit land descriptions, the framework provides a common basis for generating annual land cover maps and change-detection products, as well as the integration of ecosystem accounting layers, landscape indicators, and forecasting capabilities within a common semantic framework. This proof of concept demonstrates the feasibility of the framework by implementing it for Switzerland, where nationally consistent annual land cover maps at 10 m spatial resolution were generated to establish a consistent environmental baseline. Beyond land cover monitoring, the framework is designed to integrate environmental, climatic, socio-economic, and administrative information within a Driver–Pressure–State–Impact–Response (DPSIR) framework. Future developments will extend these capabilities towards scenario-based assessment and forecasting of environmental trajectories, with the longer-term objective of establishing a national DT of the Swiss environment. Grounded in Open Data, Open-Source software, international standards, and FAIR and TRUST principles, Living Switzerland represents an initial step towards an operational national DT of the environment and illustrates how the next generation of EODCs can evolve from data infrastructures into integrated environmental intelligence systems.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759389" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-006">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Exploring variation of ionospheric nonlinear dynamics in response to earthquakes</h3>
+<p>Shengbo Chen; Zibo Wang; Xitong Xu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2763186</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2763186" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2763186" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Exploring variation of ionospheric nonlinear dynamics in response to earthquakes</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2763186 · 摘要来源：已核验来源</p><p class="abstract-body">Earthquakes can perturb the upper atmosphere, but whether earthquake-adjacent ionospheric disturbances involve systematic changes in nonlinear TEC dynamics remains unclear. We estimate the maximum Lyapunov exponent (MLE), a state-space measure of local trajectory divergence and short-term predictability, from detrended three-day GNSS-derived total electron content (TEC) segments. The analysis includes event-centered records for 67 earthquakes with Mw ≥ 6.0 during 2017–2021 and 47 station-year records from 29 stations for annual-scale validation. In the event-centered analysis, anomalous MLE values are detected within 30 days of 60 earthquakes, and their temporal concentration remains stable under alternative anomaly thresholds and matching windows. At the annual scale, 40 of 55 retained earthquakes are accompanied by MLE anomalies, yielding an observed hit rate of 72.73%, compared with a randomized-earthquake-time mean of 35.41%. The MLE framework also produces a higher ROC-AUC and a clearer observed-to-randomized separation than the conventional amplitude-based procedures examined. The earthquake-window association persists after simultaneous adjustment for Kp, Dst, IMF Bz, solar-wind speed, dynamic pressure, AE, F10.7, station effects, and year effects, and remains evident under strict quiet-time selection and propagation of MLE-estimation uncertainty. Latitude-matched far-field stations do not reproduce the enhanced hit rate observed near the earthquake source regions. MLE-anomalous segments are additionally characterized by stronger residual TEC variability, steeper short-timescale gradients, and greater relative spectral power at periods of 5–60 min, linking elevated MLE to measurable changes in TEC behavior. These findings identify elevated MLE as an empirically interpretable marker of a less predictable TEC dynamical regime that occurs preferentially near the selected earthquakes. While its physical source and specific coupling pathway remain to be determined, MLE provides a statistically testable complement to conventional TEC anomaly measures and offers a new diagnostic for investigating seismic ionospheric dynamics.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2763186" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-007">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>A data-driven framework for in-stream wetland suitability modelling using multi-source geospatial data</h3>
+<p>Pamela Guamán-Pintado; Merle Muru; Evelyn Uuemaa</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2758433</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2758433" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2758433" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A data-driven framework for in-stream wetland suitability modelling using multi-source geospatial data</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2758433 · 摘要来源：已核验来源</p><p class="abstract-body">Wetlands provide essential ecosystem services, including the mitigation of non-point source agricultural pollution. In-stream wetlands, defined here as wetlands intersecting mapped streams, represent a targeted nature-based solution, but implementing them requires spatially explicit, scalable identification of suitable locations. This study presents a framework for in-stream wetland suitability modelling based on knowledge-driven and data-driven approaches using multi-source Earth data. We compare the Analytic Hierarchy Process (AHP) and Random Forest (RF) using local and global geospatial datasets at 10 m and 50 m resolutions in Estonia. We considered five environmental predictors: slope, topographic wetness index, flow accumulation, soil organic carbon, and clay content. The models produced continuous wetland suitability maps, from which we identified potential in-stream wetland locations through GIS-based post-processing. We used a validation reference dataset combining historical wetland maps from 1935 to 1939 and existing wetland data to assess whether the models captured environmental conditions associated with wetland occurrence. Results show that both approaches produced consistent spatial patterns, although RF distinguished suitable and unsuitable areas more clearly. The choice of input geospatial dataset influenced model performance more than spatial resolution, with local datasets consistently outperforming global datasets. These findings demonstrate the importance of high-quality geospatial datasets for reliable wetland suitability modelling and the potential of machine learning to complement expert-based approaches, supporting transferable, data-driven frameworks for ecosystem restoration planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2758433" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-008">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Rising frequency of hot–dry–windy conditions in Central Asia</h3>
+<p>Zhichao Zhang; Yaning Chen; Zhi Li; Yang Wang; Yupeng Li; Yifeng Hou; Chuan Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2749188</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2749188" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2749188" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Rising frequency of hot–dry–windy conditions in Central Asia</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2749188 · 摘要来源：已核验来源</p><p class="abstract-body">Compound hot–dry–windy (HDW) conditions combine high temperature, low relative humidity and sufficient wind speed, but estimates of their historical change depend on how the event is defined. Cropland-weighted exposure estimates additionally depend on land-cover representation. We combined hourly ERA5-Land data for 1980–2025, NOAA GHCNh observations, cropland masks and 12 NEX-GDDP-CMIP6 models across Central Asia. Operational HDW frequency increased by 2.485 d·decade^−1. Strict synchronous-hourly and daily-scale proxy definitions also produced significant positive trends. At the core absolute thresholds, paired moving-block bootstrap analysis supported the diagnostic trend-removal ordering temperature &gt; relative humidity &gt; wind under both operational and synchronous-hourly definitions. This ordering was not universal. Temperature had the largest point estimate in all 27 neighbouring absolute-threshold combinations, with paired separation from both other components supported in 25 of 27 combinations. Relative humidity ranked first under all six local percentile definitions. GHCNh observations supported the directions of temperature, humidity and compound-frequency changes at monitored locations, but wind-trend agreement was weaker. Historical cropland-weighted frequency increased under fixed and dynamic masks. Following historical evaluation, daily-scale CMIP6 proxies projected late-century regional anomalies of +3.80 and +9.70 d·yr^−1 under SSP2-4.5 and SSP5-8.5. Corresponding fixed-mask cropland-weighted anomalies were +1.96 and +5.42 d·yr^−1. Regional scenario signals persisted under leave-one-model-out tests, while historical-performance filtering preserved the regional medians and the cropland-weighted scenario contrast. Thus, Central Asian HDW frequency increased under all tested definitions, whereas component ordering and exposure magnitude remained definition- and dataset-dependent. The trend-removal diagnostics are statistical rather than causal.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2749188" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-009">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Coupled water–sediment modeling in the Yellow River Basin using a physics-guided LSTM–GNN framework incorporating river network topology</h3>
+<p>Shiqiong Li; Haiyan Yang; Taihua Wang; Dawen Yang; Jun Xia</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2746174</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2746174" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2746174" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Coupled water–sediment modeling in the Yellow River Basin using a physics-guided LSTM–GNN framework incorporating river network topology</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2746174 · 摘要来源：已核验来源</p><p class="abstract-body">The Yellow River Basin (YRB) is among the most water-scarce, sediment-laden, and human-impacted river basins worldwide, where water–sediment processes exhibit strong spatiotemporal variability. Process-based hydrological models provide physically interpretable representations of these processes but are computationally intensive for large-scale and multi-scenario applications. Deep learning offers an efficient alternative, yet purely data-driven models often lack physical constraints and struggle to represent hydrological mechanisms. To address these limitations, this study proposes a process-model informed LSTM–GNN (Long Short-Term Memory–Graph Neural Network) framework for coupled water–sediment simulation across the YRB. The framework explicitly separates local generation from network propagation: LSTM modules use only local inputs to learn temporal water–sediment dynamics within individual sub-basins, whereas a topology-constrained GNN exclusively represents streamflow routing and sediment transport along the river network. To evaluate the advantage of the proposed topology-constrained propagation, the proposed model was compared with Local LSTM, Upstream-aggregated LSTM, standard LSTM–GNNs, and enhanced graph-based architectures. It achieved the highest basin-wide performance (median NSE_Q = 0.65, median NSE_S = 0.60), with the largest improvements occurring in higher river-order sub-basins, including the mainstream and downstream reaches of large tributaries. Interpretability analyses further showed that the framework captures dominant drivers and upstream–downstream propagation patterns of water–sediment dynamics in the YRB. By preserving a clear separation between local hydrological processes and river-network routing, the framework provides a practical surrogate for large-basin spatiotemporal modeling and offers a flexible basis for extending deep learning approaches to complex river systems under human regulation.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2746174" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-010">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>The evolution of population spatialisation in the era of big data and artificial intelligence: a systematic review</h3>
+<p>Jiacheng Chen; Xuying Bai; Kai Cao</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2759382</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759382" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2759382" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The evolution of population spatialisation in the era of big data and artificial intelligence: a systematic review</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2759382 · 摘要来源：已核验来源</p><p class="abstract-body">Population spatialisation serves as a critical nexus transforming aggregated population counts into spatially explicit population distributions, providing an essential foundation for urban planning, disaster management, and public health assessment. However, the inherent complexity of human settlement patterns presents significant challenges for population spatialisation and fine-grained population disaggregation. With the convergence of geospatial big data and artificial intelligence (AI), population spatialisation has undergone rapid changes in data sources, spatial representations, and modelling approaches, yet its evolution has received limited systematic attention. To address this gap, this paper reviews the evolution of population spatialisation through a structured literature synthesis complemented by bibliometric analysis, tracing its development from traditional redistribution approaches to recent AI-enabled methods, with a particular focus on emerging geospatial foundation models. Furthermore, the synthesis reveals a methodological transition from rule-based redistribution towards data-driven, probabilistic, and representation-learning approaches, coupled with the progressive diversification of spatial representations and growing attention to temporally explicit and demographically differentiated population estimation. Based on these findings, future research should prioritise robustness across scales and contexts, interpretability, uncertainty quantification, and the representation of demographic heterogeneity. Through this review, we aim to elucidate the key transitions in the evolution of population spatialisation, thereby facilitating the development and evaluation of more reliable and demographically informative spatial population products.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759382" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-011">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>PolarFuseNet: a lightweight cross-polarization fusion network for flood extent mapping from Sentinel-1 dual-polarization SAR imagery</h3>
+<p>Marwane Kzadri; Ahlame Begdouri; Khalid El Fazazy; Hamid Tairi; Jamal Riffi</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2756034</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2756034" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2756034" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>PolarFuseNet: a lightweight cross-polarization fusion network for flood extent mapping from Sentinel-1 dual-polarization SAR imagery</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2756034 · 摘要来源：已核验来源</p><p class="abstract-body">Sentinel-1 acquires VV and VH backscatter simultaneously, but most deep learning methods for flood mapping simply stack them as a two-band input. The two channels do not measure the same thing: VV is sensitive to the contrast between open water and dry land, while VH keeps a flood signal under partly inundated vegetation, where VV often fails. We propose PolarFuseNet, a compact dual-encoder model that processes each channel in its own branch before merging them through a Cross-Polarization Fusion Block (CPF-Block). The CPF-Block applies Squeeze-and-Excitation recalibration on each branch first, then runs bidirectional cross-gating, so one polarization can guide the other at full spatial resolution. We test the model on Sen1Floods11, STURM-Flood and S1S2-Water. PolarFuseNet has 2.03 million parameters, 15 times fewer than U-Net. On Sen1Floods11, U-Net is slightly ahead (69.35% vs 68.26% flood IoU), a gap of about one percentage point despite this large difference in model size. Over five random seeds, the block improves on a single-encoder baseline by 0.78 points of flood-class IoU on Sen1Floods11 and 1.83 points of Water F1 on STURM-Flood, for 2.96% more parameters; the ablation results point to per-branch recalibration as the primary source of the observed mean gain, whereas the additional contribution of cross-gating is not measurably supported on the two flood benchmarks. Analysis of the learned gates shows that, across all ten events tested, VV features receive lower gate weights over flooded pixels than over dry pixels, whereas VH features receive higher gate weights and are therefore less strongly suppressed in flooded areas. Leave-one-event-out gives 56.93±18.34% flood-class IoU, with the lowest scores in arid regions where dry soil and shallow water look almost identical in a single SAR acquisition.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2756034" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-012">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>From pixels to proof: partnership infrastructure for trusted digital sustainable development</h3>
+<p>Simon A. T. Redfern</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2763187</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2763187" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2763187" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>From pixels to proof: partnership infrastructure for trusted digital sustainable development</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2763187</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2763187" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-013">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>Harnessing multi-source geospatial big data to construct a pan-Arctic building footprint atlas: integrating geometric, morphological, temporal, and functional attributes</h3>
+<p>Shimeng Zhao; Jiayi Wang; Xiao Cheng; Yize Guo; Qi Zhang; Peijie Wang; Weijia Li; Da He; Chong Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2759385</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759385" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2759385" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Harnessing multi-source geospatial big data to construct a pan-Arctic building footprint atlas: integrating geometric, morphological, temporal, and functional attributes</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2759385 · 摘要来源：已核验来源</p><p class="abstract-body">Arctic infrastructure is increasingly exposed to permafrost degradation and thaw-related geohazards, yet building-resolved information remains insufficient for translating regional climate risk into object-level exposure assessments. Existing settlement, impervious-surface, and land-cover products delineate broad built-up extent but lack the object-level detail needed to characterize individual Arctic buildings. Here, we construct a harmonized multi-attribute pan-Arctic building footprint atlas by integrating complementary building-footprint products with information from multiple geospatial sources. The three input products were evaluated against 39,685 manually interpreted reference buildings across 12 Arctic benchmark sites, then integrated through hierarchical geometric conflation, redundancy removal, and multi-source attribute enrichment. Independent validation against regional reference building footprints yielded an overall area-based F1-score of 77.3% for the final fused atlas. The resulting atlas identifies approximately 15.08 million buildings north of 60°N, covering about 2,004 km², and provides object-level geometry together with available morphological, temporal, and functional attributes. The atlas reveals a highly uneven Arctic built environment, with dense concentrations along the southern Arctic margin, particularly in northern Europe, western Russia, southern Alaska, and Iceland, whereas the high Arctic remains sparsely built. Linking the atlas with environmental layers shows that, among footprints with valid permafrost assignments, 31.7% of footprint area and 21.9% of buildings occur in locations with permafrost probabilities of ≥50%. Under Representative Concentration Pathway 8.5, high-hazard-potential zones contain 51% of the footprint area with valid hazard assignments by 2061–2080. The Pan-Arctic Building Footprint Atlas v1 is publicly available via https://doi.org/10.5281/zenodo.20796872.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2759385" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-014">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>The Global Lakes Explorer: a basin-to-global scale data visualisation application for the assessment of nutrient emissions to lakes</h3>
+<p>Elise C. Gallois; Philip Taylor; Will J. Brownlie; Maddalena Tigli; Erica Zaja; Isabel H. Lewis; Arthur H. W. Beusen; Valentina Rayén Escanilla Jaramillo; Pablo Andrés Etcharren Ulloa; Martina Floerke; Mercedes Gelós; María de Los Ángeles González Sagrario; Ezra Kitson; Ivar Ledezma; Alice MacSporran; Cristina Martin Hernandez; Linda May; Sandra Mingarelli; Jose Manuel Mogollón; Sergio Felipe Sairafi Bazan; Maryna Strokal; Ammanuel Bekele Tilahun; Isabelle Vanderbeck; Audric Vigier; Stuart Warner; Jinhui Zhou; Bryan M. Spears</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2756049</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2756049" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2756049" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The Global Lakes Explorer: a basin-to-global scale data visualisation application for the assessment of nutrient emissions to lakes</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2756049 · 摘要来源：已核验来源</p><p class="abstract-body">Phosphorus and nitrogen are critical plant nutrients, essential for fertiliser production and global food security. However, poor management of anthropogenic nutrient cycles leads to losses associated with pollution of water bodies, driving eutrophication, biodiversity loss, and methane emissions. Addressing these interconnected challenges requires a sustainable, integrated, and, where possible, circular approach across the entire nutrient cycle. However, data on phosphorus and nitrogen emissions and impacts are fragmented across sectors and lack standardisation. Here, we introduce a new open-access web-based application: the “Global Lakes Explorer”, which harmonises phosphorus and nitrogen catchment export and emissions data alongside socio-economic and biodiversity risk factors spanning over 50 variables from multiple open data sources, covering more than 40,000 lake catchments worldwide. It enables users to visualise and download information on nutrient emissions across sectors, including agriculture, aquaculture, and wastewater, alongside socio-economic and environmental indicators. The app supports integrated governance on sustainable nutrient management in lake catchments by providing hindcasted emission data (1970–2015) in addition to future scenarios relating to shared socio-economic pathways (2015–2070) under various development projections. In this paper, we present several potential use cases for the app, including scenarios in which stakeholders can visualise and download forecasted nutrient emissions for their lake catchment of choice. We present ground-truthing analysis against phosphorus inputs from two lake catchments across natural and anthropogenic sources, in addition to model-to-model validation against total phosphorus estimations in the world’s 100 largest lakes. This open access tool is intended to help identify potential nutrient pollution risk areas, serve as a data source to support national governments in targeting efforts where they can have the greatest impact, and provide a tool that can help policymakers design informed, collaborative, and context-specific nutrient management strategies.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2756049" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-042-OF-015">
+<p class="kicker">Big Earth Data · ONLINE_FIRST</p>
+<h3>The TUDelft global GRACE(-FO) Level-3 equivalent water height uncertainty product</h3>
+<p>Michal Cuadrat-Grzybowski; Pieter N. A. M. Visser; João de Teixeira da Encarnacao</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/20964471.2026.2750689</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2750689" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/20964471.2026.2750689" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The TUDelft global GRACE(-FO) Level-3 equivalent water height uncertainty product</strong></p><p class="abstract-meta">期刊：Big Earth Data · DOI：10.1080/20964471.2026.2750689 · 摘要来源：已核验来源</p><p class="abstract-body">We present TUD-L3-EWH_UNC-GRACE, a globally gridded Level-3 GRACE(−FO) equivalent water height (EWH) data product providing an extensive characterisation of uncertainty for direct use in Earth system research. Unlike conventional approaches that either require propagation of full variance-covariance matrices or rely on empirical assumptions regarding temporal and spatial correlations, the dataset combines ensemble statistics from independently processed Level-2 solutions to quantify uncertainties associated with ocean tide models, parametrisation strategies, and Atmosphere and Ocean De-aliasing products. Post-processing uncertainties related to filtering effects and Glacial Isostatic Adjustment (GIA) model variability are quantified using a known-pair approach and an ensemble of 56 GIA models, respectively. Uncertainty fields are provided for multiple anisotropic filtering strategies (DDK2–DDK7), enabling assessment of filtering strength, leakage effects, and processing-choice impacts on total uncertainty. In addition to the standard Level-3 configuration, the ancillary TUD-L3-EWH_UNC_noSLR-GRACE product, in which low-degree coefficients (C^ˉ_2,0 and C^ˉ_3,0) are not replaced by Satellite Laser Ranging estimates, allows users to isolate uncertainties associated with low-degree coefficient treatment. TUD-L3-EWH_UNC is the first Level-3 EWH dataset to provide end-to-end gridded uncertainty fields, supporting applications in hydrology, glaciology, solid-Earth, and oceanographic studies. Ancillary tidal corrections and climatological fits are distributed separately through the TUD-L3-EWH_CLIM-GRACE product suite. The dataset is available at DOI: 10.4121/4fc748e8-01c7-4f06-87da-653937b078f7.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/20964471.2026.2750689" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-072"><h3>Data Mining and Knowledge Discovery · 网络首发 2 条</h3>
+<p>以下为 Springer 官方 Volume 41 Issue 1（February 2027，未来期）目录中的新条目，仅登记为未来期/网络首发，不作为完整期证据。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-072-OF-001">
+<p class="kicker">Data Mining and Knowledge Discovery · ONLINE_FIRST</p>
+<h3>Windowed diffusion-based inpainting as a reconstruction method for univariate industrial time series with missing values</h3>
+<p>Kobiela, Dariusz; Kobiela, Jaroslaw; Kurowski, Adam; Landowska, Agnieszka</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01294-9</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01294-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01294-9" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Windowed diffusion-based inpainting as a reconstruction method for univariate industrial time series with missing values</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01294-9 · 摘要来源：已核验来源</p><p class="abstract-body">Industrial forecasting models often require a complete history, so missing sensor readings need to be reconstructed before a prediction model is applied. Reconstruction error does not reflect influence of imputed values on prediction task. In this study we take into account both reconstruction quality and forecasting accuracy. Windowed diffusion-based inpainting (Stable Diffusion 2) with four encodings: Gramian Angular Fields (GAF), Markov Transition Fields (MTF), Recurrence Plots (RP), and Spectrograms (SPEC) is compared with nine statistical and machine learning reconstruction methods. Reconstruction is followed by four different forecasting methods: Holt-Winters, Prophet, ARIMA, and XGBoost. Experiments use three univariate industrial time series degraded across three missingness mechanisms (MCAR, time-dependent MAR, value-distance MNAR), three temporal gap structures (scattered, contiguous, mixed) and four missingness rates (2%, 5%, 20%, 50%). The best reconstruction results measured by symmetric mean absolute percentage error (sMAPE) were obtained by linear interpolation (9.47%) and ARIMA (9.53%). Fine-tuned MTF ranked third (10.1%), and original MTF fourth (10.22%). Fine-tuning provided minor improvements for MTF, RP, and GAF, while significantly degrading SPEC. Better reconstruction accuracy did not necessarily lead to better forecasting performance. Mean and KNN imputation performed best with Holt-Winters and XGBoost, RP with Prophet, and ARIMA reconstruction with the ARIMA forecaster. Overall, classical methods remain the most robust general-purpose choice, whereas diffusion-based inpainting can achieve competitive performance when paired with a suitable representation and forecasting model.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01294-9" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-072-OF-002">
+<p class="kicker">Data Mining and Knowledge Discovery · ONLINE_FIRST</p>
+<h3>Relational learning on databases with hierarchical graph neural networks</h3>
+<p>Chenyu Jiang; Ping Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10618-026-01290-z</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01290-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2026-12-12 12:10 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10618-026-01290-z" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-12 12:10 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Relational learning on databases with hierarchical graph neural networks</strong></p><p class="abstract-meta">期刊：Data Mining and Knowledge Discovery · DOI：10.1007/s10618-026-01290-z · 摘要来源：已核验来源</p><p class="abstract-body">By modeling rows in relational tables as nodes and primary-foreign key relations as edges, graph neural networks (GNNs) have enabled effective machine learning over relational databases. However, existing GNN approaches struggle with two critical challenges: (1) capturing latent temporal dynamics in fact tables (e.g., transactional timestamps), and (2) mitigating interference from task-irrelevant high-order neighbors during aggregation. To address these limitations, we propose temporal-task hierarchical modeling via a dual-subgraph architecture. Our approach constructs a temporal subgraph to explicitly encode chronological dependencies among fact table records, while a complementary task-aware subgraph hierarchically samples and aggregates both localized structural patterns and task-relevant long-range dependencies, effectively filtering out spatially distant noisy information. Building on this dual-subgraph design, we introduce a hierarchical message passing mechanism that propagates features across the sampled subgraphs, yielding enriched node representations for downstream prediction tasks. Extensive experiments on the RELBENCH benchmark demonstrate the superiority of our method, achieving state-of-the-art performance on 19 out of 21 entity-level prediction tasks across seven real-world relational databases. Code is available at https://github.com/Yuuuuuuu1328/Hi-GNN.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1007/s10618-026-01290-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>International Journal of Geographical Information Science</strong>：新完整期 2026-V40-I12，具体题名与摘要见完整期次卡片；网络首发新登记 9 条。</li><li><strong>Big Earth Data</strong>：已见表 2026-V10-I3 保持；网络首发新登记 15 条。</li><li><strong>Data Mining and Knowledge Discovery</strong>：已见表 2026-V40-I6 差异复核 14 条，不重印整期。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>International Journal of Geographical Information Science（REG-012）：T&amp;F 官方 Current issue 为 Volume 40, No 12；Volume 40 卷次目录列出 Issue 1–12。Issue 12 目录两遍各 12/12 篇正式论文，DOI 集合一致=True，页码 3767-3794 至 4105；Crossref 印刷日期 published-print=2026-12-02，不晚于扫描日 2026-12-12，claim 2026-V40-I12（正式论文 12 篇，其中既有网络首发记录正式归期 9 篇，新登记正式论文 3 篇）（gate-issue=NEW_ISSUE）。已简报 2026-V40-I11 官方目录 12 篇、账本 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>Big Earth Data（REG-042）：T&amp;F 官方 Current 仍为「Big Earth Data: Vol 10, No 3」（已简报完整期 2026-V10-I3），Volume 10 卷次目录仅列 Issue 1、2、3，未出现 Issue 4，无新完整期可 claim。当期目录两遍各 24/24 篇（/toc/tbed20/10/3 为 24 篇），与账本期次成员 24 条 DOI 集合差异 0 条，已见表不重印（账本 issue_ledger 存储的 article_set_hash 为 10-12 目录指纹，gate 返回 ALREADY_BRIEFED，按 DOI 集合比对无差异）。Latest articles 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>Data Mining and Knowledge Discovery（REG-072）：Springer 官方 Volumes and issues 现已列出 Volume 41 Issue 1（February 2027，声明 2 篇，未来期）；Volume 40 Issue 6（December 2026）声明 38 篇（10-12 简报时 24 篇，11-12 后持续追加）。Issue 6 已到正式月份且出现后续期次，视为已关闭；官方 Issue 6 目录 38 篇与账本期次成员 24 条相比新增 14 篇（Article 114–127），移除 0 篇；gate-issue=DELTA_REVIEW_REQUIRED。按差异复核处理：只输出新增 14 篇（其中既有网络首发 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-043 job 69（PENDING，due_on=2026-08-13）、REG-073 job 83（PENDING，due_on=2026-08-13）、REG-014 job 55（PENDING，due_on=2026-08-14）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 12 组任务。有界对账 4 项均非本组期刊，保持原状态，不替代当天第 12 组扫描。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-11，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 12 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=13，并将 schedule_reconciled_through 推进到 2026-12-12。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>ab066c0b-9002-48ea-abd8-b7cfcf27f5d1</code></li>
+<li>Commit ID：<code>DAILY-20261212-120251-ab066c0b</code></li>
+<li>Brief ID：<code>DAILY-20261212</code></li>
+<li>去重抑制：117 · 增量复核：14 · 对账任务：4 · 官方源失败计数：0 · 降级期刊：0 · 勘误撤稿：0</li>
+<li>正式期刊：REG-012、REG-042、REG-072 · 本批 claim REG-012:2026-V40-I12</li>
+<li>下一次计划扫描日：2026-12-13（第 13 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 13</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 12/12 · 网络首发摘要 25/26</li>
+</ul></details>
+<p><img src="assets/2026-12-12_GIS-AI期刊每日摘要_第12组.png" width="1600" height="900" alt="第12组每日摘要图：3刊，有更新3，新完整期1，正式论文12，归期9，网络首发26，降级0，重复抑制117"></p>
+</section>
+</main>
+</body>
+</html>
