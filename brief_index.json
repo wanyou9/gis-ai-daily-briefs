@@ -1352,7 +1352,7 @@
       "release_summary_image": "releases/DAILY-20261213-122436-7b646901/2026/12/assets/2026-12-13_GIS-AI期刊每日摘要_第13组.png",
       "report": "2026/12/2026-12-13_GIS-AI期刊每日轮检简报_第13组.html",
       "scheduled_date": "2026-12-13",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 13 组共检查 3 种正式期刊；确认 2 个新完整期次、32 篇正式论文（含归期 13 篇），已见表期次差异复核 19 篇；登记网络首发/在编新条目 5 条，重复抑制 74 条。新完整期为 Transactions in GIS claim 2026-V30-I8（18 篇，归期 0 篇）；GeoHealth claim 2026-V10-I11（14 篇，归期 13 篇）。WIREs Data Mining and Knowledge Discovery 已见表 2026-V16-I4 保持。差异复核 19 条见正文。无期刊级扫描失败。",
       "summary_image": "2026/12/assets/2026-12-13_GIS-AI期刊每日摘要_第13组.png",
       "summary_image_sha256": "c473f2173b5bc688e50af7b515ef080ae100853260619339136b4739b8ecf761",
