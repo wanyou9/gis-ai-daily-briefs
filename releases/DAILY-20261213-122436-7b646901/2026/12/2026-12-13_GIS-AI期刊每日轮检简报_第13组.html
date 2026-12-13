@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-13 · 第 13 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 13 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 13 组</h1>
+<p class="lead">第 13 组共检查 3 种正式期刊；确认 2 个新完整期次、32 篇正式论文（含归期 13 篇），已见表期次差异复核 19 篇；登记网络首发/在编新条目 5 条，重复抑制 74 条。新完整期为 Transactions in GIS claim 2026-V30-I8（18 篇，归期 0 篇）；GeoHealth claim 2026-V10-I11（14 篇，归期 13 篇）。WIREs Data Mining and Knowledge Discovery 已见表 2026-V16-I4 保持。差异复核 19 条见正文。无期刊级扫描失败。</p>
+<p>逻辑日期 2026-12-13（北京时间）· 实际完成 2026-12-13 12:27 CST · 任务类型 ROUTINE · 第 13 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>32</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>5</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-12_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC12%E7%BB%84.html">上一篇：2026-12-12 第 12 组</a> · 下一篇计划：2026-12-14 第 14 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">新期次</span> <strong>Transactions in GIS</strong> — claim 2026-V30-I8，正式论文 18 篇（归期 0）。Wiley 官方 2026 年 List of Issues 列出 Volume 30 Issue 1–8；官方 Current Issue 为 Volume 30, Issue 8（December 2026），期刊首页 Latest Issue 指向 Issue 8 且未标 In progress。Issue 8 官方目录两遍各 18/18 篇正式条目，DOI 集合一致=True，确认完整并  核查时间 2026-12-13 12:27 CST。 <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/14679671/2026/30/8" rel="noopener noreferrer">官方目录</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 一级证据</small></span> <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/14679671/2026/30/8" rel="noopener noreferrer">官方期次目录</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 一级证据</small></span></li>
+<li><span class="tag">新期次</span> <strong>GeoHealth</strong> — claim 2026-V10-I11，正式论文 14 篇（归期 13）。AGU/Wiley 官方 2026 年 List of Issues 列出 Volume 10 Issue 1–12；期刊首页标注「LATEST ISSUE IN PROGRESS」，Current Issue 为 Volume 10, Issue 12（December 2026）。Issue 11（November 2026）目录同时提供上一期与下一期导航，已关闭；官方目录两遍各 14/14  核查时间 2026-12-13 12:27 CST。 <span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/toc/24711403/2026/10/11" rel="noopener noreferrer">官方目录</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 一级证据</small></span> <span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/toc/24711403/2026/10/11" rel="noopener noreferrer">官方期次目录</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 一级证据</small></span></li>
+<li><span class="tag">差异复核</span> <strong>WIREs Data Mining and Knowledge Discovery</strong> — 已见表期次出现 10 条差异，不重印整期。核查时间 2026-12-13 12:27 CST。 <span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/toc/19424795/current" rel="noopener noreferrer">官方目录</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-013<br><strong>Transactions in GIS</strong></td><td>claim 2026-V30-I8（18 篇，归期 0）；差异复核 9 条</td><td>1</td><td>18</td><td>0</td><td>9</td><td>0</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-043<br><strong>GeoHealth</strong></td><td>claim 2026-V10-I11（14 篇，归期 13）；网络首发新登记 5 条</td><td>1</td><td>14</td><td>13</td><td>0</td><td>5</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-073<br><strong>WIREs Data Mining and Knowledge Discovery</strong></td><td>保持已见表 2026-V16-I4；差异复核 10 条</td><td>0</td><td>0</td><td>0</td><td>10</td><td>0</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="formal-reg-013-v30-i8"><h3>Transactions in GIS · 2026-V30-I8 · 正式 18 篇</h3>
+<p>Wiley 官方 2026 年 List of Issues 列出 Volume 30 Issue 1–8（两遍一致=True）；官方 Current Issue 与期刊首页 Latest Issue 均指向 Volume 30, Issue 8（December 2026），目录仅有上一期导航、无下一期；期刊首页标注「LATEST ISSUE」而非「IN PROGRESS」（in progress=False）。封面月份 December 2026 不晚于扫描日 2026-12-13，Issue 8 目录两遍 19/19 条（含 Issue Information），DOI 顺序一致=True。gate-issue=NEW_ISSUE。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-013-V30-I8-001">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>H3-Based Computation of Qualitative Spatial Relationships Across Heterogeneous Geographic Hierarchies</h3>
+<p>Abdurauf Satoti; Alia I. Abdelmoty</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70472</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70472" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70472" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>H3-Based Computation of Qualitative Spatial Relationships Across Heterogeneous Geographic Hierarchies</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70472 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The administrative, electoral and postal divisions of a territory are maintained independently, so the qualitative relations between their units, which are needed whenever data published on different divisions are joined, reconciled or queried together, are recorded nowhere and are recomputed from geometry at each use. This paper presents a method that computes these relations once, over a discrete global grid system (DGGS), and materializes them as queryable facts. Each unit is represented by a set of grid cells at a resolution chosen from its area, and each pair of units from different divisions is assigned one of 17 relations by operations on cell sets alone. The relations materialize the topological vocabulary of DE‐9IM at cell resolution and extend it with graded proximity and with relations between units at different scales. Applied to 3242 units of the Welsh administrative, electoral and postal divisions, the method classified cross‐division pairs in under an hour and agrees with a vector DE‐9IM computation on the same pairs wherever the two vocabularies coincide. Grid cell representations thus offer a tractable basis for storing qualitative relations across the divisions of a territory, complementing the vector models from which such relations are usually computed.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70472" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-002">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Evaluating Explanation Integrity in a Vision Language Model for Urban Perception</h3>
+<p>Joseph Shingleton; Yunus Serhat Bıçakçı; Meiliu Wu; Yu Wang; Ana Basiri</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70475</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70475" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70475" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Evaluating Explanation Integrity in a Vision Language Model for Urban Perception</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70475 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Assessment of subjective experience of urban spaces is crucial for understanding how built environments shape our well‐being and behavior. Vision Language Models (VLMs) have shown promise in this area by accurately replicating human perception of urban spaces and offering both quantitative assessments and textual rationales for their evaluations. This paper examines how faithfully these rationales reflect visual evidence in images and whether they align with analytic explainability methods. Using semantic feature perturbation, we estimate the contributions of six visual categories (buildings, streets, people, vegetation, traffic, and sky) to VLM‐assigned scores across six perception dimensions (safe, beautiful, wealthy, lively, boring, and depressing). We compare these analytic attributions to the model&#x27;s own explanations. While overall alignment is reasonable, we identify cases where rationales misrepresent visible features or contradict analytic attribution. These discrepancies highlight the limits of model‐derived explanations and underscore the need for rigorous evaluation of explanation integrity in multimodal models of urban perception.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70475" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-003">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Quantifying Driving Visual Cognitive Friendliness on Urban Networks: A Multi-Factor Framework Fusing 3D Spatial Mapping and Vision-Language Models</h3>
+<p>Shaojun Liu; Shaonan Zhu; Yi Long; Yongbang Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70471</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70471" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70471" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Quantifying Driving Visual Cognitive Friendliness on Urban Networks: A Multi-Factor Framework Fusing 3D Spatial Mapping and Vision-Language Models</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70471 · 摘要来源：Crossref 元数据</p><p class="abstract-body">High visual cognitive workload in urban environments induces driver distraction, a primary catalyst for traffic collisions. However, current geospatial assessments struggle to simultaneously quantify macro‐geometric structures and micro‐semantic traffic elements across large‐scale networks. Addressing this gap, we introduce the Visual Cognitive Friendliness Index (VCFI) to evaluate the static infrastructure‐friendliness baseline of urban road networks. This GeoAI‐driven framework integrates panoptic segmentation, Vision‐Language Models (VLMs), and 3D geospatial mapping. Applied to over 31,000 street panoramas—serving as near‐surface earth observations—in Hong Kong, the framework accurately quantifies macro‐spatial geometries and micro‐level ground traffic markings. Validation against ground‐truth data demonstrates exceptional extraction robustness. Spatial analysis reveals a significant correlation between low‐VCFI segments and historical traffic blackspots, underscoring the infrastructure&#x27;s impact on driving hazards. Furthermore, human‐in‐the‐loop experiments investigating cognitive consistency confirm a 92.31% agreement between algorithmic evaluations and human cognitive consensus. This scalable GeoAI methodology provides solid modeling support for urban infrastructure management, hazard mitigation, and location‐based intelligent transportation services.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70471" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-004">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Advanced Remote Sensing for Urban Climate Studies: A Dual-Timeframe Surface Urban Heat Island Assessment in a Tropical Environment</h3>
+<p>Bijay Halder; Liew Juneng; Zaher Mundher Yaseen</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70446</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70446" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70446" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Advanced Remote Sensing for Urban Climate Studies: A Dual-Timeframe Surface Urban Heat Island Assessment in a Tropical Environment</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70446 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Malaysia&#x27;s rapid urbanization has significantly increased the urban heat island (UHI) effects, raised surface temperatures, and reduced thermal comfort. This study analyses diurnal surface temperature patterns, heat island intensity, nighttime light, and ecological variations across Malaysian urban environments using moderate resolution imaging spectroradiometer and climate datasets from 2000 to 2024 in Google Earth Engine. Predictions of increasing heat stress through 2030 are further validated by the Mann‐Kendall test and Sen&#x27;s slope estimator. Greater Kuala Lumpur (GKL) experiences daytime highs of 1.46°C and nighttime lows of 0.93°C, while Seremban sees daytime highs of 2.34°C and nighttime lows of 1.96°C. Surface UHI has increased in GKL (0.06/day and 0.13/night), Seremban (0.18/day and 0.43/night), Penang (0.47/day and −0.17/night), Ipoh (0.17/day and 0.20/night), Malacca (0.34/day and 0.47/night), and Johor Bahru (0.38/day and 0.32/night). Green infrastructure and climate‐responsive architecture can enhance environmental quality and significantly reduce urban temperatures.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70446" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-005">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Assessing the Allocation of Tiered Healthcare Resources in Less-Developed City From a Multi-Dimensional Perspective: A Case Study of Mianyang City, China</h3>
+<p>Siying Yang; Leicheng Zhang; Wenwei Huang</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70479</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70479" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70479" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Assessing the Allocation of Tiered Healthcare Resources in Less-Developed City From a Multi-Dimensional Perspective: A Case Study of Mianyang City, China</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70479 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Drawing on the theoretical perspectives of spatial justice and health equity, this study treats accessibility as a metric for evaluating how medical resource allocation translates into actual service opportunities for residents. Using Mianyang City in Sichuan Province—an underdeveloped city in western China—as a case study, the research develops a Multi‐Dimensional assessment framework that integrates time, space, and socioeconomic factors. The results reveal findings across three dimensions: (1) Time dimension: While the 15‐minute service coverage rate for primary healthcare in Mianyang&#x27;s urban areas ranges from 91.9% to 100%, the 5‐minute coverage rate drops to between 51.37% and 88.1%; spatial disparities are most pronounced at the scale of immediate residential living circles. (2) Spatial dimension: High‐level medical resources are concentrated in the central urban area. Mountainous towns need road improvements to improve connectivity to medical resources through both “within‐community” and “cross‐boundary” approaches. (3) Socioeconomic dimension: Communities with higher housing prices paradoxically face higher time costs for accessing primary healthcare, a finding that challenges the classical theory of public service capitalization. The study highlights a structural contradiction—“high resource supply yet low service accessibility”—in the allocation of medical resources within underdeveloped cities, providing a basis for optimizing the layout of regional medical facilities and advancing the implementation of the tiered diagnosis and treatment system.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70479" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-006">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Spatiotemporal Dynamics of Urban Heat Islands and Environmental Typologies in a Tropical Coastal City Using Remote Sensing and Multivariate Analysis</h3>
+<p>Cecília Uliana Zandonadi; Ronie Silva Juvanhol; Taís Rizzo Moreira; Plinio Antonio Guerra Filho; Jeferson Luiz Ferrari; Alexandre Rosa dos Santos</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70477</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70477" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70477" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatiotemporal Dynamics of Urban Heat Islands and Environmental Typologies in a Tropical Coastal City Using Remote Sensing and Multivariate Analysis</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70477 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Urban expansion alters land cover and thermal conditions, favoring the formation of urban heat islands (UHIs). This study evaluated the spatiotemporal dynamics of UHIs and identified environmental typologies associated with vegetation and urbanization in Vitória, Brazil, between 2013 and 2023. Landsat 8 imagery was used to derive spectral indices and land surface temperature (LST), complemented by the Thermal Discomfort Index (TDI). Temporal differences were assessed using the Wilcoxon test, while PCA and k‐means identified multivariate patterns. Mean LST reached approximately 30°C in summer 2023, while 31.2% of the municipal area was classified as high‐ to very‐high Urban Thermal Field Variance Index (UTFVI) intensity in summer 2013. The first two PCA components explained more than 80% of the total variance. The k‐means identified three typologies: vegetated areas, urbanized areas, and wetlands, revealing more intense thermal conditions in urbanized sectors. The integrated approach demonstrated potential to support urban planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70477" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-007">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Tree-GCRAG: A Tree-Centric Multimodal Group-Consistent Retrieval Augmented Generation Framework for Urban Street Tree Species Inference</h3>
+<p>Zixuan Bai; Shaoying Li; Chengzhi Zhang; Fangyuan Yu; Chengbin Deng; Zhou Huang; Xiaoping Liu; Wenbing Xie; Zhaoying Qiu</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70482</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70482" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70482" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Tree-GCRAG: A Tree-Centric Multimodal Group-Consistent Retrieval Augmented Generation Framework for Urban Street Tree Species Inference</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70482 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Reliable inference of urban street tree species is fundamental to urban ecological assessment and management. While street view images (SVIs) serve as a pivotal data source and traditional deep learning as the primary method for this task, they often suffer from heavy data dependency and a lack of botanical knowledge grounding, leading to a lack of robustness and interpretability in urban street tree identification. To overcome these limitations, we propose Tree‐GCRAG, a Tree‐Centric Group‐Consistent Retrieval‐Augmented Generation framework built upon vision‐language models (VLMs). Unlike existing methods that rely on purely visual matching, Tree‐GCRAG integrates a multimodal knowledge base to provide explicit semantic constraints. Specifically, we construct a specialized multimodal urban street tree knowledge base and, within the Retrieval‐Augmented Generation (RAG) paradigm, introduce three key components to enhance reasoning: (1) a Group‐Consistent Filtering (GCF) module that leverages spatial neighborhood cues to ensure semantic stability; (2) a Coverage‐Aware Diversity Re‐ranking (CADR) mechanism to mitigate long‐tail bias and improve rare‐species recall; and (3) a Group Evidence Aggregation Decoding (GEAD) component based on Product‐of‐Experts to unify multi‐source probabilistic signals for robust inference. Experimental results across various VLMs demonstrate consistent performance gains. Notably, Qwen3‐VL‐30B‐A3B‐Instruct achieved a F1 of 0.695 with the full framework—a significant improvement of +0.532 over the baseline. These findings confirm that Tree‐GCRAG provides a reproducible and efficient solution for large‐scale, knowledge‐driven urban tree mapping.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70482" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-008">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>A Multi-Stage Object Based Framework for Greenhouse Extraction From S2DR3 Super Resolved Sentinel-2 Imagery Using SAM and Rule-Based Segment-Level Verification</h3>
+<p>Fatih Fehmi Şimşek; Melih Altay</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70478</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70478" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70478" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Multi-Stage Object Based Framework for Greenhouse Extraction From S2DR3 Super Resolved Sentinel-2 Imagery Using SAM and Rule-Based Segment-Level Verification</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70478 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Delineating greenhouses as complete objects from freely available satellite imagery is difficult because plastic film covers resemble white roofs, bright concrete, bare soil, and other artificial surfaces in both appearance and reflectance. Spectral‐index methods are sensitive to thresholds, supervised deep learning models need dense labels and region‐specific retraining, and pixel‐based classifiers often fragment small or densely clustered greenhouses. This study presents a multi‐stage, object‐based framework that combines 1 m Sentinel‐2 Deep Resolution 3.0 (S2DR3) super‐resolved imagery, class‐agnostic candidate generation with the Segment Anything Model (SAM), and segment‐level verification through geometric, multi‐temporal NDVI, and spectral rules. All thresholds were calibrated once in Antalya (Study Area A, ~260 km 2 ) and then applied without change to two independent test areas in Türkiye with different greenhouse morphologies: large, regular geothermal complexes in Afyonkarahisar–Sandıklı (Study Area B, ~50 km 2 ) and small, fragmented high tunnels in Aydın–Sultanhisar (Study Area C, ~40 km 2 ). Against 2552 refined LPIS reference polygons, the framework reached IoU values of 0.88 (95% CI: 0.85–0.91), 0.94 (0.92–0.96), and 0.83 (0.80–0.86) and Dice values of 0.94, 0.97, and 0.91 in Study Areas A, B, and C, respectively; Recall was 0.95 or higher at all three sites. Under the same transfer protocol, the framework achieved a higher F1 score than an NDVI–NDBI threshold baseline and a reimplemented OBIA method at every site (e.g., 0.91 vs. 0.70 and 0.75 in Study Area C). A band‐wise assessment showed that S2DR3 preserves the visible and near‐infrared bands closely ( R 2 = 0.968–0.991) but deviates moderately in the shortwave‐infrared bands ( R 2 = 0.69–0.86). In the ablation analysis, each verification stage improved accuracy in every study area. Under‐segmentation of adjoining greenhouse blocks was the main source of error and was largest for the narrow tunnels of Study Area C (GUSE = 0.24). In a control experiment with identical SAM settings and frozen thresholds, S2DR3 input outperformed bicubic‐resampled 1 m Sentinel‐2 input at every site (F1 = 0.94, 0.97, and 0.91 vs. 0.80, 0.85, and 0.66); the largest gain occurred for the narrow tunnels of Study Area C, for which Boundary F1 at 2 m tolerance increased from 0.33 to 0.77.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70478" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-009">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Persona Prompted Vision-Language Models for Scoring Perceived Streetscape Safety From Street View Imagery: Reliability, Human-AI Agreement, and Determinants of Annotations</h3>
+<p>Li He; Lingfeng He; Yekun Xiao; Zezheng Lin; Han Yue; Mengmeng Zhang; Xianglin Wen; Guoxi He; Yao Lu; Hongwen Lin; Teng Zuo; Yanjie Bian</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70484</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70484" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70484" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Persona Prompted Vision-Language Models for Scoring Perceived Streetscape Safety From Street View Imagery: Reliability, Human-AI Agreement, and Determinants of Annotations</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70484 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Perceived streetscape safety shapes mobility, social activity, and wellbeing, yet scalable measurement remains limited by costly human annotation and uncertain model transferability. We evaluated whether persona‐prompted vision‐language models can produce reliable, interpretable safety scores from street view imagery. In Xi&#x27;an, China, 1004 street locations were sampled from 168,930 street view images, with four directional views per location. Human reference scores came from 100 locally experienced volunteers, while Qwen‐VL‐Max generated two independent annotation rounds under multiple persona prompts. We assessed inter‐round reliability, human‐AI agreement, and determinants of model scores using text mining, XGBoost, and SHAP. Model scores were highly stable, and human‐AI agreement was moderate to strong ( r = 0.610). Persona effects were modest, while transportation infrastructure, perceptual assessment, risk cues, and environmental maintenance shaped scores. Persona‐prompted VLMs can complement human‐centered urban perception mapping when prompts, validation, and uncertainty are transparently reported.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70484" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-010">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>UrbanTwin: Toward a Framework for Multi-Source Sensor Integration in City Transport Digital Twins</h3>
+<p>Kevin McNally; Hoshang Kolivand; Luke K. Topham</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70486</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70486" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70486" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>UrbanTwin: Toward a Framework for Multi-Source Sensor Integration in City Transport Digital Twins</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70486 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Cities increasingly require transport systems that can integrate real‐time information from multiple sources within a common spatial environment. This work presents UrbanTwin, a proof‐of‐concept digital twin framework developed to investigate the integration of geospatial, transport, and environmental data for urban mobility analysis. The framework combines externally sourced photogrammetric three‐dimensional (3D) data and geospatial information with Cesium and Unity, while real‐time environmental and public transport information is incorporated through external APIs. The prototype integrates and visualizes heterogeneous data in an interactive 3D environment and supports scenario‐based investigation of potential transport interventions. Evaluation examines system performance under increasing data loads and demonstrates scenarios involving route optimization, fare reduction, and environmental conditions. The results show increasing computational demand as data volume grows and highlight practical constraints related to data quality, preprocessing, API access, and scalability. UrbanTwin therefore provides a foundation for further research into scalable urban transport digital twins, including future integration of predictive modeling, drones, Light Detection and Ranging (LiDAR), and additional real‐time data sources.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70486" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-011">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>TEGAT-Net: Topography-Enhanced Graph Attention Network for Loess Landform Classification Based on Watershed Graph Structure</h3>
+<p>Hualin Guo; Mengyu Liao; Fan Wu; Jianjin Huang; Jilong Li; Hu Ding</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70481</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70481" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70481" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>TEGAT-Net: Topography-Enhanced Graph Attention Network for Loess Landform Classification Based on Watershed Graph Structure</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70481 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Accurate classification of loess landforms and characterization of their spatial patterns are fundamental to soil erosion assessment and ecological restoration in the Yellow River Basin. However, conventional grid‐based methods may compromise the integrity of natural geomorphic units and have limited ability to represent topological relationships within watershed systems. This study proposes a Topography‐Enhanced Graph Attention Network (TEGAT‐Net) framework based on watershed graph structures. Using high‐resolution FABDEM data, watersheds are treated as basic geographic units, and their drainage networks are represented as directed graphs in which nodes correspond to hydrologically meaningful points, including gully sources, confluences, and outlets, while edges represent river segments. Elevation differences between connected nodes are incorporated as an edge feature to characterize vertical topographic variations along drainage connections. A SHAP‐based feature selection approach identifies nine dominant geomorphic and topological features, including Surface Cutting Depth and Terrain Relief. Experimental results show that TEGAT‐Net achieves an overall accuracy of 72.50% and a Macro F 1‐score of 0.7246, outperforming 1D‐CNN, GCN, and standard GAT models. Among the four landform classes, Loess Tablelands achieve the highest class‐specific F 1‐score (0.7541). Interpretability analysis indicates that both terrain morphology and drainage‐network characteristics contribute to the discrimination of Loess Tablelands, Ridges, and Hills. By integrating watershed‐based terrain representation with graph deep learning, TEGAT‐Net provides an effective framework for automated loess landform classification and regional geomorphological mapping, with potential applications in soil erosion assessment and ecological management in the Yellow River Basin.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70481" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-012">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Enhancing Coseismic Landslide Susceptibility Assessment Through Newmark-Based Non-Landslide Sampling Strategy</h3>
+<p>Zhaoning Chen; Shizhen Li; Fangzheng Zhao; Chong Xu; Yuandong Huang; Tao Li; Xiaoyi Shao; Lei Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70485</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70485" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70485" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Enhancing Coseismic Landslide Susceptibility Assessment Through Newmark-Based Non-Landslide Sampling Strategy</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70485 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The quality of non‐landslide samples directly affects the accuracy of data‐driven models for assessing coseismic landslide susceptibility. To scientifically select reliable non‐landslide samples, this study proposes a sampling strategy based on the Newmark model. This method uses the Newmark model to conduct a preliminary assessment of regional coseismic landslide susceptibility and selects non‐landslide samples from areas where the assessment results indicate extremely low susceptibility. Using the 2022 Maerkang earthquake swarm as a case study, non‐landslide samples were generated using both traditional random sampling and the Newmark‐based method. Subsequently, logistic regression (LR), back propagation (BP) neural networks, and random forest (RF) models were employed to assess the susceptibility of coseismic landslides. The results indicate that the non‐landslide sampling strategy based on the Newmark model can avoid areas prone to coseismic landslides. Compared with random sampling, the AUC values of the LR, BP neural networks, and RF models trained using the Newmark sampling strategy increased by 3.6%, 2.8%, and 2.3%, respectively. Furthermore, the Newmark sampling strategy enabled the models to significantly reduce the number of landslides distributed in moderate and high susceptibility zones, thereby markedly reducing the uncertainty of the prediction results. The coseismic landslide susceptibility assessment model was built using the Newmark sampling strategy and the RF model demonstrated the best performance. This study proposes a non‐landslide sample optimization strategy based on physical model constraints, which can improve the reliability of data‐driven models in the assessment of coseismic landslide susceptibility and provide technical support for the prevention and control of earthquake‐induced landslide risks.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70485" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-013">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>GeoDis-Act: Spatio-Temporal and Context-Aware ReAct Logistics Dispatching via a Fine-Tuned LLM and Graph Representation</h3>
+<p>Saeid Kalantari; Reza Safarzadeh; Xin Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70447</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70447" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70447" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>GeoDis-Act: Spatio-Temporal and Context-Aware ReAct Logistics Dispatching via a Fine-Tuned LLM and Graph Representation</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70447 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Fleet dispatching in logistics operations requires continuous adaptation to dynamic conditions, including weather disruptions, equipment breakdowns, and shifting delivery priorities. While graph neural network (GNN)‐based optimization methods achieve strong performance on static routing problems, they lack mechanisms for interpreting unstructured context expressed in natural language. Conversely, large language models (LLMs) excel at context understanding but struggle with spatial feasibility constraints and combinatorial optimization. We present GeoDis‐Act, a hybrid framework that combines a domain‐adapted language model with a graph‐based dispatcher through a ReAct reasoning loop. The LLM agent is fine‐tuned via Supervised Fine‐Tuning (SFT) on expert tool‐sequence demonstrations, enabling structured plan generation for disruption response. A GNN‐based Graph Projector predicts whether local or global reoptimization yields better outcomes, avoiding the computational overhead of evaluating both strategies. Experiments demonstrate that SFT enables 99% exact‐match accuracy on plan generation compared to 0% for the base model without context hints, showing that domain‐specific planning patterns are internalized during fine‐tuning. The Graph Projector achieves 93.6% of oracle composite score and 89.8% oracle decision agreement while requiring only 50% of the computational cost of full oracle evaluation. On a real‐world‐grounded evaluation in two metropolitan cities (Calgary and Edmonton), GeoDis‐Act achieves 5–8× lower plan deviation than competing baselines under dispatcher‐style event descriptions. These results support LLM‐guided spatial decision support where natural language disruption reports are translated into feasible dispatch modifications through learned graph representations.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70447" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-014">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Spatializing Urban Park Quality Through Participatory GIS and a Multidimensional Public Space Assessment Framework</h3>
+<p>Emine Keleş Özgenç; Nilay Mısırlı</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70487</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70487" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70487" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatializing Urban Park Quality Through Participatory GIS and a Multidimensional Public Space Assessment Framework</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70487 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Design and planning processes aimed at enhancing the quality of urban green spaces require not only determining what characteristics a “good” space should possess, but also comprehensively evaluating all components of the space within the framework of user experience. The dimensions of accessibility, activities, comfort, and socialization proposed by Project for Public Spaces (PPS) form the conceptual basis of this holistic approach, while Public Participation GIS (PPGIS) provides an innovative and participatory tool for the development of public green spaces by enabling the mapping of user perceptions and spatial preferences. This study aims to evaluate the spatial quality of Edirne Barış Park from the user perspective by integrating PPS criteria with the PPGIS method. The survey, based on PPS&#x27;s four dimensions, was conducted via the Maptionnaire platform, yielding comprehensive participatory data on the park&#x27;s spatial performance. The findings show that the factors most strongly determining user satisfaction are cleanliness (36.5% inadequate), safety (45.2% feel safe), adequacy of physical activity areas (48.1% inadequate), and functionality of children&#x27;s play areas (41.7% inadequate; 53% not age‐appropriate). Multiple regression analysis revealed that PPS criteria accounted for a substantial portion of overall satisfaction; the most influential variables were cleanliness (0.260), children&#x27;s play areas (0.249), and physical activity opportunities (0.248). These results show that integrating the PPS framework with PPGIS provides a robust, applicable decision‐support mechanism for urban park design, maintenance strategy development, and enhanced social functionality by linking user perceptions with spatial patterns.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70487" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-015">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Uncertainty in Sentinel-2 Burn Severity Mapping: A Multi-Index Statistical Validation of the 2021 Manavgat and Marmaris Wildfires in Türkiye</h3>
+<p>Zeynep Derya Çetin; Kutalmış Gümüş; Münevver Gizem Gümüş</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70480</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70480" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70480" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Uncertainty in Sentinel-2 Burn Severity Mapping: A Multi-Index Statistical Validation of the 2021 Manavgat and Marmaris Wildfires in Türkiye</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70480 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Forest ecosystems play critical roles in carbon storage, climate regulation, and the maintenance of biological diversity; however, rising temperatures and drought conditions significantly increase the risk of wildfires, particularly in regions within the Mediterranean climate zone. The Manavgat and Marmaris forest fires that occurred in Türkiye in the summer of 2021 were among the most destructive events in recent times. In this study, the effects of these two major fires were quantitatively examined using spectral indices based on Sentinel‐2 satellite data. The burned‐area estimates were evaluated against reference data from official and international sources, and the differences among the indices were tested statistically. Six spectral indices—NDVI, NBR, NDMI, MSAVI, NDWI, and MNDWI—were calculated from pre‐ and post‐fire Sentinel‐2 images obtained from the Google Earth Engine platform, and their differenced values ( d ‐indices) were derived. The results obtained were compared with fire area data from official/international sources such as the General Directorate of Forestry, EFFIS, and GWIS to assess their accuracy. Following the precondition tests in the statistical analyses, the Kruskal–Wallis H , ANOVA, Tukey HSD, and Tamhane&#x27;s T2 tests were used. The results show that the Manavgat fire spread over a wider area than the Marmaris fire, producing more severe biomass loss. According to accuracy analyses, dNDWI was the most successful index in the Manavgat fire, showing only a 0.13% deviation from official data, while dMSAVI performed best in the Marmaris fire, with a deviation rate of 7.96%. Statistical tests revealed that spectral indices showed significant differences in their capacity to represent burn severity ( p &lt; 0.05) and that they were divided into homogeneous subgroups because they reflected different biophysical effects, such as biomass loss and moisture change. The findings indicate that an approach based on a single spectral index may be limited in burned‐area and burn‐severity assessment; the most appropriate index should be selected based on ecosystem characteristics, and statistically validated multi‐index‐based analyses should be adopted in fire management and rehabilitation planning. Overall, the study introduces a statistically validated multi‐index framework that integrates parametric and nonparametric tests to support rapid, operational post‐fire assessment and index selection for fire management and rehabilitation planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70480" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-016">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Recreational Walking in Mountain-Urban Symbiotic City: Seasonal Network Analysis From GPS Trajectories</h3>
+<p>Wanghuan Hao; Zheng Xian; Zhipeng Huang; Yunda Wang; Zhen Wei; Kun Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70470</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70470" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70470" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Recreational Walking in Mountain-Urban Symbiotic City: Seasonal Network Analysis From GPS Trajectories</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70470 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Recreational walking is a dynamic behavior shaped by both seasonal rhythms and urban spatial form. In mountain‐urban symbiotic cities, plain built‐up areas and surrounding mountains are closely adjacent, influencing the spatial organization of recreational walking flows. However, their seasonal dynamics remain insufficiently understood. Taking Taiyuan, China, a representative mountain‐urban symbiotic city, as a case study, this study developed a seasonal recreational walking network analysis framework based on stay and movement behavior extracted from GPS data, revealing the spatiotemporal organization of recreational walking networks across seasons and terrain zones. The results revealed a distinction between the absolute‐volume and normalized networks: recreational walking connections were strongest in autumn and weakest in winter in the former, whereas no significant overall seasonal difference was observed in the latter. The Xishan‐associated subdistricts generally occupied higher relative node hierarchies across seasons, while the Dongshan‐associated subdistricts showed seasonal variability in their relative node hierarchies, and most plain urban subdistricts remained at relatively low node hierarchies within each seasonal network. The community structure featured both relatively stable and seasonally changing communities. These findings extend current understanding of the seasonal dynamics of recreational walking networks in mountain‐urban symbiotic cities and provide practical implications for creating recreational walking environments that are responsive to seasonal variation and terrain differentiation.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70470" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-017">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Assessment of Map Cognitive Load During a Target Search Task With Different Influencing Factors: A Case Study of Individual Versus Group Samples</h3>
+<p>Feiyan Wang; Shulei Zheng; Hongjun Guan</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70483</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70483" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70483" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Assessment of Map Cognitive Load During a Target Search Task With Different Influencing Factors: A Case Study of Individual Versus Group Samples</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70483 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In the era of artificial intelligence (AI), although numerous studies have quantitatively classified cognitive load, most research on assessing cognitive load in map navigation tasks relies on a qualitative analysis, and systematic quantitative evaluation frameworks remain scarce. This study proposes a framework that combines filter and embedded feature selection methods to construct eye movement features for assessing cognitive load during a map navigation task. Using eye movement data and a random forest model, differences in the cognitive load between individual and group samples are explored in the presence of various influencing factors during target search tasks. The results reveal that different influencing factors significantly affect cognitive load during target search in map navigation tasks. The feature selection results validate the effectiveness of the proposed eye movement feature construction method. Group samples present stronger statistical power and higher stability. Pupil diameter‐related features remained critical across all the conditions of this study. The model using important features outperforms the model trained with full features, and the optimal sample type varies with the influencing factors. The framework effectively quantifies cognitive load during a map navigation task and offers technical and methodological support for adaptive map systems, intelligent human–computer interactions, navigation assistance and other related applications.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70483" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-V30-I8-018">
+<p class="kicker">Transactions in GIS · FORMAL_ISSUE</p>
+<h3>Too Few or Too Mixed: Diagnosing the Point-of-Interest Evidence Behind Urban Functional Labels in Shanghai</h3>
+<p>Ziran Kong; Fangzhou Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I8</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70488</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70488" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70488" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Too Few or Too Mixed: Diagnosing the Point-of-Interest Evidence Behind Urban Functional Labels in Shanghai</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70488 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Functional maps built from points of interest (POIs) label cells on uneven evidence. We separate three questions: whether a cell holds enough POIs to support a label (data sufficiency), whether sufficient evidence points to one dominant function (functional identifiability), and whether the label agrees with an external reference (classification reliability). Two failures follow: information vacancy, built‐up cells with too few POIs to support a label, and over‐saturation, well‐sampled cells too mixed for a single label. On a 500 m grid of Shanghai, only 31.2% of built‐up cells had a well‐sampled single‐function label. Vacancy lay farther from the centre than over‐saturation at 250, 500 and 1000 m; at 500 m, they occupied opposite ends of a night‐time‐light gradient. Against OpenStreetMap, single‐label agreement was 46.4% for seven classes and 85.7% with Office and Industrial merged, against majority‐class baselines of 63.9% and 65.1%. Vacancy calls for other evidence; over‐saturation, for multi‐label representation.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70488" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="formal-reg-043-v10-i11"><h3>GeoHealth · 2026-V10-I11 · 正式 14 篇；其中归期 13 篇</h3>
+<p>AGU/Wiley 官方 2026 年 List of Issues 列出 Volume 10 Issue 1–12（两遍一致=True）；Issue 11（November 2026）官方目录同时有上一期与下一期（Issue 12）导航，说明 Issue 11 已关闭；期刊首页标注「LATEST ISSUE IN PROGRESS」（True），Current Issue 指向 Volume 10, Issue 12（December 2026）。Issue 11 目录两遍 15/15 条（含 Issue Information），DOI 顺序一致=True。gate-issue=NEW_ISSUE。11-13 核查时 Issue 11 为在编候选期，本轮关闭后确认完整。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-043-V10-I11-001">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Component-Specific PM 2.5 Exposure and Arthritis Risk in China: Evidence of Differential Susceptibility in a National Cohort</h3>
+<p>Xiuhua Yan; Lidan Hu; Zhiyuan Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2025gh001702</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001702" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2025gh001702" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Component-Specific PM 2.5 Exposure and Arthritis Risk in China: Evidence of Differential Susceptibility in a National Cohort</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2025gh001702 · 摘要来源：Crossref 元数据</p><p class="abstract-body">While fine particulate matter (PM 2.5 ) is a recognized environmental hazard, the specific contribution of its chemical components to arthritis risk remains poorly characterized. To address this critical gap, this study leverages a large, nationally representative longitudinal cohort of middle‐aged and older Chinese adults (14,935 individuals) to provide novel insights into the distinct contributions of specific PM 2.5 components to arthritis risk, and to identify the most hazardous components and vulnerable populations. Using advanced statistical models (mixed‐effects logistic regression and quantile g‐computation), we demonstrate for the first time the distinct toxicities of key PM 2.5 components—organic matter (OM), black carbon (BC), sulfate (SO 4 2− ), nitrate (NO 3 − ), and ammonium (NH 4 + )—on arthritis prevalence. Our results confirm that both short‐ and long‐term exposure to PM 2.5 mass and specific components (OM, BC, SO 4 2− , and NH 4 + ) significantly increase arthritis risk. Furthermore, with unprecedented granularity, we identified that males and individuals with overweight/obesity are particularly vulnerable. These findings provide a crucial advancement in environmental epidemiology, moving beyond total PM 2.5 mass to pinpoint the most harmful components. They underscore the dual public health strategy of targeting emission sources of PM 2.5 chemical components in China.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001702" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-002">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Wildfire Drivers, Impacts, and Predictive Modeling: Opportunities in Sensing and Machine Learning</h3>
+<p>Jasmin Yujen Tung; Ashok Mishra; Mojtaba Sadegh; Amitesh Sabut; Amir Aghakouchak; John Abatzoglou; Naresh Devineni; A. Sankarasubramanian</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2025gh001734</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001734" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2025gh001734" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Wildfire Drivers, Impacts, and Predictive Modeling: Opportunities in Sensing and Machine Learning</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2025gh001734 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Wildfire prediction and management remain inherently challenging because fire behavior is governed by complex, nonlinear interactions among the atmosphere, biosphere, geosphere, and human influences. Intensified by climate change and anthropogenic activities, wildfires are becoming more severe in portions of the world, degrading air quality, threatening public health, generating substantial economic losses, and producing secondary hazards such as debris flows and water contamination. This review synthesizes recent advances in multi‐sensor remote sensing and machine learning approaches for wildfire management, focusing on three key domains: pre‐fire risk monitoring, active‐fire detection, and post‐fire severity assessment. It highlights how emerging sensing technologies and predictive models integrate diverse environmental variables, remotely sensed spectral indices, and geospatial data sets to improve wildfire forecasting, situational awareness, and decision‐making. Despite these advances, important limitations remain, including constrained physical interpretability and operational reliability in purely data‐driven models, limited transferability of empirical approaches across regions, and sensor‐related constraints such as sparse revisit times, radiometric inconsistencies, and atmospheric interference from clouds and smoke that affect wildfire monitoring and post‐fire assessment. Overall, the review concludes that bridging the gap between research and operational implementation will require hybrid physics‐informed modeling frameworks and multi‐platform geospatial data fusion systems capable of delivering more accurate, interpretable, scalable, and operationally robust wildfire prediction and management.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001734" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-003">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Exploring Environmental Influences on Mono(2-Ethylhexyl) Phthalate (MEHP) Exposure in Common Bottlenose Dolphins ( Tursiops truncatus ) in Sarasota Bay, FL, USA</h3>
+<p>Kylie B. Warden; Miranda K. Dziobak; Krystan A. Wilkinson; Randall S. Wells; Paul A. Sandifer; Vijay M. Vulava; Leslie B. Hart</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002199</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002199" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002199" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Exploring Environmental Influences on Mono(2-Ethylhexyl) Phthalate (MEHP) Exposure in Common Bottlenose Dolphins ( Tursiops truncatus ) in Sarasota Bay, FL, USA</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002199 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Phthalates, endocrine‐disrupting, persistent organic pollutants widely used in plastic manufacturing, can readily enter aquatic environments and contaminate estuaries. As apex predators, resident bottlenose dolphins ( Tursiops truncatus ) provide critical insights into ecosystem health. Prior work documented phthalate exposure in the long‐term resident bottlenose dolphin community of Sarasota Bay, Florida, with evidence of temporal and spatial variability, particularly for mono(2‐ethylhexyl) phthalate (MEHP), a metabolite of the commonly used plasticizer di(2‐ethylhexyl) phthalate (DEHP). We predicted that environmental factors, such as large‐scale storm events, rainfall, and harmful algal blooms (HABs), may influence this variability. Urine samples collected from 138 free‐ranging dolphins during 1993–2024 were screened for phthalate metabolites, reliable biomarkers of exposure. MEHP was the most common metabolite, detected in 78.3% of samples (Regression on Order Statistics mean = 6.19 ng mL −1 , s.d. = 11.29 ng mL −1 , range = 0.04–76.6 ng mL −1 ), and concentrations did not vary significantly by sex or age ( p &gt; 0.05). MEHP concentrations were positively correlated with rainfall occurring 3 days prior to sampling ( p = 0.01), and concentrations were significantly lower among dolphins sampled within 6 months of a major storm event ( p = 0.007). No significant associations between MEHP and HABs were discerned ( p &gt; 0.05). Such findings suggest increased phthalate‐contaminated runoff during short‐term rainfall events, as well as the dilution or offshore transport of phthalates via storm‐related processes. Despite documented toxicity of MEHP to humans and other marine species, health impacts on Sarasota Bay dolphins remain poorly understood. As sentinels of estuarine health, long‐term exposure may signal chronic ecotoxicological risks, and observed environmental influences highlight the need for continued monitoring, research, and mitigation.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002199" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-004">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Tracking Temporal Changes in Metal Pollution in Estuarine Sediments: Population Pressure, Pollution Trends, and Policy Responses in India, China, and the USA</h3>
+<p>Soham Chatterjee; Parthasarathi Chakraborty; Anindya Das; Gunjan Roy; Smrutirekha Mohanta; Sucharita Chakraborty</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002170</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002170" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002170" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Tracking Temporal Changes in Metal Pollution in Estuarine Sediments: Population Pressure, Pollution Trends, and Policy Responses in India, China, and the USA</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002170 · 摘要来源：Crossref 元数据</p><p class="abstract-body">This study introduces the Population Normalized Pollution Load (PNPL) as a complementary approach to the Pollution Load Index (PLI) to evaluate sediment metal contamination in relation to population pressure. A global comparative assessment of sediment metal contamination was conducted across major estuarine systems from India, China, and the United States using published data sets. The PLI ranked the investigated estuaries from least to most polluted as: Galveston Bay &lt; Yellow River Estuary &lt; Hudson Estuary &lt; Hooghly (Ganga) Estuary &lt; Mahanadi Estuary &lt; Yangtze Estuary &lt; Chesapeake Bay &lt; Pearl River Estuary &lt; Cochin Estuary &lt; Ulhas Estuary. Temporal PLI trends revealed contrasting contamination trajectories, which reflected differences in historical pollution intensity, population pressure, and pollution control practices. The combined PLI–PNPL assessment indicated declining population‐normalized contamination intensity in estuaries such as Mahanadi, Hooghly, Hudson River, and Galveston Bay, while Ulhas and Cochin continued to exhibit elevated contamination burdens. This study also assessed historical and ongoing environmental monitoring and pollution‐control programs and their potential influence on sediment metal pollution, highlighting the need for sustained monitoring, effective wastewater management, and consistent policy implementation. The combined use of PLI and PNPL provided a more comprehensive assessment of estuarine contamination by considering both the overall sediment pollution burden and the associated population pressure. This approach could be adopted in future studies to provide a broader understanding of estuarine contamination patterns.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002170" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-005">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>High-Resolution Housing Data for Primary Prevention: What Address-Level Records Add to National Lead-Based-Paint Screening</h3>
+<p>Eric C. Ritter</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002142</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002142" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002142" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>High-Resolution Housing Data for Primary Prevention: What Address-Level Records Add to National Lead-Based-Paint Screening</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002142 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Deteriorating lead‐based paint in housing built before the 1978 residential ban remains a primary source of childhood lead exposure, reaching children through house dust and soil. Most U.S. hazard investigations follow a child&#x27;s elevated blood lead test; for programs that look for hazards first, national and state maps, ours included, score housing age by census tract or county. We report a database of per‐address year‐built values for 48,634,671 homes in 41 states and D.C. (34.5 percent of U.S. housing units), assembled from 119 public assessor and parcel services and released with harvest code and record‐level provenance tooling. Harvested age distributions reproduce the independent Census estimate (Spearman 0.958 across 657 counties; tract‐level 0.74 to 0.95). We then compute, from national survey rates by construction era and at equal testing effort, what each resolution step adds to expected screening yield, the share of tested homes containing lead‐based paint. Blind canvassing yields 29.3 percent, county targeting 60.5, and ordering addresses by construction age 87.0. The tract rung reached 66.2 percent in Miami‐Dade County, Florida, where 4.6 percent of parcels predate 1940, and 84.7 in Erie County, New York, where 32.8 percent do; address ordering added 11 and 2 points. In 34,138 inspected New Jersey rentals, mostly in visual‐assessment municipalities, older homes more often had a recorded lead‐based paint hazard, also within census tracts; the yields were not tested. For proactive programs, the database ranks homes for testing. It records no occupants, and only an inspection shows whether a home holds lead paint.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002142" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-006">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>The Effects of Intra-Day Temperature Variability on Cause-Specific Mortality: A Time-Stratified Case-Crossover Study in Chongqing, China</h3>
+<p>Zhouxin Yin; Yu Lan; Cheng Tang; Wenjie Li; Xizhou An; Chunlan Qiu; Xiaohua Liang; Fengchao Liang</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002088</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002088" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002088" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The Effects of Intra-Day Temperature Variability on Cause-Specific Mortality: A Time-Stratified Case-Crossover Study in Chongqing, China</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002088 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Although temperature variability (TV) has been linked to an increased mortality risk, the independent effect of intra‐day TV remains insufficiently understood. This study aimed to examine the association between intra‐day TV exposure and cause‐specific mortality in a Chinese population. We collected daily mortality data and meteorological variables from 2016 to 2022 in Jiulongpo District, Chongqing, China. A time‐stratified case‐crossover design combined with a conditional logistic regression model was used to assess the association between TV exposure and the risk of cause‐specific mortality. A natural spline function was used to derive the exposure‐response (E‐R) relationship between intra‐day TV and the percentage change in mortality risk. We recorded 47,189 all‐cause mortality cases, including 19,152 cardiovascular deaths and 8126 respiratory deaths. Overall, there was a positive association between intra‐day TV and mortality. Specifically, each 1°C increase in intra‐day TV 0–7 was associated with an increased risk of 5.20% (95% CI: 3.87%, 6.54%) for all‐cause mortality, 6.20% (95% CI: 4.14%, 8.31%) for cardiovascular mortality, and 9.24% (95% CI: 5.98%, 12.60%) for respiratory mortality. The E‐R curves for cardiovascular mortality were approximately linear, whereas all‐cause mortality at TV 0–1 to TV 0–5 and respiratory mortality at all lag windows exhibited nonlinear curves. The respiratory mortality curve rose steeply at lower TV levels and plateaued thereafter at higher levels. Intra‐day TV was positively associated with all‐causes, cardiovascular, and respiratory mortality, with the strongest association observed for respiratory mortality. Incorporating intra‐day TV into early warning systems may help reduce the mortality burden.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002088" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-007">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Geographical Distribution of Exposure to Fires in the United States Between 2004 and 2023</h3>
+<p>Rand Sakka; Qiang Pu; Liora Sahar; Leticia M. Nogueira; Yang Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2025gh001455</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001455" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2025gh001455" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Geographical Distribution of Exposure to Fires in the United States Between 2004 and 2023</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2025gh001455 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Fire activity is increasing across the United States. Proximity to fires poses health risks beyond smoke exposure including injury, mental health impacts, and contamination of water and soil. However, the predominance of smoke‐focused studies has contributed to public health strategies centered on mitigating smoke exposure. This study aims to characterize geographic patterns of population‐weighted fire burden to inform public health and fire management. Population‐weighted fire‐day burden (person days) were calculated for each census tract and year by multiplying the tract population by number of days with at least one satellite‐detected active fire. This metric captures the frequency of detected fire presence, including recurrent smaller fires, rather than smoke, fire intensity, or fire severity. These measures were summarized nationally, by region, and by demographic groups. Temporal trends between 2004 and 2023 were evaluated using regression models, and region‐specific percentiles identified census tracts with fire days in the 99th percentile every year (i.e., consistently high). Between 2004 and 2023, there were 9.12 billion population‐weighted fire‐days in the United States, 64% of which occurred in the South. Population‐weighted fire burden increased significantly over the study period nationally and in most census tracts. Census tracts with persistently high fire‐day burden were concentrated in Florida, consistent with regions where frequent agricultural burning occurs. Population‐weighted fire burden is disproportionately high among individuals residing in the South, highlighting the importance of tailoring strategies for mitigating the health risks of fires to local fire practices to protect the health and safety of residents in the region.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001455" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-008">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Spatial Prediction of Opisthorchis viverrini Infection Risk Using Multi-Source Remote Sensing, Hexagonal Grid Optimization, and Ensemble Machine Learning: A Case Study From Northeastern Thailand</h3>
+<p>Patiwat Littidej; Benjamabhorn Pumhirunroj; Thidarut Boonmars; Atchara Artchayasawat; Nutchanat Buasri; Donald Slack</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002245</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002245" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002245" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatial Prediction of Opisthorchis viverrini Infection Risk Using Multi-Source Remote Sensing, Hexagonal Grid Optimization, and Ensemble Machine Learning: A Case Study From Northeastern Thailand</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002245 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Opisthorchis viverrini (OV) infection is a major public health problem in northeastern Thailand, where it causes cholangiocarcinoma. This study developed a spatial prediction model for OV infection risk in Sakon Nakhon Province by integrating Sentinel‐2, Sentinel‐3, and CHIRPS data with hexagonal grid optimization and ensemble machine learning. Eleven environmental indices were aggregated using a newly developed Hd index, which identified an optimal hexagonal grid size of d = 2,100 m. Three models—Random Forest, XGBoost, and Multi‐scale Geographically Weighted Regression (MGWR)—were compared using R 2 , root mean square error, ROC‐AUC at exceedance thresholds (1%, 2%, 3%), 5‐fold cross‐validation, and SHAP analysis. XGBoost outperformed the other models, achieving the highest test‐set R 2 (0.894) and AUC (0.955) at the &gt;3% threshold, with stable cross‐validated performance (mean R 2 = 0.83). SHAP analysis identified GVMI as the most influential predictor (mean |SHAP| = 0.125), followed by MNDWI (0.090) and SPI‐6 (0.070). Moderate moisture conditions and above‐average rainfall increased risk, whereas deep open water reduced it. The resulting risk map supports targeted surveillance and resource allocation for OV control in endemic areas.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002245" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-009">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>High-Resolution PM 2.5 Mortality Projections With Machine Learning Reveal Global Inequities Under Future Climate and Socioeconomic Pathways</h3>
+<p>Hemraj Bhattarai; Maria Val Martin; Xueying Liu; Jia Mao; Amos P. K. Tai</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh001829</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001829" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh001829" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>High-Resolution PM 2.5 Mortality Projections With Machine Learning Reveal Global Inequities Under Future Climate and Socioeconomic Pathways</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh001829 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Fine particulate matter (PM 2.5 ) remains a leading environmental risk to global health, yet projections of future PM 2.5 ‐attributable mortality remain uncertain because of coarse model resolution and difficulty disentangling the effects of emissions, climate change, and land use. Here, we present a high‐resolution assessment of present‐day (2010) and future (2050) PM 2.5 ‐related mortality by integrating Earth system modeling, machine learning, and epidemiological analysis within a factorial forcing framework. We apply an Extreme Gradient Boosting model to bias‐correct and spatially refine Community Earth System Model simulations to 0.1° × 0.1° resolution. Using the Global Exposure Mortality Model, we estimate age‐ and cause‐specific mortality under four Shared Socioeconomic Pathways (SSP1, SSP2, SSP3, SSP5), explicitly isolating the contributions of emissions, climate change, and land use change. We estimate a global PM 2.5 ‐attributable mortality burden of approximately 6.13 (95% uncertainty interval: 5.77–6.48) million deaths in 2010. Future mortality trajectories diverge sharply across SSPs: the sustainable pathway (SSP1) reduces global mortality by approximately 1.1 million deaths by 2050, whereas the regional rivalry pathway (SSP3) increases mortality by approximately 0.5 million deaths. Although emissions remain the dominant driver, climate change consistently offsets parts of health benefits achieved through emission reductions. Mortality impacts are concentrated among older populations (≥60 years) and disproportionately affect low‐ and middle‐income countries. A complementary analysis using SSP‐specific population projections demonstrates that future demographic change can substantially modify the projected mortality burden. Our findings underscore the need for integrated emission mitigation, climate action, and public health adaptation to achieve equitable and sustained reductions in PM 2.5 ‐related mortality.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001829" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-010">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>A Spatiotemporal Causal Machine Learning Framework for Quantifying the Impact of PM 2.5 on Asthma at the Community Level</h3>
+<p>Jing Li; Xuantong Wang; Hong Wei Chu</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2025gh001735</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001735" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2025gh001735" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Spatiotemporal Causal Machine Learning Framework for Quantifying the Impact of PM 2.5 on Asthma at the Community Level</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2025gh001735 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Air pollution, particularly fine particulate matter with an aerodynamic diameter of 2.5 μm or smaller (PM 2.5 ), is a leading environmental risk factor for respiratory diseases. While previous studies have investigated the biological mechanisms linking PM 2.5 to asthma exacerbation, these studies are unable to scale for population‐level assessments. In contrast, most regional analyses rely on traditional statistical models that primarily quantify associations, limiting estimation of health changes under hypothetical pollution interventions. This study introduces a spatiotemporal causal machine learning framework to estimate PM 2.5 ‐related changes in asthma outcomes at the county level. Using county‐level monthly hospitalization and emergency department records from 2011 to 2019 in Colorado, the framework integrates spatial and temporal representation learning to model geographic interdependence and temporal dynamics in exposure–response relationships. Further, through a causal inference approach, the model estimates model‐based counterfactual health outcomes under hypothetical PM 2.5 interventions, moving beyond regression‐based correlation analysis. Results show that the model‐based counterfactual estimates exhibit spatial and population heterogeneity. Larger estimated effects were observed in several communities experiencing compounded environmental and social stressors, while uncertainty was greater in data‐sparse counties.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001735" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-011">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Explainable Geospatial AI Reveals Associations Between Ambient Air Quality and Thermal Predictors of Child Respiratory Disease in Bangladesh</h3>
+<p>Md Moniruzzaman</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002051</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002051" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002051" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Explainable Geospatial AI Reveals Associations Between Ambient Air Quality and Thermal Predictors of Child Respiratory Disease in Bangladesh</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002051 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Air pollution poses a substantial threat to child health, yet evidence on the spatial relationship between fine particulate matter (PM 2.5 ) and acute respiratory infection (ARI) at the upazila (sub‐district) level remains limited in Bangladesh. This study integrated 1‐km MAIAC‐derived PM 2.5 , land surface temperature (LST), and Normalized Difference Vegetation Index (NDVI) with 2022 Bangladesh Demographic and Health Survey data (8,784 children under five, 344 upazilas), assigning exposures via a buffer‐based approach to account for survey‐cluster displacement. An explainable machine learning framework combining Random Forest and SHapley Additive exPlanations (SHAP) predicted ARI and quantified how temperature, vegetation, and PM 2.5 jointly contribute to spatial variation in risk. PM 2.5 ranged from 34.8 to 92.7 μg/m 3 , exceeding the World Health Organization annual guideline by roughly 7–18‐fold, with the highest levels in northwestern Bangladesh; ARI prevalence was 1.08% ( n = 95). The model achieved moderate predictive performance (standard cross‐validation AUC–ROC = 0.667; spatial cross‐validation AUC–ROC = 0.544). Environmental variables were the primary predictors, with LST (0.328), NDVI (0.293), and PM 2.5 (0.279) together accounting for approximately 90% of feature importance. PM 2.5 ranked third in both importance measures. SHAP analysis revealed a nonlinear exposure–response association, with an exploratory PM 2.5 inflection region of approximately 55–65 μg/m 3 above which ARI risk rose more rapidly, while greater vegetation cover showed a protective association. Northwestern upazilas emerged as priority areas. These findings suggest explainable geospatial AI can identify multi‐environmental spatial risk patterns in childhood respiratory health, offering a practical framework for spatial prioritization (not PM 2.5 ‐specific burden estimation) and public health planning in data‐constrained settings.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002051" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-012">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Asthma Exacerbations Following Wildfire Smoke PM 2.5 Exposure Among U.S. Adults</h3>
+<p>Yanhong Huang; Li Luo; Shuguang Leng; Su Zhang; Roberta P. Lavin; Michaela Buenemann; Yan Lin; Matthew Campen; Xi Gong</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh001972</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001972" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh001972" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Asthma Exacerbations Following Wildfire Smoke PM 2.5 Exposure Among U.S. Adults</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh001972 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Asthma exacerbation can be triggered by various forms of air pollution, including PM 2.5 from wildfire smoke. This study aims to investigate the association between wildfire smoke PM 2.5 exposure and asthma exacerbations in adults during the warm months (April–August) between 2006 and 2019. Using a case‐crossover design, we analyzed 18,935 asthma exacerbation events and four matched control periods per event from the National Institutes of Health (NIH) All of Us research program. We used the conditional logistic regression to estimate the association (odds ratios [ORs]) between wildfire smoke PM 2.5 exposure and asthma exacerbation, considering lag periods of 0–7 days and adjusting for temperature, precipitation, and humidity. Significant positive associations were observed across all lag periods, with adjusted ORs ranging from 1.27 (95% CI: 1.22–1.33) to 1.38 (95% CI: 1.32–1.44). Stratified analyses showed higher odds of asthma exacerbation among older adults, non‐Hispanic Whites, midwestern residents, and those exposed in May. These findings highlight the potential contribution of wildfire smoke PM 2.5 to asthma exacerbations in adults and the importance of targeted public health strategies to reduce exposure during wildfire events.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001972" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-013">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>A Simple Spatial Harmonization Technique by Aggregation for Ecological Studies: An Application Using Swiss Healthcare Regions</h3>
+<p>Jacopo Vanoli; Ana Maria Vicedo-Cabrera</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh001875</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001875" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh001875" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Simple Spatial Harmonization Technique by Aggregation for Ecological Studies: An Application Using Swiss Healthcare Regions</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh001875 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Geographical units are fundamental to epidemiological research, yet their boundaries frequently change over time, creating challenges for long‐term analyses. We propose a simple aggregation‐based framework to harmonize regions with temporally varying boundaries by constructing stable spatial units. The method represents geographic regions from different administrative versions as nodes in a graph and links regions that share underlying postal codes. Connected components of this graph define unified, time‐consistent regions that can be used for downstream analyses without disaggregating outcome data. We demonstrate the approach using the Swiss MedStat Regions (SMR), whose boundaries were substantially revised in 2008, resulting in a many‐to‐many correspondence between old and new definitions. Postal codes, assumed to be largely stable, serve as the bridging key. The resulting harmonized regions (mSMR) were applied to a nationwide time‐series study of mean daily summer temperature and emergency hospital admissions for respiratory diseases among older adults (≥65 years) in Switzerland from 1998 to 2023. The proposed approach is most appropriate when events are sparse at fine scale (e.g., daily counts), exposure can be aggregated to harmonized units, and some loss of spatial resolution is acceptable in exchange for temporal consistency and avoidance of interpolation. Limitations include potential masking of local heterogeneity and susceptibility to the modifiable areal unit problem, particularly for exposures with strong small‐scale spatial gradients. This graph‐based harmonization offers a practical solution for maintaining spatiotemporal consistency in longitudinal epidemiological studies where only aggregate health data are available.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001875" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-V10-I11-014">
+<p class="kicker">GeoHealth · FORMAL_ISSUE</p>
+<h3>Remote Sensing for Operational Surveillance of Mosquito-Borne Diseases</h3>
+<p>Lauren V. Ash; Lory L. Willard; Karlyn K. Harrod; Compton J. Tucker; Kenneth J. Linthicum; Assaf Anyamba; Seth Gibson; Barbara A. Han; Andrew M. Kramer</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I11</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh001868</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001868" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh001868" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Remote Sensing for Operational Surveillance of Mosquito-Borne Diseases</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh001868 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Remote sensing observations have demonstrated increasing value in identifying human risk from mosquito‐borne diseases because mosquito ecology is intrinsically tied to geophysical variables measurable by satellites. Satellite‐based monitoring of environmental conditions at varying temporal and spatial scales has extended our capacity for mosquito surveillance and control for many mosquito‐borne diseases, including malaria, dengue, Zika, West Nile fever, and Rift Valley fever. However, technical challenges and operational limitations continue to pose barriers for more routine integration of satellite data into management programs. To achieve this, we need to more explicitly connect these technologies to practical management scales, which are often disconnected from the spatial and temporal scales at which remote sensing data are readily accessible. Here, we comprehensively review advances in remote sensing and ecological research with a focus on their contributions to operational mosquito surveillance and control. We synthesize current research, derivative applications, and challenges associated with using remote sensing to understand mosquito‐borne disease ecology and evaluate multi‐scale satellite‐based opportunities to translate technical advances to control and management actions. Finally, we develop actionable guidelines for an integrated strategy of cross‐disciplinary collaboration in the public health community to expand adoption of remote sensing approaches for a variety of mosquito‐borne infectious diseases.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001868" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<section class="issue" id="delta-reg-013"><h3>Transactions in GIS · 2026-V30-I7 · 差异 9 条</h3>
+<p>已见表期次出现目录差异，只列出增量，不重印整期。 原简报：<a href="../../../../releases/DAILY-20261013-121016-9104745b/2026/10/2026-10-13_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC13%E7%BB%84.html">2026-10-13 第 13 组</a>（Commit_ID DAILY-20261013-121016-9104745b）。</p>
+<article class="paper" id="REG-013-DELTA-001">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Spatial Location-Constrained Fine-Tuning of Vision-Language Models for Urban Street-Scene Feature Recognition</h3>
+<p>Sheng Hu; Wenchen Li; Yifan Zhang; Yongyang Xu; Run Wang; Liang Wu; Zhong Xie</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70464</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70464" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70464" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatial Location-Constrained Fine-Tuning of Vision-Language Models for Urban Street-Scene Feature Recognition</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70464 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Vision‐language models (VLMs) have shown remarkable capabilities in general image understanding, yet their direct application to urban street‐scene feature recognition faces two key challenges. First, these models are generally trained solely on image‐text data, which inherently lacks geographic prior knowledge, such as spatial proximity and regional heterogeneity, leading to spatially inconsistent predictions. Second, full‐parameter fine‐tuning demands substantial computational resources, placing it beyond the reach of most GIScience researchers. To address these issues, we propose Geo‐VLFT, a spatial location‐constrained method for fine‐tuning VLMs. Building on the Low‐Rank Adaptation (LoRA) framework, Geo‐VLFT introduces a spatial proximity consistency regularization term that encourages the model to produce similar latent representations for spatially adjacent street‐view images, guided by the First Law of Geography that nearby locations tend to share similar characteristics. This regularization steers the model&#x27;s optimization to incorporate spatial proximity priors into the fine‐tuning process. Experiments on a multi‐city street‐view dataset spanning five functional categories (commercial, residential, industrial, public service, and urban village) demonstrate that Geo‐VLFT substantially outperforms standard LoRA fine‐tuning in both classification accuracy and spatial consistency. Ablation studies further confirm the geographic rationale behind key design choices, including Gaussian distance weighting and an attraction‐only (no repulsion) constraint. The method trains approximately 8.4 million trainable parameters (about 0.12% of the 7.0 billion base‐model parameters) and can run efficiently on a single consumer‐grade GPU, substantially lowering the barrier to deploying large models for geographic applications. Geo‐VLFT offers a reproducible, lightweight paradigm for embedding spatial constraints into VLMs fine‐tuning, with potential relevance to applications such as urban health assessment and urban spatial structure identification.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70464" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-002">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Correction to “Knowledge-Based GIS: Bridging Domain Expertise and Geographic Information Science”</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70465</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70465" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70465" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Correction to “Knowledge-Based GIS: Bridging Domain Expertise and Geographic Information Science”</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70465</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70465" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-003">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>A Zero-Inflated Geographically Weighted Regression Framework for Spatially Explicit Carbon Emission Proxy Mapping Using OpenStreetMap and Remote Sensing Data Fusion</h3>
+<p>Sharon Christa; Rekha Jayaram; Riya Sharma; Suma V; Aditya Pai H; Rashmi S. Nair</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70439</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70439" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70439" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Zero-Inflated Geographically Weighted Regression Framework for Spatially Explicit Carbon Emission Proxy Mapping Using OpenStreetMap and Remote Sensing Data Fusion</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70439 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Spatially explicit carbon emission proxy mapping at sub‐kilometer resolution requires data sources that capture both physical surface characteristics and functional land use attributes. This study proposes a Zero‐Inflated Geographically Weighted Regression (ZI‐GWR) framework that fuses volunteered geographic information (VGI) from OpenStreetMap with remote sensing data, including VIIRS night‐time lights, Sentinel‐2 indices, Landsat 8 land surface temperature, and ESA WorldCover, aggregated to a 500 × 500 m grid across Berlin and Brandenburg an der Havel, Germany. A five‐model comparison (OLS, SLM, SEM, GWR, ZI‐GWR) demonstrates that ZI‐GWR achieves the lowest residual spatial autocorrelation and systematic bias in peri‐urban contexts; in Berlin where structural zeros are rare (3.0%), GWR outperforms ZI‐GWR on goodness of fit, a result consistent with zero‐inflation theory. Feature ablation confirms that VGI alone outperforms remote sensing alone ( R 2 = 0.909 vs. 0.633 in Berlin), establishing the necessity of data fusion. Partial correlation analysis confirms that 68%–71% of validation correlation in Berlin is independent of the shared night‐time light component, and external validation against the EDGAR v8.0 inventory yields Spearman (). Temporal change detection reveals divergent emission proxy trajectories between 2022 and 2024, with Berlin increasing and Brandenburg declining, highlighting spatially heterogeneous dynamics undetectable from national inventories.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70439" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-004">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Evaluating DEM-Derived Hydrological Priors for U-Net-Based Sentinel-1 SAR Flood Segmentation</h3>
+<p>Shih-Yeh Chen; Yung-Shen Huang; Yang Li; Yen-Chia Kuo; Hsin-Hung Cho</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70468</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70468" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70468" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Evaluating DEM-Derived Hydrological Priors for U-Net-Based Sentinel-1 SAR Flood Segmentation</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70468 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Floods are among the most destructive natural hazards. Rapid and accurate flood extent mapping is essential for disaster response, risk assessment, and post‐disaster management. Synthetic Aperture Radar (SAR) imagery provides all‐weather and day‐and‐night observation capabilities and has become an important data source for flood monitoring. However, SAR backscatter alone does not explicitly represent terrain and drainage conditions. To examine whether complementary terrain information benefits flood mapping, this study systematically evaluates the effects of Digital Elevation Model (DEM)‐derived terrain and hydrological priors on SAR flood segmentation. Using the Sen1Floods11 dataset, this study constructs a three‐channel SAR baseline comprising normalized VV and VH polarizations and their pixel‐wise mean. Elevation and hydrological features derived from the GLO‐30 DEM, including flow accumulation (Flow), Topographic Wetness Index (TWI), and Height Above Nearest Drainage (HAND), are integrated as additional input channels. To ensure a fair comparison of different input features, the same U‐Net architecture, data split, and training settings are adopted to compare nine input configurations. Cross‐region generalization is further examined using a leave‐one‐region‐out (LORO) evaluation, and an additional DeepLabV3+ experiment is conducted to assess whether the contribution of Flow extends beyond U‐Net. Among the evaluated configurations, SAR+Flow achieved the highest mean IoU, increasing from 0.6800 for the SAR baseline to 0.6879. F1‐score increased from 0.8095 to 0.8151, and recall increased from 0.7958 to 0.8112. Under the LORO setting, SAR+Flow increased the region‐balanced mean IoU from 0.5680 to 0.5797, although improvements occurred in only 4 of the 10 held‐out regions. The DeepLabV3+ comparison also showed a small numerical improvement in mean IoU, increasing from 0.6555 to 0.6595 with the incorporation of Flow. Overall, the results suggest that Flow can provide useful complementary spatial information for SAR flood segmentation, but its contribution varies across geographic regions and model architectures.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70468" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-005">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Toward Quantum Geospatial Science: What if Geospatial Attributes and Coordinates Are Quantum Entangled?</h3>
+<p>Xiao Huang</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70467</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70467" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70467" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Toward Quantum Geospatial Science: What if Geospatial Attributes and Coordinates Are Quantum Entangled?</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70467 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Spatial modeling traditionally treats geographic coordinates and attributes as separable inputs, introducing spatial dependence through external smoothing, weighting, or graph‐based mechanisms. This paper proposes an alternative representational perspective grounded in quantum theory: what if spatial coordinates and attributes are quantum entangled? Building on the mathematical formalism of Hilbert spaces, superposition, and entanglement, this work conceptualizes coordinate‐feature coupling as structural inseparability rather than as post hoc spatial adjustment. This idea was evaluated using fidelity‐based quantum kernels with varied entanglement topologies. In a Monte Carlo simulation study with analytically defined spatially varying coefficients, coordinate‐feature entanglement consistently improved coefficient recovery relative to equally tuned separable embeddings across multiple regression frameworks, reducing coefficient mean squared error by 9%–12% with SVR and by up to 22% for the best designs, with the largest gains for localized hotspots. Control topologies without coordinate‐feature coupling did not reproduce this gain; the gain emerged only when spatial heterogeneity was strong, and data were sufficient, and no spurious heterogeneity was induced when coefficients were spatially constant. These findings suggest that entanglement functions as a geometric prior that embeds spatial heterogeneity directly within representation rather than introducing it post hoc, offering a principled and extensible direction for quantum‐inspired geospatial modeling.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70467" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-006">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Micro-Scale Mapping of Oviposition Activity Using UAV-Derived Microenvironment Structure: A Case Study of Aedes albopictus</h3>
+<p>Keyi Yu; Zijun Zhou; Yibin Zhou; Jianping Wu; Shenjun Yao</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70473</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70473" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70473" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Micro-Scale Mapping of Oviposition Activity Using UAV-Derived Microenvironment Structure: A Case Study of Aedes albopictus</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70473 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Fine‐scale oviposition hotspots can be obscured by coarse environmental representations. We evaluated whether UAV‐derived microenvironment structure adds information beyond proximity‐based and Sentinel‐2 representations for mapping Aedes albopictus oviposition hotspots. Using 282 monitoring sites on a Shanghai university campus, we compared Baseline, Sentinel‐2, and UAV predictor configurations with XGBoost and Random Forest under repeated stratified cross‐validation. With XGBoost, the UAV model achieved higher Accuracy (0.80) and Cohen&#x27;s κ (0.34) than both comparison models, while Sentinel‐2 achieved slightly higher Recall (0.47 vs. 0.42); UAV AUC was 0.64. Under the same 57‐site inspection quota, Precision@20% increased from 0.33 for both comparison models to 0.49 with UAV variables, an approximately 48% relative improvement. SHAP identified fine‐scale land‐cover and structural variables as important predictive contributors. Although overall discrimination remained moderate, UAV‐derived structural information improved fixed‐quota hotspot prioritization, supporting its use as a fine‐scale follow‐up tool in preselected high‐priority areas.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70473" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-007">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Detecting Intercity Mobility Subsystems via an Ordered Stochastic Block Model and Anisotropic Metrics: Evidence From China&#x27;s Pre-Spring Festival Period</h3>
+<p>Jianfa Shen; Jun Chu; Hengyu Gu; Haoyu Hu; Junwei Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70469</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70469" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70469" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Detecting Intercity Mobility Subsystems via an Ordered Stochastic Block Model and Anisotropic Metrics: Evidence From China&#x27;s Pre-Spring Festival Period</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70469 · 摘要来源：Crossref 元数据</p><p class="abstract-body">While directed networks are a focal point in intercity mobility research, there are limited studies quantifying the uncertainty of directionality using network and geometric indicators. To address this limitation, this study proposes a framework using an ordered stochastic block model with a sequential analytical workflow of anisotropic metrics to analyze intercity mobility before China&#x27;s Spring Festival. Our findings indicate that China&#x27;s Spring Festival return‐mobility consists of three subsystems with ordered subgroups. Asymmetric intercity flows establish a hierarchical structure, with developed regions positioned at the top and labor‐exporting cities at the bottom. Flows in the South and East China subsystems are predominantly oriented toward the northwest and west‐northwest, respectively, consistent with return migration to inland hometowns. The results demonstrate the efficacy of combining network science with geometric directionality in characterizing complex spatial interactions, offering valuable insights for urban and regional planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70469" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-008">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>Phantom Capacity in Urban Pedestrian Networks: An AI-Assisted Approach to Functional Walkability Using Street View Imagery and SAM 3</h3>
+<p>Yusuf Eminoğlu; Hilmi Evren Erdin; Nurseli Şanlı</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70476</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70476" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70476" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Phantom Capacity in Urban Pedestrian Networks: An AI-Assisted Approach to Functional Walkability Using Street View Imagery and SAM 3</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70476 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Pedestrian network data record the width a street is assigned, not the width that can be walked. This study measures phantom capacity, the share of pedestrian‐intended width lost to obstacles, in Konak, İzmir. Corridors were reconstructed from building footprints, SAM 3 masks from Google Street View imagery were projected onto the ground plane with a camera model calibrated against GIS facade lines, and Effective Clear Width (ECW) was defined as the bottleneck of the widest free lateral runs along a 20 m window. Across 557 nodes on 251 streets, 23.0% had &lt; 0.9 m of clear width and 61.9% had at least 1.5 m. About half of the ECW variance lay within streets, and vehicles occupied 70.2% of the obstructed ground; removing them halved the impassable share. Validation was desk‐based (geometric RMSE 3.85 m; segmentation precision 90.2%), and the estimates describe occupancy at one capture per node.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70476" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-013-DELTA-009">
+<p class="kicker">Transactions in GIS · DELTA</p>
+<h3>A Geocoding Error Detection Method Using Address and Coordinates</h3>
+<p>Zengli Wang; Qinghui Liu; Wei Zhou; Xuanlin Zhu; Zibin Cui</p>
+<dl>
+<div><dt>卷期</dt><dd>V30 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/tgis.70474</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70474" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/tgis.70474" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Geocoding Error Detection Method Using Address and Coordinates</strong></p><p class="abstract-meta">期刊：Transactions in GIS · DOI：10.1111/tgis.70474 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Accurate estimation of positional errors is critical for geocoded data users. However, existing methods typically depend on high‐quality vector datasets or prior knowledge of the input data and the geocoding process, limiting their applicability in data‐restricted environments. This research proposes a novel Geocoding Error Detection Method (GEDM) that evaluates geocoding quality using only commonly available address text and geocoded coordinates after the geocoding process has been completed. Over 10,000 publicly available points of interest (POIs) across four address categories in Nanjing, China, were geocoded by Gaode Map, and ground‐truth errors were obtained by comparison with verified locations. GEDM identifies approximately 70% of geocoding errors under the experimental settings, with particularly strong performance for well‐structured addresses containing complete elements (e.g., street names) and in high‐density areas. By eliminating the need for external high‐precision reference data or platform‐specific information, GEDM offers a practical and scalable solution for large‐scale geocoding quality assessment, particularly in scenarios where external validation data are limited.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/tgis.70474" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="delta-reg-073"><h3>WIREs Data Mining and Knowledge Discovery · 2026-V16-I4 · 差异 10 条</h3>
+<p>已见表期次出现目录差异，只列出增量，不重印整期。 原简报：<a href="../../../../releases/DAILY-20261013-121016-9104745b/2026/10/2026-10-13_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC13%E7%BB%84.html">2026-10-13 第 13 组</a>（Commit_ID DAILY-20261013-121016-9104745b）。</p>
+<article class="paper" id="REG-073-DELTA-001">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Unlearning Verification in Federated Learning: A Systematic Review</h3>
+<p>Rita Uju Ajulufoh; Zhaohui Tang; Yan Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70149</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70149" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70149" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Unlearning Verification in Federated Learning: A Systematic Review</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70149 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The threat to information confidentiality and adherence to privacy regulations, and the necessity to achieve artificial intelligence (AI) safety, led to a new paradigm of machine unlearning, a concept that aims to make models forget specific learned data and its influence. Although significant advancements in unlearning algorithms have been made, verifying whether data has been genuinely and provably forgotten remains a core challenge, especially within the federated learning (FL) setting, a privacy‐aware system where data is decentralized and direct access by a central server is restricted. Prior surveys on machine unlearning in federated systems prioritized algorithmic performance and system structure, often overlooking the pivotal aspect of unlearning verification, which is insufficiently addressed. This survey presents the first systematic and comprehensive review of machine unlearning verification in FL. We categorize unlearning verification into four categories: empirical‐statistical, cryptographic‐blockchain, hybrid‐adaptive, and theoretical‐algorithmic techniques. We also introduce a comprehensive taxonomy of the different unlearning verification categories, analyzing the verification methods&#x27; success metrics and proof mechanisms. Furthermore, we cross‐examine the different categories based on their limitations, strengths, basis of verification, and trade‐offs, while also identifying the existing gaps and key future directions. Our survey offers a structured foundation for advancing verifiable and provable unlearning verification in FL.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70149" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-002">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>A Comprehensive Review of Evaluation Frameworks for Unimodal and Multimodal Summarization</h3>
+<p>Deepak Prakash; Avijit Datta; Sriparna Saha</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70151</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70151" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70151" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Comprehensive Review of Evaluation Frameworks for Unimodal and Multimodal Summarization</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70151 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Automatic summarization now spans news, biomedical, legal, scientific, meeting, and multimodal documents, yet evaluating its outputs remains a major unsolved challenge. This review provides a comprehensive and systematic analysis of evaluation frameworks for both unimodal and multimodal summarization, covering 41 metrics across seven families and 10 meta‐evaluation benchmarks. We collected research papers published between 2002 and early 2026 from the ACL Anthology, arXiv, IEEE Xplore, the ACM Digital Library, and Semantic Scholar, selecting studies that propose evaluation metrics, compare metrics with human judgments, or introduce annotated evaluation datasets. We make three main contributions. First, we formalize the inputs of every evaluation metric through a unified signature, , where is the candidate summary, a reference, and the source, and show that reference dependence, a property usually treated as a separate label, is derivable directly from this representation. Second, we introduce the concept of scope of applicability (equivalently, a validity envelope), the bounded region of domain × modality × quality dimension within which a metric&#x27;s agreement with human judgment remains reliable, and use it to organize and compare all surveyed metrics. Third, we trace evaluation maturity along two gradients‐across unimodal domains (from news to low‐resource settings) and across modalities (from text to video and audio‐visual)‐revealing where current metrics succeed and where they fail. Our analysis yields several specific findings that contrast with assumptions in the existing literature: (i) overlap‐based metrics such as ROUGE‐L and BERTScore collapse to near‐zero correlation with human faithfulness judgments on abstractive summaries, while LLM‐based judges remain comparatively stable; (ii) in biomedical summarization, standard automatic metrics can anti‐correlate with expert assessments; (iii) in video summarization, randomly generated summaries achieve F ‐scores comparable to real systems, exposing the metric as gameable; and (iv) multimodal meta‐evaluation remains almost entirely absent, with eight of ten surveyed benchmarks covering text only and no benchmark yet evaluating cross‐modal consistency. We conclude that no single metric reliably captures all aspects of summary quality across domains and modalities, identify specific research gaps in multimodal and cross‐modal evaluation, and provide practical guidance for metric selection. Finally, we outline future directions toward domain‐aware, explainable, and robustly validated evaluation frameworks for next‐generation summarization systems. This article is categorized under: Fundamental Concepts of Data and Knowledge &gt; Motivation and Emergence of Data Mining Technologies &gt; Natural language Processing Application Areas &gt; Data Mining</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70151" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-003">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Homomorphic Encryption in AI-Driven Healthcare Systems: A Systematic Review</h3>
+<p>Zhaohui Tang; U. Rajendra Acharya; Wencheng Yang; Mahbuba Afrin; Yan Li; Peng (Paul) Wen</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70153</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70153" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70153" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Homomorphic Encryption in AI-Driven Healthcare Systems: A Systematic Review</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70153 · 摘要来源：Crossref 元数据</p><p class="abstract-body">AI implementation in healthcare has brought about change in terms of diagnosis, treatment, and operational efficiency, yet it poses a threat of exposing highly confidential information about patients to risks including model inversion attacks, membership inference attacks, and data leakage attacks. This paper will evaluate the use of homomorphic encryption (HE) as a cryptographic technique. Following PRISMA guidelines, 1988 records were retrieved from PubMed, IEEE Xplore, Web of Science, and Scopus, of which 72 studies published in Q1–Q2 journals between 2014 and 2025 were included. The included studies were organized into nine application domains: medical image analysis and diagnosis was the most active area, followed by secure electronic health records and cloud computation, while secure record sharing and Internet of Medical Things/telemedicine architectures were the least represented, with two studies each. Ring‐Learning‐With‐Errors lattice constructions dominate the corpus (39%), followed by integer‐based schemes (32%), with CKKS, BFV, and Paillier accounting for the majority of deployed variants. Reported diagnostic accuracy under encryption remains close to plaintext baselines, but inference latency is typically several orders of magnitude higher, and no reviewed system reported deployment in a live clinical workflow. We compare HE against secure multi‐party computation, differential privacy, federated learning, and trusted execution environments, assess the technology readiness of the corpus, and identify standardized benchmarking, hardware acceleration, lightweight HE, and encrypted large language model inference as the principal research priorities.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70153" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-004">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Applications of Deep Learning Models in Mild Cognitive Impairment: A Systematic Review of One Decade (2014–2024)</h3>
+<p>Mahboobeh Jafari; Silvia Seoni; Massimo Salvi; Xiaohui Tao; Prabal Barua; Anirudh Atmakuru; Pronab Sarker; Subrata Chakraborty; Abbas Khosravi; U. Rajendra Acharya</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70155</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70155" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70155" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Applications of Deep Learning Models in Mild Cognitive Impairment: A Systematic Review of One Decade (2014–2024)</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70155 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Mild cognitive impairment (MCI) is a transitional stage between normal aging and dementia, with approximately half of patients progressing to Alzheimer&#x27;s disease within 5 years. Medical professionals use various diagnostic methods, including cognitive assessments, neuroimaging, and biomarker analysis, but early detection remains challenging. This systematic review analyzes 206 peer‐reviewed studies covering 2014–2024, representing a comprehensive decade‐long analysis of deep learning (DL) applications in MCI research. Unlike previous reviews, which often address methods in a more general fashion, we adopt an original modality‐centric perspective, examining sMRI ( N = 95 studies), multimodal approaches ( N = 69), EEG ( N = 17), fMRI ( N = 12), and PET ( N = 13) applications separately to highlight modality‐specific challenges, strengths, and model adaptations. CNN‐based architectures were widely used across modalities; however, reported performance varied substantially across studies and should be interpreted in relation to the specific prediction task, cohort characteristics, and validation design rather than compared directly across modalities or architectures. In addition, we examine existing review studies in the field, assess contributions related to rehabilitation systems, and discuss key limitations, methodological challenges, and emerging directions. Notably, 85.9% of the included studies used the Alzheimer&#x27;s Disease Neuroimaging Initiative (ADNI) dataset, highlighting significant data scarcity issues, while 59.2% incorporated explainability or interpretability methods. Our goal is to provide a critical overview that highlights both the current capabilities and the future potential of DL‐based methods in supporting clinical decision‐making for MCI.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70155" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-005">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>A Survey of Structured EHR Data Quality for Medical AI: Issues, Solutions, and Challenges</h3>
+<p>Xiaodong Han; Yibing Zhan; Baosheng Yu; Pingbo Xu; Huafeng Li; Dapeng Tao</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70152</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70152" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70152" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Survey of Structured EHR Data Quality for Medical AI: Issues, Solutions, and Challenges</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70152 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Electronic health records (EHRs) are essential to modern healthcare, supporting efficient data management and advancing medical research. With the rapid integration of artificial intelligence (AI) and foundation models into clinical practice, the demand for large‐scale, high‐quality structured data has never been more critical. This survey presents a comprehensive review of structured EHR data quality through the lens of medical AI requirements, highlighting common issues, evaluation methods, and improvement strategies. First, we propose a lifecycle‐oriented two‐stage framework that categorizes data quality challenges into intrinsic quality issues during data collection and contextual suitability issues during data application. Based on this framework, we systematically review advanced computational methodologies developed over the past 5 years to proactively mitigate these defects. Additionally, we critically analyze widely used public and private datasets. Lastly, we explore emerging challenges and opportunities for improving structured data quality. This survey aims to provide a foundation for advancing AI research in medicine using large‐scale structured data from EHRs.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70152" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-006">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>A Systematic Literature Review of IoT, Edge–Cloud Intelligence, Deep Learning, and XAI for Crop Health Monitoring: Toward Proactive Sustainable Agriculture</h3>
+<p>Dolly Rani; Amandeep Kaur; Ruchi Mittal; Megha Bhushan</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70154</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70154" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70154" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Systematic Literature Review of IoT, Edge–Cloud Intelligence, Deep Learning, and XAI for Crop Health Monitoring: Toward Proactive Sustainable Agriculture</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70154 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Climate variability, crop diseases, and resource constraints demand intelligent agricultural systems for sustainable crop production and food security. Traditional monitoring methods of manual inspection and image‐based diagnosis are reactive and inadequate to encompass the multidimensional environmental factors that lead to crop stress and further disease progression. The latest developments in IoT, deep learning, edge–cloud computing, time‐series analytics, and explainable artificial intelligence (XAI) have opened up great opportunities for the development of an integrated and data‐driven agriculture monitoring framework. Prior studies have looked at these techniques in isolation, generating suboptimal solutions that are limited in scalability, interoperability, predictive capability, and interpretability. This systematic literature review (SLR) is an exhaustive study of the cutting‐edge intelligent crop health monitoring solutions from the perspective of the convergence of IoT‐enabled sensing, deep learning, edge–cloud collaborative intelligence, temporal environmental analytics, and XAI. The studies were retrieved from six scientific databases through the PRISMA framework. The studies were filtered through duplicate removal, title screening, abstract assessment, and eligibility assessment through full‐text review according to the inclusion, exclusion, and quality assessment criteria. After this, 70 quality studies were selected for analysis. The selected studies were analyzed with the help of six thematic domains to scrutinize emerging technologies, implementation trends, and existing shortcomings. The findings also highlight challenges such as an image‐driven modeling strategy, limited access to environmental datasets, limited edge–cloud adoption, limited reliable early warning systems, and a lack of decision support with transparency. Innovative technological advances, such as multimodal fusion, edge intelligence, federated learning, digital twins, and trustworthy AI, can facilitate proactive and sustainable agriculture systems.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70154" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-007">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Survey on Hate Speech Detection in Hindi English Code Mixed Language: Datasets, Methods and Future Directions</h3>
+<p>Jyoti Sharma; Rishabh Kaushal; Kalpana Yadav</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70142</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70142" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70142" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Survey on Hate Speech Detection in Hindi English Code Mixed Language: Datasets, Methods and Future Directions</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70142 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Online social media applications have encouraged users to exercise their freedom of expression. However, this freedom also brings responsibility. Some users misuse these platforms to spread hatred and hostility. Hate speech typically targets groups or individuals based on religion, community, gender, caste, race, or other discriminatory attributes. In Hinglish NLP, datasets and shared tasks often use partially overlapping labels such as hate, offensive/abusive, hostility, aggression, and toxicity. To avoid conflating these tasks, we adopt an operational taxonomy that separates (i) hate speech (protected‐group targeted), (ii) offensive/abusive language (non‐protected insults/profanity), and (iii) aggression/toxicity (harmful intent/uncivil language that may be non‐targeted). We map each reviewed dataset and paper to this taxonomy and treat aggression/toxicity corpora as related but distinct resources rather than hate‐speech corpora. While most prior research has predominantly focused on the English language for hate speech detection, this survey focuses on the code‐mixed language in Hindi‐English, commonly referred to as Hinglish. In this survey paper, we outline our methodology for identifying relevant prior works. Given that hate speech detection is largely driven by data‐centric computational methods, we analyze trends in the curated datasets, moving from simple binary (hate/non‐hate) to more complex label targets, types, and severity of hate. We study preprocessing techniques specifically designed for handling Hindi‐English code‐mixed text. Next, we present trends in the computational pipeline moving from traditional‐based machine learning approaches toward deep learning and transformer‐based approaches to hate speech detection in Hinglish. Despite such advancements, future research needs to address some of the significant issues, such as model generalization, temporal dynamics of hate speech, severity classification, analysis of counter‐speech, and ensuring fairness in hate speech detection models for Hinglish code‐mixed text.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70142" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-008">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Exploiting the Potential of Large Language Models in NLP: A Survey of Methods and Applications</h3>
+<p>P. R. Joe Dhanith; S. Geetha; B. Surendiran</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70143</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70143" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70143" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Exploiting the Potential of Large Language Models in NLP: A Survey of Methods and Applications</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70143 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Large language models (LLMs) have proven to be a revolutionary concept in the field of natural language processing (NLP). The development of transformer‐based models and the advances in related directions, such as large‐scale pre‐training, instruction tuning, preference optimization, retrieval augmentation, and parameter‐efficient adaptation, have led to the creation of extremely capable and versatile language models. At the same time, the rapid growth of the LLM makes it hard to track and understand the relationships between different models, their training procedures, adaptation methods, applications, and evaluation techniques. This survey presents a unified taxonomy of LLMs organized around three core dimensions: architectural paradigms, training methodology, and fine‐tuning and adaptation techniques. In addition, the survey examines LLM capabilities across major NLP tasks and analyzes the evaluation techniques used to assess their performance, robustness, and generalization. This distinction between core taxonomy dimensions and complementary analytical dimensions provides a structured perspective on the development, adaptation, application, and evaluation of LLMs. For each category, the paper analyzes the current trends, advantages, and limitations and provides a taxonomy of the main approaches and directions. Moreover, this paper also discusses the key limitations of the state‐of‐the‐art LLMs. Altogether, the study provides a holistic view of the LLM that can help understand the research directions in the LLM field.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70143" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-009">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>A PRISMA Systematic Review of Deep Learning for Network Traffic–Based Cyberattack Detection</h3>
+<p>Arancha Ciprian Encarnación; Alberto Nogales; Jose M. Sánchez Velázquez; Emilio Alba; Saioa Carte</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70150</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70150" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70150" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A PRISMA Systematic Review of Deep Learning for Network Traffic–Based Cyberattack Detection</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70150 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Cybersecurity is a branch of computer science focused on protecting networks, systems, and data against attacks. As threats grow in complexity and volume, rule‐based techniques become insufficient, calling for detectors capable of learning subtle patterns in raw network traffic. Artificial intelligence, including machine learning and deep learning, promises faster and more accurate detection; however, deep learning applications to network traffic are still evolving and remain highly dependent on benchmark datasets. To clarify the maturity of the field and reveal research niches, we conducted a systematic review of deep learning‐based cyberattack detection in network traffic, identifying trends, challenges, and opportunities. Following the Preferred Reporting Items for Systematic Reviews and Meta‐Analyses (PRISMA), we searched Scopus, Web of Science, IEEE Xplore, PubMed, ACM Library, and ScienceDirect. The search was carried out on November 25, 2025, using queries that required the presence of terms related to cybersecurity, network traffic, and deep learning (or synonyms) in the title, abstract, or keywords. Rigorous inclusion and exclusion criteria guided a two‐stage screening that retained 18 high‐quality, relevant studies meeting the following: English‐language journal articles, the use of network traffic data or features derived from network traffic as model input, a deep learning‐based model, use of publicly accessible datasets, metrics reported consistently across training/validation/test, a sufficiently detailed architectural description, and explicit hyperparameter optimization reporting. The synthesis reveals a preference for hybrid architectures combining CNN, LSTM, MLP, and autoencoder components. Most studies rely on tabular flow‐feature data, while fewer works explore alternative encodings such as time‐series inputs or image‐based representations to better capture specific patterns in traffic behavior. Transformers remain at an early adoption stage within the selected journal literature, and diffusion models are not represented in the final corpus. Most studies report mainly standard classification metrics and rarely include measures that properly account for class imbalance or operational false‐alarm costs.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70150" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-073-DELTA-010">
+<p class="kicker">WIREs Data Mining and Knowledge Discovery · DELTA</p>
+<h3>Toward Robust and Generalizable Deep Learning for Medical X-Ray Imaging: A Systematic Review</h3>
+<p>Zaenab Alammar; Laith Alzubaidi; Jinglan Zhang; Zehui Zhao; Waail Lafta; Yuefeng Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V16 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/widm.70141</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70141" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/widm.70141" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Toward Robust and Generalizable Deep Learning for Medical X-Ray Imaging: A Systematic Review</strong></p><p class="abstract-meta">期刊：WIREs Data Mining and Knowledge Discovery · DOI：10.1002/widm.70141 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Deep learning techniques are increasingly employed to analyze medical X‐ray images, presenting significant opportunities for automated detection and classification of various clinical abnormalities. By leveraging complex patterns directly from radiographic data, these models can facilitate diagnostic decision‐making, enhance interobserver consistency, and support clinicians in managing the rising workload associated with medical imaging. However, the transition of deep learning systems from experimental studies to reliable clinical tools poses several challenges. This review investigates the recent advancements in deep learning methodologies for medical X‐ray image analysis. A comprehensive search was conducted across major scientific databases, including IEEE Xplore, Scopus, ScienceDirect, and Web of Science, focusing on publications from 2022 to 2025. Following the application of predefined inclusion criteria, 127 studies were selected for thorough examination, comprising 108 primary research studies and 19 review, systematic, or scoping studies. The methodologies reviewed encompass convolutional neural networks, transfer learning, self‐supervised learning, feature‐fusion strategies, transformer models, and hybrid CNN–transformer architectures. The literature highlights several enduring challenges that affect the reliability and clinical applicability of current models. Notable issues include the limited availability of annotated datasets, variations in imaging protocols and equipment across different institutions, decreased performance under domain shifts, and knowledge degradation during continual learning. Additionally, the limited interpretability of these models remains a significant barrier to gaining clinical trust. Addressing these concerns will be crucial to developing robust, clinically reliable deep learning systems in radiological practice.</p><p class="abstract-meta"><span class="evidence"><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/widm.70141" rel="noopener noreferrer">官方论文页面</a><small>wires.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-043"><h3>GeoHealth · 网络首发 5 条</h3>
+<p>以下为 GeoHealth 官方在编最新期 Volume 10 Issue 12（December 2026，Latest Issue In Progress）目录中的新条目，仅登记为在编/网络首发，不作为完整期证据。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-043-OF-001">
+<p class="kicker">GeoHealth · ONLINE_FIRST</p>
+<h3>Impact of the Wood-Burning Justa Stove Intervention on Inflammation in a Stepped-Wedge Randomised Trial in Rural Honduras</h3>
+<p>Christian Sewor; Bonnie N. Young; Megan Benka-Coker; Ethan S. Walker; Sarah Rajkumar; John Volckens; Christian L’Orange; Kayleigh P. Keller; Tracy Nelson; Jennifer Peel; Sebastian Africano; Anibal Osorto Pinel; Casey Quinn; Nicholas Good; Maggie L. Clark</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh001871</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001871" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh001871" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Impact of the Wood-Burning Justa Stove Intervention on Inflammation in a Stepped-Wedge Randomised Trial in Rural Honduras</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh001871 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Cleaner cooking solutions have been promoted to reduce household air pollution (HAP), but it remains unclear whether these reductions improve health. To understand potential biological pathways, we examined how the Justa intervention—an engineered wood‐burning cookstove that reduced HAP concentrations at or near health‐relevant targets within our trial—affected markers of systemic injury and inflammation in rural Honduran women. We recruited 230 female cooks for a 3‐year randomised stepped‐wedge trial that included 6 repeated measures of exposure and health outcomes every ∼6 months. We measured 24‐hr personal and kitchen concentrations of fine particulate matter and black carbon (BC) and estimated long‐term average exposures. Inflammatory biomarkers (i.e., primary outcome: C‐reactive protein (CRP); secondary outcomes: interleukins 1beta, 6, 8 [IL‐1β, IL‐8, and IL‐6], and tumor necrosis factor‐alpha [TNF‐α]) were measured via dried blood spots. Linear mixed models were used in intent‐to‐treat (i.e., assigned stove use as the exposure‐of‐interest), “per‐protocol” (i.e., self‐reported stove use as the exposure‐of‐interest), and HAP exposure‐response analyses. We did not observe associations between assigned use of the Justa intervention compared to traditional stove use and inflammatory marker levels (e.g., CRP ( n = 1,103): −7.32%, 95% Confidence Interval: −18.54, 5.44; IL‐8 ( n = 1,224): 4.50%, 95% CI: −2.27, 11.74). Similar null results were observed in per‐protocol analysis. In the exposure‐response analyses, we observed that higher HAP exposures were associated with higher levels of IL‐8, TNF‐α, and IL‐1β but not CRP and IL‐6. Although assigned use of the intervention did not impact inflammation, we provide evidence of positive exposure‐response associations for several secondary biomarkers.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh001871" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-OF-002">
+<p class="kicker">GeoHealth · ONLINE_FIRST</p>
+<h3>Modification of the Temperature–Preterm Birth Relationship by Expansive Environmental Conditions Among Black Birthing Individuals in North Carolina, 2000–2020</h3>
+<p>B. Wooten; J. D. Runkle</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2025gh001737</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001737" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2025gh001737" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Modification of the Temperature–Preterm Birth Relationship by Expansive Environmental Conditions Among Black Birthing Individuals in North Carolina, 2000–2020</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2025gh001737 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Non‐Hispanic Black women have the highest preterm birth (PTB) rates compared with other United States racial and ethnic groups, yet are rarely centered as the primary populations of interest. Studies linking temperature to adverse birth outcomes often overlook how structural factors shape exposure and vulnerability. This study centers Black birthing individuals to examine temperature‐PTB risk across cold (November–March) and warm (May–September) seasons using North Carolina (NC) birth records (2000–2020). A space‐time stratified case‐crossover (STS‐CCO) design with conditional logistic regressions and distributed lag nonlinear models (DLNMs) estimated cumulative lag effects for the cold (lag 0–21) and warm seasons (lag 0–5) between county‐level daily‐averaged universal thermal climate index (UTCI) and PTB. Sensitivity analyses examined alternative thermal metrics. We conceptualized the environment as multidimensional and examined effect modification by healthcare (birth attendant, maternal care access) and historical (legacy of enslavement) contexts. In the cold season, the exposure–response curve was J‐shaped: relative risk (RR) dropped below 1 between the referent (∼6°C) and −2°C, but increased sharply at lower temperatures, indicating increased PTB risk under moderate cold stress. In the warm season, RR declined with increasing UTCI, reaching approximately 20% lower risk at 26°C–30°C (moderate heat stress) relative to the referent. Effect modification was significant across most healthcare and structural factors in both seasons, except for maternity care access in the warm season. Findings demonstrate that temperature‐related PTB risk cannot be understood through thermal exposure alone, underscoring the importance of considering healthcare and historical environments contextualizing climate‐related reproductive health risks.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025gh001737" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-OF-003">
+<p class="kicker">GeoHealth · ONLINE_FIRST</p>
+<h3>Greenhouse Gases Endanger Human Health: Updated Evidence of Climate Change Impacts in the United States</h3>
+<p>Jennifer R. Bratburd; Nicholas A. Mailloux; Vijay S. Limaye; Jonathan I. Levy; Susan Anenberg; Howard Frumkin; Jonathan J. Buonocore; Jonathan A. Patz</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002071</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002071" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002071" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Greenhouse Gases Endanger Human Health: Updated Evidence of Climate Change Impacts in the United States</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002071 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In 2009, the U.S. Environmental Protection Agency determined that greenhouse gases endanger human health and welfare. In light of EPA&#x27;s recent rescission of its Endangerment and Cause or Contribution Findings for Greenhouse Gases Under Section 202(a) of the Clean Air Act, we review the pathways by which climate change endangers human health in the United States, emphasizing scientific evidence since 2009. Evidence of the health harms of climate change has strengthened considerably since 2009, and additional pathways not discussed in the Endangerment Finding now warrant inclusion (e.g., mental health, occupational health, displacement, and violence). We also describe advancements in extreme event attribution as well as the interactive effects of co‐occurring climate hazards on human health. The rescission of the Endangerment Finding does not consider growing evidence of climate‐related health harms.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002071" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-OF-004">
+<p class="kicker">GeoHealth · ONLINE_FIRST</p>
+<h3>Toxicity-Weighted Pesticide Exposure in County-Level Cancer Models: Endpoint Matching, Spatial Dependence, and Geographic Validation</h3>
+<p>Naveen Joseph</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002274</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002274" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002274" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Toxicity-Weighted Pesticide Exposure in County-Level Cancer Models: Endpoint Matching, Spatial Dependence, and Geographic Validation</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002274 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The objective of this study was to evaluate whether toxicity‐weighted pesticide exposure improves county‐level cancer models, whether endpoint‐matched metrics provide different model performance, and whether observed associations persist after accounting for spatial dependence and geographic validation. Data were collected for 3,107 U.S. counties, including USGS pesticide use estimates for 408 compounds during 2010–2012, cancer incidence from NCI and CDC State Cancer Profiles for 2018 to 2022, diabetes and coronary heart disease (CHD) prevalence from CDC PLACES, socioeconomic indicators from the U.S. Census, and climate variables from NOAA. Pesticide exposure was represented using applied mass, chronic reference dose (RfD) weighted load, cancer slope factor weighted load, and cancer weight of evidence. Model performance was assessed using adjusted R 2 , AIC, residual Moran&#x27;s I, spatial error models, and leave‐one‐state‐out cross validation. Although the RfD weighted load improved model fit for cancer incidence relative to applied mass (ΔAIC = −9.1), cancer‐specific weighting did not provide a comparable improvement. The socioeconomic block produced the largest increase in model fit, while climate contributed to smaller improvements. Residual spatial autocorrelation remained strong after covariate adjustment, with Moran&#x27;s I of 0.656 for the saturated cancer model. In the spatial error model, the coefficient for RfD weighted exposure decreased from β = 8.61 to β = 1.35 and was no longer statistically significant ( p = 0.26). These findings show that toxicity weighting can change exposure priorities, but better model fit does not establish a toxicological or epidemiological relationship.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002274" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-043-OF-005">
+<p class="kicker">GeoHealth · ONLINE_FIRST</p>
+<h3>Divergent Future Trajectories of Injury Hospitalization Burdens Attributable to Temperature and Its Variability Under Climate Change in Northwest China</h3>
+<p>Hao Zhao; Yuqi Liu; Li He; Ce Liu; Baofeng Zhou; Huan Chen; Huanhuan Wei; Ququmo Guoji; Bin Luo</p>
+<dl>
+<div><dt>卷期</dt><dd>V10 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1029/2026gh002094</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002094" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 2026-12-13 12:27 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1029/2026gh002094" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-13 12:27 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Divergent Future Trajectories of Injury Hospitalization Burdens Attributable to Temperature and Its Variability Under Climate Change in Northwest China</strong></p><p class="abstract-meta">期刊：GeoHealth · DOI：10.1029/2026gh002094 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Ambient temperature is an important determinant of injury risk, but evidence on the effects of temperature and temperature variability (TV) on injury hospitalization, particularly in climatically diverse regions, remains limited. The influence of climate change on future temperature related injury burdens is also poorly understood. This study quantified the effects of temperature and TV on injury hospitalization and projected future burdens under climate change scenarios in Gansu Province, Northwest China. We analysed 1,073,401 injury hospitalizations from 629 hospitals in Gansu Province during 2018–2022 using a time‐stratified case‐crossover design to estimate the associations of temperature and TV with injury hospitalization, and combined these estimates with climate projections to assess future injury burdens. The exposure‐response curve between temperature and injury hospitalization was approximately linear, with each 1°C rise in temperature yielding a 1.52% (95% CI: 1.43%–1.62%) increase in cumulative excess risk. TV effects were also observed, with the strongest acute association at TV 0‐1 . Our projections reveal divergent future trajectories: under the high‐forcing SSP5‐8.5 scenario, the mean temperature‐related burden is projected to increase by 5.16 percentage points by the 2090s, whereas the TV‐related burden is projected to decline by 0.15 percentage points. Both temperature and TV contribute to injury hospitalization burden, but their future impacts may follow divergent trajectories under climate change. The projected increase in temperature injury burden highlights the need for climate‐adaptive injury prevention strategies and provides evidence to support public health planning in regions vulnerable to climate change.</p><p class="abstract-meta"><span class="evidence"><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026gh002094" rel="noopener noreferrer">官方论文页面</a><small>agupubs.onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记或差异复核条目中题名或类型含勘误/撤稿字样的条目 <strong>1</strong> 篇；另列勘误登记 <strong>0</strong> 条。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>Transactions in GIS</strong>：新完整期 2026-V30-I8，具体题名与摘要见完整期次卡片；网络首发新登记 0 条。</li><li><strong>GeoHealth</strong>：新完整期 2026-V10-I11，具体题名与摘要见完整期次卡片；网络首发新登记 5 条。</li><li><strong>WIREs Data Mining and Knowledge Discovery</strong>：已见表 2026-V16-I4 差异复核 10 条，不重印整期。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>Transactions in GIS（REG-013）：Wiley 官方 2026 年 List of Issues 列出 Volume 30 Issue 1–8；官方 Current Issue 为 Volume 30, Issue 8（December 2026），期刊首页 Latest Issue 指向 Issue 8 且未标 In progress。Issue 8 官方目录两遍各 18/18 篇正式条目，DOI 集合一致=True，确认完整并 claim 2026-V30-I8（正式论文 18 篇，其中既有网络首发记录正式归期 0 篇，新登记正式论文 18 篇）（gate-issue=NEW_ISSUE）。已简报 2026-V30-I7 官 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>GeoHealth（REG-043）：AGU/Wiley 官方 2026 年 List of Issues 列出 Volume 10 Issue 1–12；期刊首页标注「LATEST ISSUE IN PROGRESS」，Current Issue 为 Volume 10, Issue 12（December 2026）。Issue 11（November 2026）目录同时提供上一期与下一期导航，已关闭；官方目录两遍各 14/14 篇正式论文，DOI 集合一致=True，确认完整并 claim 2026-V10-I11（正式论文 14 篇，其中既有网络首发记录正式归期 13 篇，新登记正式论文 1 篇）（gate-issue=N 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>WIREs Data Mining and Knowledge Discovery（REG-073）：Wiley 官方 2026 年 List of Issues 列出 Volume 16 Issue 1、2、3、4（两遍一致=True），未见更新期次；官方 Current Issue 与期刊首页 Latest Issue 仍为已简报的 Volume 16, Issue 4（December 2026），无新完整期可 claim。Issue 4 官方目录 18 篇（两遍一致=True），账本期次成员 8 条；新增 10 篇（其中既有网络首发记录正式归期 0 篇，首次登记 10 篇），移除 0 篇；gate-issue=DELTA_REVIEW_REQUIRED。按差异复核只输出新增条目，不重印 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-043 job 69（PENDING，due_on=2026-08-13）、REG-073 job 83（PENDING，due_on=2026-08-13）、REG-014 job 55（PENDING，due_on=2026-08-14）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 13 组任务。有界对账 4 项：job 69 REG-043（PENDING）、job 83 REG-073（PENDING）、job 55 REG-014（PENDING）、job 58 REG-017（FAILED_RETRYABLE）。其中本组期刊 job 69、job 83 已随本组官方目录（最近两个完整期次）复核完成；其余非本组期刊 job 55、job 58 保持原状态，不替代当天第 13 组扫描。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-12，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 13 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=14，并将 schedule_reconciled_through 推进到 2026-12-13。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>7b646901-ed3c-4fcf-858c-544182c6657d</code></li>
+<li>Commit ID：<code>DAILY-20261213-122436-7b646901</code></li>
+<li>Brief ID：<code>DAILY-20261213</code></li>
+<li>去重抑制：74 · 增量复核：19 · 对账任务：4 · 官方源失败计数：0 · 降级期刊：0 · 勘误撤稿：1</li>
+<li>正式期刊：REG-013、REG-043、REG-073 · 本批 claim REG-013:2026-V30-I8、REG-043:2026-V10-I11</li>
+<li>下一次计划扫描日：2026-12-14（第 14 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 14</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 32/32 · 网络首发摘要 5/5</li>
+</ul></details>
+<p><img src="assets/2026-12-13_GIS-AI期刊每日摘要_第13组.png" width="1600" height="900" alt="第13组每日摘要图：3刊，有更新3，新完整期2，正式论文32，归期13，网络首发5，降级0，重复抑制74"></p>
+</section>
+</main>
+</body>
+</html>
