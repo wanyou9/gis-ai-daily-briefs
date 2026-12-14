@@ -1352,7 +1352,7 @@
       "release_summary_image": "releases/DAILY-20261214-115753-b2ad9cac/2026/12/assets/2026-12-14_GIS-AI期刊每日摘要_第14组.png",
       "report": "2026/12/2026-12-14_GIS-AI期刊每日轮检简报_第14组.html",
       "scheduled_date": "2026-12-14",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 14 组共检查 3 种正式期刊；确认 2 个新完整期次、31 篇正式论文（含归期 3 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 0 条，重复抑制 34 条。新完整期为 计算机科学与探索 claim 2026-V20-I12（22 篇，归期 0 篇）；Statistical Analysis and Data Mining: The ASA Data Science Journal claim 2026-V19-I6（9 篇，归期 3 篇）。Journal of Spatial Information Science 基线 2026-NO32 尚未简报，按不回溯规则保持。无期刊级扫描失败。",
       "summary_image": "2026/12/assets/2026-12-14_GIS-AI期刊每日摘要_第14组.png",
       "summary_image_sha256": "9c0fc8b686fe0c6b0926b3d7d66ccc55502ab2dd8d186f0c3389cc91d32bce21",
