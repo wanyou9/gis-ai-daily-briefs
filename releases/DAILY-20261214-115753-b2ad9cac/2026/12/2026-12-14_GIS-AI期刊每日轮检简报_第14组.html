@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-14 · 第 14 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 14 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 14 组</h1>
+<p class="lead">第 14 组共检查 3 种正式期刊；确认 2 个新完整期次、31 篇正式论文（含归期 3 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 0 条，重复抑制 34 条。新完整期为 计算机科学与探索 claim 2026-V20-I12（22 篇，归期 0 篇）；Statistical Analysis and Data Mining: The ASA Data Science Journal claim 2026-V19-I6（9 篇，归期 3 篇）。Journal of Spatial Information Science 基线 2026-NO32 尚未简报，按不回溯规则保持。无期刊级扫描失败。</p>
+<p>逻辑日期 2026-12-14（北京时间）· 实际完成 2026-12-14 11:59 CST · 任务类型 ROUTINE · 第 14 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>31</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-13_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC13%E7%BB%84.html">上一篇：2026-12-13 第 13 组</a> · 下一篇计划：2026-12-15 第 15 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">新期次</span> <strong>计算机科学与探索</strong> — claim 2026-V20-I12，正式论文 22 篇（归期 0）。CNKI 网刊门户「过刊浏览」2026 年列出 01–12 期，「本期目次」为 2026年12期 v.20;No.219；相对已简报 2026-V20-I11 新确认完整期 I12（目录多遍各 22 条稳定=True；官方期次 XLS 22 条一致=True）。gate-issue=NEW_ISSUE。claim 2026-V20-I12（正式条目 22 条，其中研究论文 20 篇、编者信息 2  核查时间 2026-12-14 11:59 CST。 <span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/wkTextContent.aspx?colType=3&amp;mid=kxts" rel="noopener noreferrer">官方目录</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 一级证据</small></span> <span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/wkTextContent.aspx?colType=4&amp;yt=2026&amp;st=12&amp;mid=kxts" rel="noopener noreferrer">官方期次目录</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 一级证据</small></span></li>
+<li><span class="tag">新期次</span> <strong>Statistical Analysis and Data Mining: The ASA Data Science Journal</strong> — claim 2026-V19-I6，正式论文 9 篇（归期 3）。Wiley 官方 2026 年 List of Issues 列出 Volume 19 Issue 1–6；官方 Current Issue 为 Volume 19, Issue 6（December 2026），无下一期导航、未标 In progress。Issue 6 封面月 December 2026 已到，四次目录快照各 9 篇正式论文，DOI 顺序一致=True；gate-issue=N 核查时间 2026-12-14 11:59 CST。 <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/19321872a/current" rel="noopener noreferrer">官方目录</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 一级证据</small></span> <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/19321872a/2026/19/6" rel="noopener noreferrer">官方期次目录</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-014<br><strong>Journal of Spatial Information Science</strong></td><td>保持已见表 —</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-044<br><strong>计算机科学与探索</strong></td><td>claim 2026-V20-I12（22 篇，归期 0）</td><td>1</td><td>22</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK_VIA_CNKI_PLAYWRIGHT</code></td><td>COMPLETED</td></tr><tr><td>REG-074<br><strong>Statistical Analysis and Data Mining: The ASA Data Science Journal</strong></td><td>claim 2026-V19-I6（9 篇，归期 3）</td><td>1</td><td>9</td><td>3</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="formal-reg-044-v20-i12"><h3>计算机科学与探索 · 2026-V20-I12 · 正式 22 篇</h3>
+<p>CNKI 网刊门户「过刊浏览」2026 年列出 01–12 期，最新为 2026年12期；「本期目次」指向 2026年12期 v.20;No.219。Issue 12 官方目录多遍各 22 条（研究论文 20 篇，另含年度总目次与投稿须知各 1 条），publisher_id 顺序一致=True；官方「下载本期数据」XLS 记录总数 22 条，题名顺序与目录一致=True；无在编标记。gate-issue=NEW_ISSUE。刊社官网 fcst.ceaj.org 本次仍无法访问（空响应/证书异常），以 CNKI 网刊门户官方目录为准。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-044-V20-I12-001">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>微电网分布式能源交易方法研究综述</h3>
+<p>高尉程; 万剑雄; 李进; 刘楚仪; 李雷孝</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612001</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=d71e3011-eaab-45d2-a671-40b574e8e7d6" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>微电网分布式能源交易方法研究综述</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">在“双碳”目标和新型电力系统建设背景下，微电网因具备分布式能源接入、储能调节和本地自治能力，成为促进可再生能源消纳与区域低碳转型的重要载体。微电网分布式能源交易涉及负荷需求、可再生能源出力、电价变化、储能状态以及多主体策略交互，其本质是市场机制、物理运行与智能决策深度耦合的复杂动态优化问题。围绕这一问题，从交易决策链条出发，对微电网分布式能源交易中的关键方法体系进行了综述。分析信息感知与预测方法在负荷预测、可再生能源出力预测和电价预测中的作用，阐明其对交易申报、储能调度和市场清算的前瞻性支撑。总结确定性优化、不确定性优化、分布式优化与协同控制以及多目标优化方法，比较其在经济性、鲁棒性、可行性和运行安全方面的适用特点。归纳博弈论、强化学习和安全约束智能决策方法在主体交互、动态策略学习和物理约束满足中的应用，揭示其在刻画竞争合作关系、提升交易自适应能力和保障运行安全方面的作用。指出现有研究在“预测—优化—执行—反馈”闭环融合、市场清算与物理约束协同建模、博弈论与多智能体强化学习深度结合、大语言模型辅助能源交易决策、区块链支撑的可信交易与结算机制，以及低碳交易和多能耦合建模等方面仍存在不足，并展望微电网分布式能源交易方法由单一预测、优化或学习模型向多方法融合、知识增强、可信执行和人机协同的闭环智能决策框架发展。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=d71e3011-eaab-45d2-a671-40b574e8e7d6" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-002">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>低空智联网及关键技术研究综述</h3>
+<p>夏玲玲; 梁广俊; 刘頔; 兰浩良; 王群</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612002</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=ffc6e24c-a91a-49f3-aa4a-338c4034e2a9" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>低空智联网及关键技术研究综述</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">低空智联网（LAIN）作为融合地面蜂窝网络、卫星互联网及多源无线资源的立体化智能网络系统，是支撑低空经济发展的关键数字基础设施。然而，低空环境的高动态性、开放性以及异构网络协同复杂性，使得实现广域高可靠覆盖与通信、感知、导航等服务的一体化协同面临挑战。因此，开展低空智联网关键技术研究，对于提升低空信息化服务能力与实现空域精细化管控具有重要意义。论文旨在构建低空智联网的理论与技术体系。明确了低空智联网的概念内涵与基本特征，提出了一种通用的分层解耦与跨域协同体系结构；在此基础上，结合最新研究进展，从通信传输、多维感知、智能管控、安全保障四个方面，系统梳理和剖析了低空智联网所涉及的核心关键技术；选取应急救援、物流运输、安防监管、智能交通四大典型应用场景，深入阐述了其应用效能与独特优势；在总结现有研究的基础上，从立体泛在覆盖、核心技术瓶颈、标准规范体系等方面，对未来研究方向及面临的关键挑战进行了展望。可为低空智联网的进一步研究提供理论参考与技术支撑。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=ffc6e24c-a91a-49f3-aa4a-338c4034e2a9" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-003">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>个性化联邦子图学习研究综述</h3>
+<p>李梦; 张兴; 封爱萱; 王祎</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612003</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=5b655074-56ec-483f-9cf1-b49be869ad17" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>个性化联邦子图学习研究综述</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">全局图被划分为多个客户端的本地子图后，跨子图邻居缺失和拓扑异构会限制统一模型对各客户端的适配。梳理个性化联邦子图学习的基本设定，分析结构缺失、子图异构、局部过拟合和隐私保护等关键问题，并按个性化机制将现有方法划分为九类，涵盖结构恢复与邻居补全、个性化聚合、参数生成、辅助表示与客户端签名学习、训练过程调控、蒸馏迁移、谱知识共享与结构稳健、元学习以及基于图大模型与参数高效适配的方法。从个性化所作用的环节、共享知识的形式及适用场景比较各类方法，讨论本地适配效果、隐私保护水平与计算和通信开销之间的权衡。归纳异构性建模、隐私风险评估和真实部署验证中的不足，讨论统一评测基准及动态场景适配等研究方向。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=5b655074-56ec-483f-9cf1-b49be869ad17" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-004">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>遥感图像语义分割的方法研究综述</h3>
+<p>李航; 李艳玲; 张翠</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612004</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9b253f82-c63f-4de0-bc23-d4c13eb24400" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>遥感图像语义分割的方法研究综述</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">遥感图像语义分割作为一种能够从大量对地观测数据中实现精确到像素级别的解析技术，在城市规划、环境监测、灾害预测等领域具有极高的工程价值。近年来，以深度学习为代表的技术为这一领域带来了范式革命。该类技术在提升地物分类精度的同时降低了模型的计算开销。梳理了遥感图像语义分割技术的发展脉络，总结了遥感图像语义分割的大量方法。简要回顾传统分割方法的思想，并说明其局限性。探讨了基于深度学习的遥感图像语义分割方法，按照卷积神经网络（CNN）、生成对抗网络（GAN）、图神经网络（GNN）、注意力机制四个板块介绍。除上述方法外，着重阐述状态空间模型（SSM）与Mamba的发展历程，以及二者自2024年以来在遥感图像语义分割领域的爆发式增长及其与传统架构的融合趋势。对遥感图像领域内的主流数据集和性能评价指标进行了归纳，强调综合评价体系能够提高对分割结果评估的严谨性。对遥感图像语义分割方法的未来发展方向进行了展望。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9b253f82-c63f-4de0-bc23-d4c13eb24400" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-005">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>车联网联邦深度强化学习任务卸载研究综述</h3>
+<p>鲍海洲; 喻国荣; 聂雷</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612005</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=e6d3b40c-9e7c-4083-a0b4-afda8e769fc1" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>车联网联邦深度强化学习任务卸载研究综述</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">车联网任务卸载面临车载终端算力有限、网络拓扑高度动态以及车辆数据隐私敏感等挑战，传统移动边缘计算（MEC）方法难以在性能、隐私和效率之间取得平衡。联邦深度强化学习（FDRL）通过将深度强化学习（DRL）的自适应决策能力与联邦学习（FL）的隐私保护机制相结合，为应对上述挑战提供了新的研究视角。在研究中，FDRL的技术演进可概括为以下阶段：单智能体与多智能体DRL作为前置决策基础，支持动态环境下的自主卸载策略学习；集中式DRL、同步FDRL、异步与个性化FDRL、多智能体联邦协同构成核心演进主线，各阶段的技术逻辑和局限性得到系统分析；数字孪生、空天地协同及基于有向无环图（DAG）的任务依赖调度被归为FDRL的增强应用，以提升系统在复杂场景下的适应性。同时，从模型类型、联邦机制、优化目标、验证方式及隐私机制等维度建立了横向比较框架。分析显示，FDRL已逐渐成为车联网任务卸载研究的重要方向，但仍面临多方面挑战：理论层面，缺乏收敛性证明与多目标优化支持；系统层面，资源异构和车辆高移动性制约训练效率；应用层面，非独立同分布（Non-IID）数据削弱模型泛化能力且缺乏有效激励机制；部署层面，跨平台兼容性不足且现有研究多以仿真验证为主，隐私保护主要依赖FL基础参数共享等。针对这些问题，可从理论基础、算法设计、异构资源管理、异构数据处理、隐私与安全增强、标准化部署、跨领域应用以及卸载与任务迁移联合优化八个维度开展研究，为FDRL在车联网中的深入应用和实际部署提供系统性参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=e6d3b40c-9e7c-4083-a0b4-afda8e769fc1" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-006">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>基于图注意与多模态语义融合的知识增强生成</h3>
+<p>孙伟; 陈平华; 梁秋铭</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612006</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=b99fc35b-5fea-4895-86c9-c62b00bb19e4" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于图注意与多模态语义融合的知识增强生成</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">针对大语言模型存在的幻觉生成、知识滞后问题，以及现有检索增强生成范式在知识图谱稀疏性处理、跨模态语义对齐、分布外实体泛化等方面的不足，提出一种动态图注意力与多模态语义知识融合的检索增强生成模型DG-MSKG。设计基于Gumbel-Top-k的动态邻居采样与边级-节点级双分支图注意力机制，实现知识图谱实体的高质量表示学习，有效缓解稀疏图噪声邻居聚合与过平滑问题；构建多模态对齐语义知识库，以预训练词嵌入为桥梁建立“词嵌入-实体图嵌入-视觉原型”的三模态保结构映射，基于语义邻居加权聚合实现分布外实体的跨模态原型构建；提出结构感知与原型一致性双路对比学习联合优化框架，同步约束知识图谱结构空间与多模态语义空间的表示区分性；设计查询感知的自适应混合检索与多模态重排序策略，实现结构化知识与非结构化多模态数据的协同增强。在数据集上的实验结果表明，所提模型在知识图谱补全、跨模态图文匹配与多模态检索增强生成任务上均优于主流基线模型，能够显著提升检索精度与生成内容的事实一致性，有效降低大语言模型的幻觉生成。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=b99fc35b-5fea-4895-86c9-c62b00bb19e4" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-007">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>轻量化低延迟检索增强生成的压缩与调度协同优化</h3>
+<p>操胜; 王魏</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612007</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=938b61ed-b371-4dcb-a4d3-dba80df64ce8" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>轻量化低延迟检索增强生成的压缩与调度协同优化</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">检索增强生成（RAG）通过引入外部知识缓解大语言模型（LLM）的事实性幻觉。然而，检索文档的长上下文编码计算开销大，自回归解码串行延迟高，且编码、解码与检索三者强耦合，严重制约RAG在边缘计算等低资源场景的部署。现有轻量化方案仅孤立地优化压缩、解码或检索单一环节，忽略模块间的耦合效应，致使单点优化收益难以转化为系统级提升。针对该问题，提出压缩-调度协同优化的轻量化框架CoRAG，通过全局损失函数实现三个模块的端到端联合优化，弥合模块间输入-输出分布差异。框架包含三个相互适配的算法机制：语义自适应门控压缩，通过门控注意力和稀疏正则化在16倍压缩比下保持语义保真；上下文融合前瞻解码，借助置信度门控和上下文融合层实现单模型内的多token预测；复杂度感知检索路由，基于线性支持向量机（SVM）按查询复杂度自适应选择稀疏或稠密检索。三者通过全局损失函数联合优化，形成压缩-调度协同优化范式。在TriviaQA、Natural Questions和HotpotQA数据集上的实验表明，与标准RAG相比，CoRAG端到端延迟平均降低69.5%,GPU内存占用减少22.6%,Answer F1仅微降0.3个百分点。消融实验表明，移除动态路由、上下文融合前瞻解码和协同训练后，平均端到端延迟分别增加约268、241和120 ms。独立最优模块叠加基线的对比实验证明，协同优化相对独立叠加额外降低延迟约18.1%且F1提升0.9个百分点，验证了协同设计的有效性。基于树莓派5的无GPU边缘部署实验进一步验证了其端侧可行性。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=938b61ed-b371-4dcb-a4d3-dba80df64ce8" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-008">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>基于动态自适应强化学习的检索增强生成方法研究</h3>
+<p>贺祺祥; 李倩; 郭红钰; 陈启志</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612008</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=aab6fa99-0a2d-44dd-8cbe-ff18062ec7ef" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于动态自适应强化学习的检索增强生成方法研究</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">随着大语言模型的快速发展，检索增强生成（RAG）因能够引入外部知识缓解模型幻觉问题而受到广泛关注。近年来，基于强化学习与自适应检索策略的研究进一步推动了检索增强生成的发展。然而，现有方法仍普遍存在检索与生成协同不足、静态知识覆盖有限以及生成结果缺乏有效置信度控制等问题，在低质量检索场景下容易导致生成性能下降。为解决上述问题，提出了一种基于动态自适应强化学习的检索增强生成框架（DAR-RAG），旨在提升复杂场景下的知识利用效率与生成可靠性。该方法通过强化学习动态优化检索策略，并结合交叉编码器相关性评分，实现检索相关性、多样性与效率之间的自适应权衡。此外，设计基于置信度驱动的知识扩展与生成控制机制，在检索置信度不足时动态引入外部知识源扩展信息覆盖，并通过多维度置信度评估对生成结果进行自适应调控，从而有效提升生成结果的可靠性与一致性。在PopQA、PubHealth与ARC-Challenge等数据集上的实验结果表明，DAR-RAG在生成准确率与检索鲁棒性方面均优于现有主流检索增强生成方法，在低质量检索场景下表现出更强的稳定性与适应能力。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=aab6fa99-0a2d-44dd-8cbe-ff18062ec7ef" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-009">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>面向检索增强生成的预算条件化多检索器路由方法研究</h3>
+<p>徐奥杰; 吴文博; 王婷; 房媛</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612009</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9c1a658f-f697-40cb-a3d2-754b140b2819" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向检索增强生成的预算条件化多检索器路由方法研究</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">检索增强生成（RAG）系统中常使用稀疏检索、稠密检索和学习型稀疏检索等多种检索器，利用不同检索器的互补性提高证据召回，但多检索器调用也带来更高的检索成本。现有方法多采用固定检索流程、一次性检索器选择或与查询无关的停止规则，难以针对单条查询动态平衡证据召回与检索开销。针对该问题，提出预算条件化多检索器路由方法（BCR-RAG），将检索前预测的查询级概率资源先验持续用于步级检索决策。该方法根据训练查询在不同检索动作组合下的证据覆盖与资源开销，构造低、中、高三档资源需求标签，据此训练查询级预算预测器并生成概率资源先验。步级路由器以当前检索状态和该概率先验为条件，动态决定检索器调用、重排序、检索深度和停止时机。在五个知识密集型任务上的实验结果表明，在平均相对成本相近时，BCR-RAG的平均证据召回率和平均联合召回率分别达到71.18%和61.35%，均高于资源匹配固定流程。进一步实验表明，相较资源匹配固定流程，BCRRAG在HotpotQA上的在线检索时延降低38.8%，并在SciFact和BioASQ上表现出较好的跨领域迁移能力。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9c1a658f-f697-40cb-a3d2-754b140b2819" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-010">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>Rule-Native RAG：规则原生可信检索增强生成框架</h3>
+<p>鲁绍昌; 周毅; 刘进涛</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612010</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=697c1ea6-64dc-435f-a969-c8e2df8c5d4c" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Rule-Native RAG：规则原生可信检索增强生成框架</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">在海关、法律这类强规则的场景里，部署使用检索增强生成（RAG）系统，存在几个棘手的问题：推理响应慢，规则管理困难，给出的决策可信度低。针对这些痛点，提出了规则原生可信检索增强生成框架Rule-Native RAG，该框架将规则定义为RAG原生管理对象，提出了为规则知识构建RAG、以确定性分类替代语义检索的新范式。还设计了QIR-KG四层信息模型，在该模型上构建规则数据集，配套动态适配机制，让数据集成为具有独立生命周期、版本标识、动态演化、依赖图谱的RAG原生对象。QIR-KG模型支持版本标识和依赖关系建模、多模态实体和空间关系操作符扩展。动态演化实现上：用结构哈希加全局变更序号做增量同步；用偏相关系数自动学习规则之间的影响强弱；动态质量指纹则从多个维度给规则进行量化评分；边缘端资源紧张时，智能裁剪配合符号执行验证，在逻辑不变的前提下压缩规则集规模；多条规则冲突时，用加权评分来裁决。采取两阶段检索策略来提高准确率并降低时延，结合加权广度优先搜索（BFS）实现因果追溯，输出带结构化证据链的判定结果。Rule-Native RAG在公开的中文法规检索数据集STARD上实验，端到端综合正确率99.0%，端到端响应时间980 ms；在海关仿真数据集上测试，保留60%的规则时智能裁剪后覆盖率达到98.31%，推理时延下降40%，多模态融合准确率比纯文本基线高出18个百分点。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=697c1ea6-64dc-435f-a969-c8e2df8c5d4c" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-011">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>一种意图引导的多粒度检索增强生成方法</h3>
+<p>王长乐; 侯进</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612011</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=7f2d28e2-039e-4068-8d48-46f0cdd02559" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>一种意图引导的多粒度检索增强生成方法</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">针对敦煌壁画知识在数字人文研究中呈现的多粒度特性，以及现有检索增强生成系统因分块策略固定而难以适配多样化用户意图的问题，提出一种意图引导的多粒度检索增强生成方法。该方法通过构建语义库、细粒度事实库和递归基库，实现知识粒度的物理隔离，为多粒度检索提供独立索引空间；设计了两层级联意图分类器，利用原型向量匹配技术将用户查询映射至事实、叙事、风格等意图类别，并支持混合意图识别与置信度输出；在此基础上提出了意图驱动的自适应路由与多路径融合机制，根据意图动态生成多条检索路径，并行执行检索并采用倒数排名融合算法合并结果，同时配置低置信度兜底策略。在真实敦煌问答基准数据集上的实验结果表明，该方法的整体证据级召回率（Evidence-Recall@5）达到87.50%，内容命中率（CHR@5）达到72.50%，相比全局混合检索基线分别提升了30.50和23.25个百分点；其中事实类查询和实体类查询的Evidence-Recall@5分别达到93.80%和81.19%。该方法有效缓解了知识颗粒度与用户查询意图之间的适配问题，显著提升了文化遗产知识问答中的精确证据检索能力。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=7f2d28e2-039e-4068-8d48-46f0cdd02559" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-012">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>基于深度强化学习与TTA的无人机旅行商问题优化研究</h3>
+<p>粟宇; 李成健; 陈智斌</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612012</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=0a20088b-532d-4da8-b30a-847d1b510497" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于深度强化学习与TTA的无人机旅行商问题优化研究</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">无人机旅行商问题（TSPD）作为传统旅行商问题的拓展，在低空经济背景下具有重要意义。随着无人机配送逐渐应用于城市物流与应急运输及公共服务等场景，如何在复杂约束条件下实现高效、可靠的路径规划，已成为提升低空运输效率和降低运行成本的关键问题之一。然而，TSPD具有决策空间大、约束条件复杂以及计算复杂度高等特点，尤其在动态环境和大规模实例中，传统精确算法和启发式算法往往面临计算效率低、泛化能力不足等问题，难以满足实际应用对实时性和稳定性的要求。近年来，深度强化学习因其具备端到端学习能力和对复杂环境的良好适应性，在组合优化和路径规划领域展现出显著优势，成为解决TSPD问题的一种有效途径。因此，提出一种结合多头注意力编码器与LSTM解码器的混合深度强化学习模型。该模型利用多头注意力机制提取空间特征，同时充分利用LSTM解码器对时序信息的建模能力，以提高路径决策的合理性和稳定性。此外，为进一步提升模型在推理阶段的性能，引入测试阶段增强策略（TTA），通过对输入实例进行多样化变换并融合多次预测结果，增强模型的鲁棒性并改善解的质量。实验表明，该模型在求解效率上显著优于传统算法，在解的质量上也超越了现有深度强化学习方法，验证了所提混合策略的优越性与实用性。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=0a20088b-532d-4da8-b30a-847d1b510497" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-013">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>置信增强对比学习的多视图聚类方法</h3>
+<p>廖俊杰; 李子奇; 张永宏; 孙俊</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612013</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=a69b1cef-e552-4d52-8afc-6f6dfec94c9d" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>置信增强对比学习的多视图聚类方法</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">多视图聚类作为无监督学习领域的研究热点，而现有多视图聚类方法仍存在短板：一是忽视数据噪声、异构性引发的视图间语义冲突与决策不确定性，导致对比学习的特征表征鲁棒性不足；二是采用静态权重进行特征融合，无法依数据实际分布动态区分视图贡献，低质量视图的负面影响难以抑制，限制了模型泛化能力与聚类性能。针对此，提出置信增强对比学习的多视图聚类方法（C~2MVC），构建融合特征提取、不确定性量化、自适应融合与对比学习的聚类框架。该方法设计共享聚类层，将各视图高维特征映射为统一聚类分布，以此显式量化视图间的决策不确定性与语义冲突；提出自适应加权融合机制，依据软聚类分配的视图分歧特征分配动态置信权重，强化高置信度视图、抑制低质量视图；将置信权重融入对比学习，引导视图特征与全局特征的对比学习，缓解视图冲突干扰，提升聚类特征的判别性与一致性。在六个多视图基准数据集开展实验，结果表明C~2MVC在准确率、归一化互信息及纯度指标上，大多优于现有主流方法。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=a69b1cef-e552-4d52-8afc-6f6dfec94c9d" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-014">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>面向自主Agent的异构执行环境透明适配方法研究</h3>
+<p>李旭东; 赵福临; 赵文琳; 刘亚东; 李俊莲</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612014</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=47d9fcbb-6ae7-4f3c-ae40-12c2ec7f08d1" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向自主Agent的异构执行环境透明适配方法研究</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">自主Agent具有感知环境、自主决策并执行行动的能力，但其命令执行依赖于本地操作系统环境，难以适应异构执行环境下的任务需求。针对此问题，给出面向自主Agent的异构执行环境透明适配方法。从软件可获得性与运行时接口兼容性两个维度分析，指出应用二进制接口（ABI）不兼容，特别是GNU C库（GLIBC）版本不兼容，是导致异构命令执行失败的主要原因。提出分层透明执行模型（LAC），其中L、A、C分别表示大语言模型（LLM）推理层、异构执行适配层和容器化执行层。面向LLM推理层，设计被动透明与主动调用相结合的双模式策略；面向异构执行适配层，设计基于命令指纹匹配的命令级路由与运行时注册机制；面向容器化执行层，设计上下文一致的兼容执行方式。进一步设计异构感知解释器GShell，作为异构执行适配层的实例化载体，完成异构执行环境下命令执行的透明适配。实验表明，在银河麒麟V10 64位ARM架构（ARM64）平台构造的ABI不兼容任务中，两类Docker方案只能满足部分测试要求，而采用LAC后已登记命令和未登记命令分别经被动透明模式与主动调用模式完成全部重复测试；主动恢复形成的注册状态均可被后续会话复用，注册后平均输出token数下降39.2%～47.2%。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=47d9fcbb-6ae7-4f3c-ae40-12c2ec7f08d1" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-015">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>隐性情感分析中的对比推理链学习</h3>
+<p>向怡沛; 翟晗名; 李卓航; 卜凡亮</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612015</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=c7129c42-f3c5-4569-935f-fd13c7bff059" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>隐性情感分析中的对比推理链学习</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">隐性情感分析的目标是从缺少显性情感词的文本中准确识别表述中隐含的观点极性。目前大语言模型思维链的方法虽然能通过多步推理来模拟人类的推理过程，但由于大模型生成的推理链存在多样性和随机性的问题，不可避免地导致推理链在语义空间中呈现松散且难以对齐。因此模型在面对复杂、隐晦的表达时往往会陷入推理歧义，泛化能力存在不足。面对该问题，提出了一种对比推理链学习框架。设计了推理表示编码器，将离散的符号化推理链映射到连续的语义向量空间；引入对比学习及混合困难负例采样策略，主动拉近同义推理链并且推离异义推理链，来优化推理表示空间的几何结构；同时，还构建了包含标签预测、对比学习以及推理验证这三者联合的多任务学习机制，充分地挖掘并利用了对比模块与验证模块之间所蕴含的特征判别与逻辑推理的耦合增益。实验结果表明，所提方法在SemEval-2014基准数据集上取得了显著的性能提升，并在隐性情感分析任务上取得实质突破。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=c7129c42-f3c5-4569-935f-fd13c7bff059" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-016">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>联邦多模态信息摘要生成框架研究</h3>
+<p>洪磊; 印杰; 张易孝; 张玉璟; 高光亮</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612016</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=7a0925da-1fc0-400a-8f32-e0bf523361da" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>联邦多模态信息摘要生成框架研究</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">数据保密容易造成信息孤岛，也使得用户难以充分利用外部的人工智能技术处理信息，需要兼顾保密性与安全性的智能方法协助完成信息工作。结合联邦学习和大语言模型，在联邦学习框架下采用低秩适应大模型微调技术，帮助用户在不暴露本地数据的情况下优化模型性能。以多模态大模型Qwen2.5-VL-7B-Instruct为基础，应用多模态图检索增强生成技术提供证据支撑。通过绩效加权聚合机制优化模型聚合，平衡通信效率与资源约束，形成联邦多模态信息摘要生成（Fed-MISG）框架。在自建信息摘要数据集和中文长文本摘要（CLTS）数据集上的对比实验表明，Fed-MISG框架在摘要生成质量及事实一致性指标上整体优于所选基线模型。消融实验进一步验证了联邦学习、多模态图检索增强生成和视觉模态的有效性，明确了图检索机制内部各组件的贡献。客户端选择与聚合方式的消融结果显示，两种机制联合配置的评价得分高于单独配置。在数据异构和低带宽等复杂场景下的实验验证了该框架的通信效率与鲁棒性。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=7a0925da-1fc0-400a-8f32-e0bf523361da" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-017">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>面向嵌入式视觉的轻量化印制电路板缺陷检测方法</h3>
+<p>严豪; 张宏; 马碧芳; 余晓光; 陈诗坤; 黄有博</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612017</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=24bdaf62-4597-4414-9e21-b7f989d7d347" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向嵌入式视觉的轻量化印制电路板缺陷检测方法</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">针对嵌入式视觉场景下印制电路板（PCB）缺陷检测面临的计算资源受限、微小缺陷细节易丢失以及复杂自动光学检测（AOI）背景易引发漏检和误检等问题，提出一种轻量化PCB缺陷检测方法Micro-YOLO。该方法以YOLO系列轻量模型YOLO11n为基础框架，围绕“特征保持-背景抑制-检测头轻量化”三个关键环节进行协同改进。构建混合梯度特征提取模块与双分支特征保持下采样结构，通过优化梯度传播路径并保留下采样过程中的局部几何细节，缓解微小缺陷特征在深层网络中的退化问题；引入显著性高亮引导模块，利用全局像素相关性增强缺陷区域的判别响应，抑制复杂线路纹理与反光背景造成的干扰；设计分组共享解耦检测头，通过跨尺度特征共享、分组卷积和轻量级解耦预测减少检测头冗余计算，提高模型在边缘端的部署效率。实验结果表明，所提方法在自建PCB-IND数据集上的平均精度均值（mAP）在交并比阈值为0.5时达到80.2%，在HRIPCB和DeepPCB数据集上分别达到95.1%和98.9%；在NVIDIA Jetson Orin Nano平台上的推理速度约为76 FPS。综合来看，Micro-YOLO在检测精度、模型复杂度和实时推理性能之间取得了较好的平衡，适用于嵌入式边缘视觉场景下的PCB缺陷实时检测任务。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=24bdaf62-4597-4414-9e21-b7f989d7d347" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-018">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>基于边界引导的互联网医患对话下的医学命名实体识别</h3>
+<p>张晶; 王珊珊; 马乐荣</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612018</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=0fa1c4df-910f-4e30-80f4-8cfe7112c93c" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于边界引导的互联网医患对话下的医学命名实体识别</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">近年来，基于预训练模型的医学命名实体识别方法在结构化电子病历数据上取得了较好效果，但在互联网医患对话场景中仍面临实体边界模糊、长多词表达频繁以及样本规模有限等问题，导致实体跨度识别错误率较高，模型泛化能力不足。针对上述问题，提出一种引入边界感知机制的小样本互联网医患对话医学命名实体识别方法。该方法一方面，在表示学习阶段，通过显式建模实体边界信息增强模型对复杂实体结构的刻画能力，并通过层级探测选择更利于边界建模的中间层，结合动态层融合与结构增强模块提升局部结构与全局语义的协同表征能力；另一方面，边界引导解码模块依托门控机制自适应过滤并筛选边界信息，将有效边界特征融合至语义表征中，从而增强模型对长多词实体起止位置的感知能力，重点缓解长实体识别中的右边界定位偏差、实体截断及后缀成分缺失问题。实验结果表明，所提出方法在小样本条件下相较于基线模型在F1值（F1-score）等指标上取得稳定提升，尤其在边界噪声较强的互联网医患对话文本中优势更为明显。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=0fa1c4df-910f-4e30-80f4-8cfe7112c93c" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-019">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>多尺度协同与级联细化的伪装目标检测方法</h3>
+<p>田甜; 刘丽萍; 孙学宏</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612019</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=e5b654f0-5130-4993-8042-63c7ef733a08" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>多尺度协同与级联细化的伪装目标检测方法</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">多尺度跨层特征融合是伪装目标检测中整合语义信息和细节信息的重要方式，但现有方法在跨层信息筛选、融合特征校准和解码结构恢复方面仍存在不足，容易产生背景冗余响应和目标结构不连续问题。为此，提出一种多尺度协同与级联细化网络（MCCR-Net）。该网络围绕“选择性融合—增量校准—递推恢复”构建跨层特征传递与解码恢复流程。利用选择性跨层融合机制对不同层级特征进行尺度对齐和自适应加权，控制跨层信息的参与范围；在融合特征校准阶段引入双分支增量校准模块，将方向位置约束和局部结构补偿作为补充增量回注至融合特征，其中局部增强模块通过尺度门控自适应聚合多尺度局部响应；构建引导式级联细化解码器，利用上一阶段解码特征对当前层融合特征进行门控引导和递推恢复，使目标区域和边界结构逐步完善。在CAMO、COD10K和NC4K三个公开数据集上进行了实验，并与多种代表性方法进行比较。结果显示，MCCR-Net在结构度量、增强对齐度、加权F值和平均绝对误差等指标上取得较好的综合表现，同时模型参数量和计算复杂度分别为1.332×10~7和21.61 GFLOPs，说明所提出方法能够在较低复杂度下实现有效的伪装目标检测。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=e5b654f0-5130-4993-8042-63c7ef733a08" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-020">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>面向复杂街景盲道分割的频域感知增强与先验约束方法</h3>
+<p>邓瑾; 苏赋; 车熹昊</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612020</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=c55c704e-d764-45f0-8383-609c410d7826" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向复杂街景盲道分割的频域感知增强与先验约束方法</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">针对复杂城市场景中盲道分割易受相似高频纹理背景干扰而产生误检，受动态遮挡与破损影响导致边界退化等问题，提出了一种基于频域感知增强与先验约束机制的盲道分割方法。为缓解遮挡破损引起的边界退化，在中层特征处引入频域感知小波先验增强模块，通过小波分解构造表征盲道规则纹理的高频显著先验M_h，并结合子带能量路由机制增强中层纹理特征；为抑制相似纹理引发的误检扩张，设计频域先验约束融合模块，利用构造的M_h先验约束深层语义与中层纹理的融合过程；在训练阶段构建先验约束损失，引入M_h先验加权的边界监督项与高频背景假阳性抑制项，以增强边界约束并抑制复杂背景误检。实验表明，在自制复杂场景盲道数据集上，所提方法在参数量为2.97×10~6、计算量为7.78 GFLOPs的条件下，推理速度达到187.64 FPS,mIoU达到95.62%；相较于基线模型DeepLabv3+(MobileNetV2)，参数量减少4.7×10~5，计算量降低1.80 GFLOPs，推理速度提升36.11%,mIoU提升2.34个百分点，表明所提方法在较低参数量与计算开销条件下能够取得较高的分割精度；同时在公共盲道与人行横道数据集（BRCD）与Cityscapes数据集上的实验结果进一步表明，所提方法具有较好的盲道场景泛化能力，并在通用城市场景中表现出一定适应性。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=c55c704e-d764-45f0-8383-609c410d7826" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-021">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>计算机科学与探索2026年第20卷总目次</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612022</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=a9418da4-fb98-4b00-a983-01fb3af6d948" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>计算机科学与探索2026年第20卷总目次</strong></p><p class="abstract-meta">期刊：计算机科学与探索</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=a9418da4-fb98-4b00-a983-01fb3af6d948" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-044-V20-I12-022">
+<p class="kicker">计算机科学与探索 · FORMAL_ISSUE</p>
+<h3>《计算机科学与探索》投稿须知</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V20 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>KXTS202612021</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9ac3621f-50a3-4dd2-9f61-c3b6373cbb81" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>《计算机科学与探索》投稿须知</strong></p><p class="abstract-meta">期刊：计算机科学与探索 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">《计算机科学与探索》是由中国电子科技集团公司主管、华北计算技术研究所主办的国内外公开发行的高级学术期刊，中国计算机学会会刊，中国百强科技期刊，工业和信息化部优秀科技期刊，北大中文核心期刊，中国科技核心期刊，中国科学引文数据库（CSCD）来源期刊，RCCSE中国核心学术期刊，中国学术期刊综合评价数据库（CAJCED）统计源期刊，中国科技论文与引文数据库（CSTPCD）统计源期刊，中文科技期刊数据库（VIP）收录期刊，并被“荷兰Scopus数据库”“英国《科学文摘》（SA/INSPEC）”“美国《剑桥科学文摘》（CSA）”“美国《乌利希期刊指南》（UPD）”“《日本科学技术振兴机构中国文献数据库》（JST）”“波兰《哥白尼索引》（IC）”“美国EBSCO数据库”“瑞典《开放获取期刊目录》（DOAJ）”收录，入选“庆祝中华人民共和国成立70周年精品期刊展”。月刊，大16开。欢迎踊跃投稿。</p><p class="abstract-meta"><span class="evidence"><a href="https://kxts.cbpt.cnki.net/WKI/WebPublication/paperDigest.aspx?paperID=9ac3621f-50a3-4dd2-9f61-c3b6373cbb81" rel="noopener noreferrer">官方论文页面</a><small>kxts.cbpt.cnki.net · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="formal-reg-074-v19-i6"><h3>Statistical Analysis and Data Mining: The ASA Data Science Journal · 2026-V19-I6 · 正式 9 篇；其中归期 3 篇</h3>
+<p>Wiley 官方 2026 年 List of Issues 列出 Volume 19 Issue 1–6；官方 Current Issue 为 Volume 19, Issue 6（December 2026），期刊首页「LATEST ISSUE &gt; Volume 19, Issue 6 December 2026」，未标 In progress（False）；目录仅有上一期导航、无下一期（next=False）。封面月份 December 2026 已到达扫描日 2026-12-14 所在月份，不再属于未来期（2026-11-14 时仅登记）。Issue 6 目录四次快照各 10 条（含 Issue Information），DOI 顺序一致=True。gate-issue=NEW_ISSUE。11 月登记为网络首发的 3 篇在本期正式归期。 题名与摘要见下方卡片，此处不摘录论文题名。</p>
+<article class="paper" id="REG-074-V19-I6-001">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Random-X Prediction Error Under Model Misspecification</h3>
+<p>Alvaro Cia-Mina; Laura Deldossi; Jesus Lopez-Fidalgo; Chiara Tommasi</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70117</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70117" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70117" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Random-X Prediction Error Under Model Misspecification</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70117 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In recent years, advances in computing, particularly the internet, have enabled the collection of Big Data. This has been the key of the current boom of Artificial Intelligence, fed with huge amounts of data, not necessarily of good quality. Processing them with traditional analyses may be unaffordable and new techniques are continuously being developed. Optimal subsampling addresses this challenge by selecting a representative subset that preserves predictive accuracy while reducing computational and labeling costs. When the sampling strategy depends on an assumed model, a critical issue is model misspecification. We develop a theoretical framework for subsampling under misspecification with the goal to minimize a prediction error metric obtained integrating with respect to the marginal distribution of explanatory variables. A key contribution is a theorem that provides an analytical expression for “the best” inclusion probabilities in a Poisson sampling scheme, by connecting sampling theory and optimal experimental design for probability sub‐measures. Theoretical results are validated through simulations, focusing on simple linear regression with explicit solutions. A real data application is also considered.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70117" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-002">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Penalized Ridge Regression for Error-Prone Additive Hazards Models</h3>
+<p>Li-Pang Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70118</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70118" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70118" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Penalized Ridge Regression for Error-Prone Additive Hazards Models</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70118 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In this paper, we develop a penalized ridge regression approach for the additive hazards model in the presence of measurement error, collinearity, and uninformative covariates. These challenges frequently arise in survival data with multivariate covariates but are rarely addressed simultaneously. Specifically, we propose to minimize the error‐corrected deviance with constraints, which is used to control variable selection. For the numerical computation, we adopt the Newton‐barrier iteration to solve the constrained minimization problem. Theoretically, we establish some asymptotic properties, including variable selection consistency and asymptotic normality of the proposed estimator. Simulation studies under various magnitudes of measurement error, collinearity, and censoring rates demonstrate the validity of the proposed method and verify the stability and efficiency of the estimator. We further illustrate its practical utility through an application to the ACTG clinical trial data.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70118" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-003">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Supervised Matrix Factorization for Estimating Individualized Treatment Rule: Incorporating Medical Notes in Decision Making</h3>
+<p>Crystal Zang; Rebecca A. Deek; Lu Tang</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70120</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70120" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70120" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Supervised Matrix Factorization for Estimating Individualized Treatment Rule: Incorporating Medical Notes in Decision Making</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70120 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Precision medicine aims to tailor treatments to the unique characteristics of individual patients. In this paper, we develop a classification‐based approach to estimate an individualized treatment rule (ITR) by leveraging both structured quantitative data and high‐dimensional unstructured text documents. To tackle the challenge of incorporating text data, we propose an outcome‐driven supervised nonnegative matrix factorization (NMF) method that extracts relevant topics for ITR estimation in a one‐step procedure. Our proposed method factorizes vectorized documents into a document‐topic matrix and a topic‐word matrix, guided by the outcome. For estimation, we construct a weighted and penalized objective function, solved by a projected gradient approach, to jointly estimate the document representation and the ITR. Our formulation enables the interpretability of the effect of the learned topics on the ITR. We demonstrate the performance of our method through simulation studies and a real‐world example from the MIMIC‐IV intensive care unit dataset. Applied to MIMIC‐IV radiology notes, supervised NMF identifies predictive but less prevalent topics, improves interpretability by refining broad topics, and achieves a 4.2% reduction in classification error and 4.1% lower RMSE than two‐stage learning using NMF.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70120" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-004">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>REGAIN: REconciliation GAIN-Driven Auxiliary Direction Learning</h3>
+<p>Weijia Li; Shun Hu; Yanfei Kang</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70119</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70119" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70119" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>REGAIN: REconciliation GAIN-Driven Auxiliary Direction Learning</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70119 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Forecast reconciliation usually starts from a fixed measurement system and asks how forecasts should be projected onto a coherent space. We ask a different question: which additional linear measurements should be forecasted and included in the reconciliation system? We propose REGAIN, a reconciliation‐gain framework that learns normalized auxiliary directions, forecasts the induced series with a frozen forecasting oracle, and selects auxiliary directions according to their reduction in weighted forecasting loss on the target variables after reconciliation. Unlike variance‐based components or predictability‐based auxiliary selection, REGAIN optimizes the downstream effect of an auxiliary measurement on the final reconciled forecasts. We provide a statistical characterization showing that useful auxiliary directions must provide additional information about target forecast errors beyond that contained in the original forecasts, rather than merely being easy to forecast. We further investigate the variance‐reduction effect of auxiliary augmentation, the role of forecast bias in overall prediction accuracy, and the impact of covariance estimation errors on this effect. A stagewise algorithm sequentially searches for auxiliary directions, screens them using held‐out forecast improvement, with an optional joint refinement step for the selected directions. Experiments on Beijing PM2.5 and Australian Tourism data show that gain‐selected measurements can improve both ordinary multivariate and hierarchical forecasts, especially when they reveal residual uncertainty not captured by the original measurement system.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70119" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-005">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Mixture Representations and Inference for the Voigt Profile</h3>
+<p>Massimo Cannas; Nicola Piras</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70127</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70127" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70127" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Mixture Representations and Inference for the Voigt Profile</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70127 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The Voigt profile is the density resulting from the convolution of a Gaussian and a Cauchy density. A representation of the Voigt profile in terms of elementary functions does not exist and the usual estimation approach is based on approximating the complex error function (Faddeeva) in the density before fitting the empirical profile. In this paper we discuss mixture characterizations of the Voigt profile which allow parameter estimation in a Bayesian framework without the need to approximate the Faddeeva function. Monte Carlo simulations show that the proposed approach outperforms traditional numerical fitting methods, achieving better Bayesian coverage, lower mean square error across all parameter combinations, and generally faster computation. The approach can be applied to empirical Voigt profile data and it is illustrated through a case study involving the dating of ancient artifacts based on Voigt spectral line‐shapes, which capture the chemical signatures of dyes present on their surfaces.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70127" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-006">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Bayesian Forecast Combination With Diversity-Based Forward-Looking Priors</h3>
+<p>Xiaorui Luo; Yanfei Kang; Xue Luo</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70129</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70129" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70129" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Bayesian Forecast Combination With Diversity-Based Forward-Looking Priors</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70129 · 摘要来源：Crossref 元数据</p><p class="abstract-body">We propose a Bayesian forecast combination framework that embeds forward‐looking signals, formulated as predictive priors, directly into the time‐varying weight‐updating process. This approach enables weights to adapt using both historical forecast performance and anticipated future model behavior. We implement the framework with model diversity as the forward‐looking signal, yielding the diversity‐driven time‐varying weights (DTVW) method. Compared with the standard time‐varying weights (TVW) approach, DTVW embeds diversity‐driven predictive priors that penalize redundancy and encourage informative contributions across constituent models. Simulation experiments, covering both a simple complete model set and a complex misspecified environment, show that DTVW improves forecast accuracy by dynamically focusing on well‐performing models. Empirical applications to multi‐step‐ahead oil price forecasts and bivariate forecasts of U.S. inflation and GDP growth confirm its superiority over benchmarks including Dynamic Model Averaging, Loss Discounting Framework, rolling‐window Bayesian Model Averaging, Bayesian Predictive Synthesis, and standard TVW. Beyond accuracy gains, diversity‐based predictive priors provide diagnostic insights into model incompleteness and forecast uncertainty, making DTVW both more adaptive and more informative than existing Bayesian combination methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70129" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-007">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>PARAFAC-LogPCA: A Global Model for the Simultaneous Analysis of a Coupled Real-Valued Three-Way Three-Mode and a Binary Two-Way Two-Mode Data Set</h3>
+<p>Elisa Frutos-Bernal; Tom F. Wilderjans</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70130</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70130" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70130" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>PARAFAC-LogPCA: A Global Model for the Simultaneous Analysis of a Coupled Real-Valued Three-Way Three-Mode and a Binary Two-Way Two-Mode Data Set</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70130 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In various scientific disciplines, researchers seek to understand key processes by jointly analyzing different coupled data sets that provide complementary information about common aspects of these processes. A global model can be used to uncover these underlying processes. This model is fitted to all coupled data blocks in such a way that each data block is represented by a decomposition model, where the parameters for the common mode are constrained to be identical in all data blocks associated with that mode. A simultaneous strategy that pools the information from all data blocks (i.e., data fusion) is used to estimate the parameters for the common mode. Although there exist models that analyze two blocks with continuous data, there is currently no model available to handle the joint analysis of a binary two‐way two‐mode matrix that shares a single mode with a real‐valued three‐way three‐mode data array. In this work, therefore, we introduce the PARAFAC‐LogPCA model, which uses parallel factor analysis (PARAFAC) and principal component analysis (PCA) with a logit transformation to represent continuous three‐way three‐mode and binary two‐way two‐mode data, respectively. An alternating optimization algorithm is proposed to estimate the PARAFAC‐LogPCA model parameters in which iteratively each component matrix is conditionally re‐estimated via derivative‐based optimization steps. The efficacy of the PARAFAC‐LogPCA algorithm is evaluated in an extensive simulation study and demonstrated on a coupled dataset from the field of cross‐cultural social sciences.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70130" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-008">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Covariance Supervised Principal Component Analysis</h3>
+<p>Theodosios Papazoglou; Guosheng Yin</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70128</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70128" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70128" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Covariance Supervised Principal Component Analysis</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70128 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Principal component analysis (PCA) is a widely used unsupervised dimensionality reduction technique in machine learning, applied across various fields such as bioinformatics, computer vision, and finance. However, when response information is available, PCA does not guarantee that the derived principal components are informative to the response variables. Supervised PCA (SPCA) methods address this limitation by incorporating response variables into the learning process, typically through an objective function similar to PCA. Existing methods do not adequately address the challenge of deriving projections that simultaneously preserve the variability of the feature data and are informative with respect to the response variable, while hybrid SPCA approaches struggle to provide a robust optimization scheme that offers a global‐optimum closed‐form solution, relying on complicated optimization schemes that can only guarantee local optima. We propose covariance supervised principal component analysis (CSPCA), a new SPCA method that projects data into a lower‐dimensional space by balancing the covariance between projections and responses and explained variance, controlled via a regularization parameter. The projection matrix is derived through a closed‐form solution in the form of a simple eigenvalue decomposition. To enhance computational efficiency for high‐dimensional datasets, we extend CSPCA using the standard Nyström method. Simulations and applications on real‐world datasets demonstrate that CSPCA achieves competitive performance across numerous performance metrics.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70128" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-074-V19-I6-009">
+<p class="kicker">Statistical Analysis and Data Mining: The ASA Data Science Journal · FORMAL_ISSUE</p>
+<h3>Penalized Deep Support Vector Machines for Nonlinear Classification and Variable Selection</h3>
+<p>Jungmin Shin; Dongjun Chung; Sungwan Bang</p>
+<dl>
+<div><dt>卷期</dt><dd>V19 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1002/sam.70131</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70131" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-14 11:59 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1002/sam.70131" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-14 11:59 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Penalized Deep Support Vector Machines for Nonlinear Classification and Variable Selection</strong></p><p class="abstract-meta">期刊：Statistical Analysis and Data Mining: The ASA Data Science Journal · DOI：10.1002/sam.70131 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In many scientific problems, classifiers need to learn complex nonlinear decision boundaries while simultaneously identifying the subset of input variables that drive the outcome. Although the support vector machine (SVM) is a canonical margin‐based classifier, its nondifferentiable hinge loss has hindered its integration into deep neural networks for variable selection. To address this gap, we propose the penalized deep support vector machine (PDSVM). We introduce a convolution‐smoothed hinge loss that retains the margin‐based character of the SVM and has a bounded derivative with respect to the margin while ensuring continuous differentiability. In addition, we impose an adaptive group‐lasso penalty on the first‐layer weights, yielding exact variable selection directly in the original covariate space. The resulting nonconvex objective is optimized via a proximal‐gradient algorithm. We establish a finite‐sample excess‐risk bound and asymptotic exclusion of inactive first‐layer columns at every critical point, whereas exact support recovery is local and conditional on the limiting critical point lying near the target. PDSVM thus delivers margin‐based classification, nonlinear representation learning, and input‐level variable selection within a single framework. Simulation studies and two real‐data applications, to facial‐attribute images and Parkinson&#x27;s disease speech, demonstrate the promising performance of the proposed method.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.70131" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<p>本批无新的官方网络首发登记。</p>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>Journal of Spatial Information Science</strong>：已见表 — 保持；网络首发新登记 0 条。</li><li><strong>计算机科学与探索</strong>：新完整期 2026-V20-I12，具体题名与摘要见完整期次卡片；网络首发新登记 0 条。</li><li><strong>Statistical Analysis and Data Mining: The ASA Data Science Journal</strong>：新完整期 2026-V19-I6，具体题名与摘要见完整期次卡片；网络首发新登记 0 条。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>Journal of Spatial Information Science（REG-014）：OJS 官方 Current Issue 页面标题「No. 32 (2026)
+							| Journal of Spatial Information Science」（两遍一致=True），等于注册基线 2026-NO32；官方 Archives（第 1、2 页）列出的最新编号为 No. 32 (2026)，未见 No. 33 或更新编号。当期目录 4 篇（PDF 链接计数），RSS 发现源 4 条均为 No. 32 正式条目。基线期不回溯 claim，无新完整期。 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>计算机科学与探索（REG-044）：CNKI 网刊门户「过刊浏览」2026 年列出 01–12 期，「本期目次」为 2026年12期 v.20;No.219；相对已简报 2026-V20-I11 新确认完整期 I12（目录多遍各 22 条稳定=True；官方期次 XLS 22 条一致=True）。gate-issue=NEW_ISSUE。claim 2026-V20-I12（正式条目 22 条，其中研究论文 20 篇、编者信息 2 条；归期 0）。 已简报 2026-V20-I11 官方目录 20 条（两遍一致=True），账本期次成员 20 条；新增 0、移除 0，gate-issue=ALREADY_BRIEFED。 刊社官 源健康 <code>OFFICIAL_PAGE_OK_VIA_CNKI_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>Statistical Analysis and Data Mining: The ASA Data Science Journal（REG-074）：Wiley 官方 2026 年 List of Issues 列出 Volume 19 Issue 1–6；官方 Current Issue 为 Volume 19, Issue 6（December 2026），无下一期导航、未标 In progress。Issue 6 封面月 December 2026 已到，四次目录快照各 9 篇正式论文，DOI 顺序一致=True；gate-issue=NEW_ISSUE。确认完整并 claim 2026-V19-I6（正式论文 9 篇，其中既有网络首发记录正式归期 3 篇，新登记正式论文 6 篇）。 已简报 2026-V19-I5 官方目录 7 篇（ 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-014 job 55（PENDING，due_on=2026-08-14）、REG-044 job 70（PENDING，due_on=2026-08-14）、REG-074 job 84（PENDING，due_on=2026-08-14）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 14 组任务。有界对账 4 项：job 55 REG-014（PENDING）、job 70 REG-044（PENDING）、job 84 REG-074（PENDING）、job 58 REG-017（FAILED_RETRYABLE）。其中本组期刊 job 55、job 70、job 84 已随本组官方目录（最近两个完整期次）复核完成；其余非本组期刊 job 58 保持原状态，不替代当天第 14 组扫描。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-13，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 14 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=15，并将 schedule_reconciled_through 推进到 2026-12-14。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>b2ad9cac-40f0-4c29-a7fe-75e71ab292f9</code></li>
+<li>Commit ID：<code>DAILY-20261214-115753-b2ad9cac</code></li>
+<li>Brief ID：<code>DAILY-20261214</code></li>
+<li>去重抑制：34 · 增量复核：0 · 对账任务：4 · 官方源失败计数：0 · 降级期刊：0 · 勘误撤稿：0</li>
+<li>正式期刊：REG-014、REG-044、REG-074 · 本批 claim REG-044:2026-V20-I12、REG-074:2026-V19-I6</li>
+<li>下一次计划扫描日：2026-12-15（第 15 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 15</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 30/31 · 网络首发摘要 0/0</li>
+</ul></details>
+<p><img src="assets/2026-12-14_GIS-AI期刊每日摘要_第14组.png" width="1600" height="900" alt="第14组每日摘要图：3刊，有更新2，新完整期2，正式论文31，归期3，网络首发0，降级0，重复抑制34"></p>
+</section>
+</main>
+</body>
+</html>
