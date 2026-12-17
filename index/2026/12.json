@@ -1,5 +1,5 @@
 {
-  "brief_count": 16,
+  "brief_count": 17,
   "briefs": [
     {
       "brief_id": "DAILY-20261201",
@@ -670,7 +670,7 @@
       "release_summary_image": "releases/DAILY-20261216-120251-87c4b66b/2026/12/assets/2026-12-16_GIS-AI期刊每日摘要_第16组.png",
       "report": "2026/12/2026-12-16_GIS-AI期刊每日轮检简报_第16组.html",
       "scheduled_date": "2026-12-16",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 16 组共检查 3 种正式期刊；确认 1 个新完整期次、14 篇正式论文（含归期 0 篇），已见表期次差异复核 33 篇；登记网络首发/在编新条目 152 条，重复抑制 1042 条。新完整期为 软件学报 claim 2026-V37-I12（14 篇，归期 0 篇）。International Journal of Digital Earth 已见表 2026-V19-I2 保持；Discover Computing 基线 2025-V28-I1 尚未简报，按不回溯规则保持。差异复核 33 条见正文。无期刊级扫描失败。",
       "summary_image": "2026/12/assets/2026-12-16_GIS-AI期刊每日摘要_第16组.png",
       "summary_image_sha256": "d0b8a8e56bcc26023802a9c67e7f41c82acb3618653d82e9f7ae554c45a3ab2f",
@@ -688,6 +688,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 16 组",
       "updated_at": "2026-12-16T12:26:23.943228+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261217",
+      "commit_id": "DAILY-20261217-121821-047ee14e",
+      "completed_run_date": "2026-12-17",
+      "counts": {
+        "changed_journals": 3,
+        "complete_issues": 1,
+        "degraded_sources": 0,
+        "formal_articles": 17,
+        "formal_assignments": 0,
+        "journals": 3,
+        "online_first_updates": 131
+      },
+      "format": "HTML",
+      "group_id": 17,
+      "html_sha256": "bbb144fadd952caa004997160af90beaf91d2e4267f98a92309f50d91757ae01",
+      "index_anchor": "brief-DAILY-20261217",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-17",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-17_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC17%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261217-121821-047ee14e/2026/12/2026-12-17_GIS-AI期刊每日轮检简报_第17组.html",
+      "release_summary_image": "releases/DAILY-20261217-121821-047ee14e/2026/12/assets/2026-12-17_GIS-AI期刊每日摘要_第17组.png",
+      "report": "2026/12/2026-12-17_GIS-AI期刊每日轮检简报_第17组.html",
+      "scheduled_date": "2026-12-17",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 17 组共检查 3 种正式期刊；确认 1 个新完整期次、17 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 131 条，重复抑制 111 条。新完整期为 中国科学：信息科学 claim 2026-V56-I11（17 篇，归期 0 篇）。Geo-spatial Information Science 已见表 2026-V29-I4 保持；Big Data 已见表 2026-V14-I6 保持。无期刊级扫描失败。",
+      "summary_image": "2026/12/assets/2026-12-17_GIS-AI期刊每日摘要_第17组.png",
+      "summary_image_sha256": "2cd318b8a787d0fe8f993024b6302e747797f11204fb47de011235b86b469c19",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261217-G17",
+          "coverage_month": "2026-12",
+          "group": 17,
+          "scheduled_date": "2026-12-17",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261217-G17",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 17 组",
+      "updated_at": "2026-12-17T12:20:11.766292+08:00"
     }
   ],
   "level": "MONTH",
@@ -741,6 +784,9 @@
     ],
     "2026-12-16": [
       "ROUTINE-20261216-G16"
+    ],
+    "2026-12-17": [
+      "ROUTINE-20261217-G17"
     ]
   },
   "schema_version": "2.1",
@@ -888,9 +934,18 @@
       "logical_date": "2026-12-16",
       "report": "2026/12/2026-12-16_GIS-AI期刊每日轮检简报_第16组.html",
       "scheduled_date": "2026-12-16"
+    },
+    "ROUTINE-20261217-G17": {
+      "anchor": "brief-DAILY-20261217",
+      "brief_id": "DAILY-20261217",
+      "commit_id": "DAILY-20261217-121821-047ee14e",
+      "completed_run_date": "2026-12-17",
+      "logical_date": "2026-12-17",
+      "report": "2026/12/2026-12-17_GIS-AI期刊每日轮检简报_第17组.html",
+      "scheduled_date": "2026-12-17"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-16",
+  "updated_date": "2026-12-17",
   "year": 2026
 }
