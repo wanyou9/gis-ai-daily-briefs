@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>GIS-AI 日报 · 音频概览</title>
+  <link>https://wanyou9.github.io/gis-ai-daily-briefs/audio/</link>
+  <atom:link href="https://wanyou9.github.io/gis-ai-daily-briefs/audio/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>每天中午生成的 GIS-AI 期刊每日简报音频概览：严格依据当日日报原文，逐篇播报其中含摘要的学术论文，讲清研究问题、方法与技术路线、主要结果与意义；统计汇总、发布与降级说明、审计勘误、链接与页面样式等非学术内容不播报，无摘要的条目不编造。</description>
+  <language>zh-cn</language>
+  <copyright>wanyou9</copyright>
+  <lastBuildDate>Sat, 19 Dec 2026 22:50:00 +0800</lastBuildDate>
+  <itunes:author>GIS-AI 日报</itunes:author>
+  <itunes:owner><itunes:name>wanyou9</itunes:name></itunes:owner>
+  <itunes:image href="https://aka.doubaocdn.com/s/yziqxdbCmt"/>
+  <itunes:category text="Science"/>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-17 · 第 17 组 · 中国科学：信息科学 2026-V56-I11（15 篇）</title>
+    <description>本期播报《中国科学：信息科学》2026 年第 56 卷第 11 期中 15 篇带摘要论文，涵盖：智能体驱动的卫星边缘人工智能架构；意图驱动的通信感知计算控制一体化网络；AI-RAN 异构大模型推理工作负载编排；条件扩散 OTFS 信道估计；无人机蜂群跳模态协同认知；低空智能网络智能体传输优化；语义通信双层水印与分层授权；机器物理理解综述；6G 空口测试；复杂目标电磁数值方法综述；偏多标记学习去噪框架；离线对抗模仿学习；舰船群识别；飞米级振动偏振增强干涉测量；SOT-MRAM 内建自测试。专题导言与纪念条目无摘要，未播报。</description>
+    <enclosure url="https://aka.doubaocdn.com/s/H5j0XFfgRR" length="15684171" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:40:00 +0800</pubDate>
+    <itunes:duration>00:21:47</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
