@@ -1,50 +1,7 @@
 {
-  "brief_count": 129,
+  "brief_count": 130,
   "level": "ROOT",
   "recent_briefs": [
-    {
-      "brief_id": "DAILY-20261118",
-      "commit_id": "DAILY-20261118-122513-a378ad65",
-      "completed_run_date": "2026-11-18",
-      "counts": {
-        "changed_journals": 3,
-        "complete_issues": 3,
-        "degraded_sources": 0,
-        "formal_articles": 51,
-        "formal_assignments": 6,
-        "journals": 3,
-        "online_first_updates": 32
-      },
-      "format": "HTML",
-      "group_id": 18,
-      "html_sha256": "80df17b743a56e30872a3474499e3bc5e19ddb61cc374aa3b57614620ff54783",
-      "index_anchor": "brief-DAILY-20261118",
-      "kind": "DAILY_ROTATION",
-      "logical_date": "2026-11-18",
-      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/11/2026-11-18_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC18%E7%BB%84.html",
-      "release_report": "releases/DAILY-20261118-122513-a378ad65/2026/11/2026-11-18_GIS-AI期刊每日轮检简报_第18组.html",
-      "release_summary_image": "releases/DAILY-20261118-122513-a378ad65/2026/11/assets/2026-11-18_GIS-AI期刊每日摘要_第18组.png",
-      "report": "2026/11/2026-11-18_GIS-AI期刊每日轮检简报_第18组.html",
-      "scheduled_date": "2026-11-18",
-      "status": "PUBLISHED",
-      "summary": "第 18 组共检查 3 种正式期刊；确认 3 个新完整期次、51 篇正式论文（含归期 6 篇）：Cartography and Geographic Information Science claim 2026-V53-I6（10 篇，其中归期 6 篇）；已简报 I5 官方主目录 9 篇、账本 11 篇，差异复核 2 篇，不重印。中国图象图形学报 claim 2026-V31-I10（21 篇）与 2026-V31-I11（20 篇，官网当期）；已简报 I9 的 22 篇 DOI 与账本一致，不重印；新登记 OnlineFirst 20 篇。Social Network Analysis and Mining 2026-V16-I1 官方已有 99 篇但封面月为 2026-12、年卷未关闭，只登记不 claim；新登记 Online first 9 篇。未发现撤稿或新勘误。无降级期刊。",
-      "summary_image": "2026/11/assets/2026-11-18_GIS-AI期刊每日摘要_第18组.png",
-      "summary_image_sha256": "b8fe6dcd022544b0cb6903edd3b0c5634a8455b337025ff84e54f8a3b90468ca",
-      "task_type": "ROUTINE",
-      "tasks": [
-        {
-          "anchor": "task-ROUTINE-20261118-G18",
-          "coverage_month": "2026-11",
-          "group": 18,
-          "scheduled_date": "2026-11-18",
-          "status": "COMPLETED",
-          "task_id": "ROUTINE-20261118-G18",
-          "task_type": "ROUTINE"
-        }
-      ],
-      "title": "GIS-AI 期刊每日轮检简报 · 第 18 组",
-      "updated_at": "2026-11-18T12:30:09.510944+08:00"
-    },
     {
       "brief_id": "DAILY-20261119",
       "commit_id": "DAILY-20261119-121653-15ca185c",
@@ -1352,7 +1309,7 @@
       "release_summary_image": "releases/DAILY-20261218-120614-4565111b/2026/12/assets/2026-12-18_GIS-AI期刊每日摘要_第18组.png",
       "report": "2026/12/2026-12-18_GIS-AI期刊每日轮检简报_第18组.html",
       "scheduled_date": "2026-12-18",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 18 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 129 条，重复抑制 258 条。Cartography and Geographic Information Science 已见表 2026-V53-I6 保持；中国图象图形学报 已见表 2026-V31-I11 保持；Social Network Analysis and Mining 基线 2025-V15-I1 尚未简报，按不回溯规则保持。无期刊级扫描失败。",
       "summary_image": "2026/12/assets/2026-12-18_GIS-AI期刊每日摘要_第18组.png",
       "summary_image_sha256": "5f44039f9d4d4087eeade90b2479a2cc68827b48806c12f2224b176a76b49dee",
@@ -1370,6 +1327,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 18 组",
       "updated_at": "2026-12-18T12:10:54.242904+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261219",
+      "commit_id": "DAILY-20261219-115829-842d5022",
+      "completed_run_date": "2026-12-19",
+      "counts": {
+        "changed_journals": 2,
+        "complete_issues": 0,
+        "degraded_sources": 2,
+        "formal_articles": 0,
+        "formal_assignments": 0,
+        "journals": 3,
+        "online_first_updates": 20
+      },
+      "format": "HTML",
+      "group_id": 19,
+      "html_sha256": "15b6b1d0322fd8fe2fed0b243b7a09efacd3eafe0edb63d8a9dfadd8a5041bb8",
+      "index_anchor": "brief-DAILY-20261219",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-19",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-19_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC19%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261219-115829-842d5022/2026/12/2026-12-19_GIS-AI期刊每日轮检简报_第19组.html",
+      "release_summary_image": "releases/DAILY-20261219-115829-842d5022/2026/12/assets/2026-12-19_GIS-AI期刊每日摘要_第19组.png",
+      "report": "2026/12/2026-12-19_GIS-AI期刊每日轮检简报_第19组.html",
+      "scheduled_date": "2026-12-19",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 19 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 20 条，重复抑制 244 条。Computers, Environment and Urban Systems 基线 2026-V127 尚未简报，按不回溯规则保持；中国卫生统计 已见表 2026-V43-I5 保持；Social Networks 基线 2026-V85 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
+      "summary_image": "2026/12/assets/2026-12-19_GIS-AI期刊每日摘要_第19组.png",
+      "summary_image_sha256": "45590cd25935bb81250e951eba53ca7a453cf8ff4de5a96dc69ed0e586ce87b1",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261219-G19",
+          "coverage_month": "2026-12",
+          "group": 19,
+          "scheduled_date": "2026-12-19",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261219-G19",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 19 组",
+      "updated_at": "2026-12-19T11:59:31.171991+08:00"
     }
   ],
   "retention": {
@@ -1388,10 +1388,10 @@
     "title": "GIS-AI 期刊每日轮检简报"
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-18",
+  "updated_date": "2026-12-19",
   "years": [
     {
-      "brief_count": 129,
+      "brief_count": 130,
       "index": "2026/index.html",
       "manifest": "index/2026.json",
       "month_count": 6,
