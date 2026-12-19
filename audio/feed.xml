@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>GIS-AI 日报 · 音频概览</title>
   <link>https://wanyou9.github.io/gis-ai-daily-briefs/audio/</link>
@@ -35,7 +35,6 @@
     <pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
     <itunes:duration>00:00:37</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
-    <itunes:image href="https://aka.doubaocdn.com/s/yziqxdbCmt"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
@@ -47,7 +46,6 @@
     <pubDate>Thu, 17 Dec 2026 12:40:00 +0800</pubDate>
     <itunes:duration>00:21:47</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
-    <itunes:image href="https://aka.doubaocdn.com/s/cXBRR2UUyb"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
