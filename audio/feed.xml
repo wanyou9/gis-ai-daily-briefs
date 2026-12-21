@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Mon, 21 Dec 2026 13:45:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:05:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -68,6 +68,54 @@
     <guid isPermaLink="false">gisai-audio-2026-12-17</guid>
     <pubDate>Thu, 17 Dec 2026 12:40:00 +0800</pubDate>
     <itunes:duration>00:21:47</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-11 · 第 11 组 · 应用空间分析与政策 / 知识与信息系统（15 篇）</title>
+    <itunes:title>2026-09-11 · 应用空间分析与政策 / 知识与信息系统（15 篇）</itunes:title>
+    <description>本期播报《Applied Spatial Analysis and Policy》9 篇与《Knowledge and Information Systems》6 篇带摘要正式论文，共 15 篇：风险地形建模的空间分辨率效应（32 个瑞典城市）；巴厘岛疫情前后游客情感（398 万条推特）；科伦坡多中心形态与基础设施脆弱性；波兰市镇内部迁移与失业（2004—2023）；撒哈拉以南非洲五岁以下儿童生长迟缓与低体重；G7 环境可持续性时间规制（MiniROCKET+PCA+DML）；埃塞俄比亚血红蛋白地理空间小域估计；欧洲地区 ICT 与可持续社会经济目标；建成环境类型与儿童独立出行的方法比较；残障友好视角下城市包容性关注与满意度；流式推理与知识图谱综述；法律信息抽取综述；少样本异常检测与分类 FADScr；非连续数据 TFCG 分布自动对比优化；符号网络极化社区定位。本期另有 210 条无摘要正式期次条目与 10 条网络首发条目，未纳入播报。</description>
+    <itunes:summary>应用空间分析与政策 / 知识与信息系统（15 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/RA2MJN02vl" length="15943724" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-11</guid>
+    <pubDate>Fri, 11 Sep 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>00:22:09</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-10 · 第 10 组 · ACM TKDD 知识与发现汇刊（18 篇）</title>
+    <itunes:title>2026-09-10 · ACM TKDD（18 篇）</itunes:title>
+    <description>本期播报《ACM Transactions on Knowledge Discovery from Data》18 篇带摘要正式论文：异质图指定掩码传播学习；表格数据变换综述；专利技术领域本体构建；下一个新兴趣点推荐；因果性与联邦学习综述；商家经营诊断提升建模 TSCAN；符号网络重构综述；交通数据插补时空同步图网络；符号图极大平衡准团枚举；AnyLoss 混淆矩阵指标转损失函数；多补标签表示学习 MulCo；知识变分对比学习推荐；LPS-GNN 千亿边图神经网络；动态图链路预测 DyGHydra；知识增强多级会话图交互推荐；流式层次聚类 StreaKHC；数字孪生文献计量综述；可扩展特征工程 EaSFE。本期另有 207 条无摘要正式期次条目，未纳入播报。</description>
+    <itunes:summary>ACM TKDD（18 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/CyuD2t8Pbf" length="14406156" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-10</guid>
+    <pubDate>Thu, 10 Sep 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>00:20:00</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-09 · 第 9 组 · Earth Science Informatics（7 篇）</title>
+    <itunes:title>2026-09-09 · Earth Science Informatics（7 篇）</itunes:title>
+    <description>本期播报《Earth Science Informatics》7 篇带摘要正式论文：OpenMindatAI 大模型接口混合验证框架（F1 97.08%）；RockGPT 研究者策展知识治理；花岗岩裂纹应力阈值混合机器学习预测；ForestCalc 森林蓄积与碳估算网页应用；Poly R-CNN 大规模建筑轮廓提取；骏河湾滨海含水层随机森林岩性识别；O2A 从观测到分析与归档数据流框架。本期另有 122 条无摘要正式期次条目，未纳入播报。</description>
+    <itunes:summary>Earth Science Informatics（7 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/FKWrNF9xl8" length="7273474" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-09</guid>
+    <pubDate>Wed, 09 Sep 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>00:10:06</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-08-07 · 第 7 组 · 中国科学：信息科学（3 篇）</title>
+    <itunes:title>2026-08-07 · 中国科学：信息科学（3 篇）</itunes:title>
+    <description>本期播报《中国科学：信息科学》3 篇带摘要正式论文：多层电子系统的时间尺度定律（τ 缩放，LogicFolding 晶体管密度提升 55%、功耗降低 41%）；自适应协调下的演化博弈动力学；合成孔径雷达基础模型的数据、模型与应用综述。本期另有 70 条无摘要正式期次条目，未纳入播报。</description>
+    <itunes:summary>中国科学：信息科学（3 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/Ubb0Zk7YnI" length="3327835" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-08-07</guid>
+    <pubDate>Fri, 07 Aug 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>00:04:37</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
