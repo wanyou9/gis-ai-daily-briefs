@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Sun, 20 Dec 2026 13:42:00 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:45:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -26,10 +26,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>2026-12-21 · 第 21 组 · Soft Computing 2026（40 篇）</title>
+    <itunes:title>2026-12-21 · Soft Computing（40 篇）</itunes:title>
+    <description>本期播报《Soft Computing》正式期次 40 篇带摘要论文，覆盖：魔方与随机置换文本加密；脑电多类抑郁分型；零因子图多项式与Zagreb指数；云环境入侵检测；小波与Krylov混合求解；符号回归去噪方法比较；非线性并行病毒机；双重积分变换；模糊集聚合与多准则决策；消防风险评估；模糊分数阶微分方程；区间值犹豫模糊集优化；粗糙统计极限；Fermatean模糊集与幼儿喂养；模糊时滞积分方程与药物动力学；无人机追逃博弈；人机专家協同指标确定；视频异常检测；半群模糊反同态；不确定网络节点重要性；汇率市场技术分析；胶囊网络故障诊断；云数据中心虚拟机放置；MOEA/D与结构优化；集装箱装载多目标优化；无人机网络安全SOC框架；曲线组合箱梁桥空间力学；肌电假手动作分类；便携心电图可靠性验证；儿童营养不良预测；多仓库多旅行商超启发式；方言语音特征识别；脑肿瘤分割优化；高校创新创业教育改革评价；音乐驱动密码系统；软件维护错误聚类；铁路轨道活体目标检测；机器学习用例评估框架。本期日报另含网络首发条目，未纳入播报。</description>
+    <itunes:summary>《Soft Computing》40 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/MQiJNv5rVs" length="30371779" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 13:40:00 +0800</pubDate>
+    <itunes:duration>00:42:11</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>2026-12-20 · 第 20 组 · 中国科学院院刊 2026-V41-I9/I10/I11（51 篇）</title>
     <itunes:title>2026-12-20 · 中国科学院院刊 V41-I9/I10/I11（51 篇）</itunes:title>
     <description>本期播报《中国科学院院刊》2026 年第 41 卷第 9、10、11 期共 51 篇带摘要正式论文，覆盖：科技创新的理论回应与自主知识体系溯源；中国特色创新文化与科技创新道路；区域创新布局与国家创新体系建设；极地渔业发展；科学能力内涵拓展；科技现代化与国家现代化关系；国家公园社区可持续发展；国家科技计划对新能源汽车产业的影响；出口管制与科研仪器创新；全球青年科学家网络；企业参与青年创新人才培养；面向具身智能的端侧计算系统；经济地理学与资源研究；脑机接口临床证据框架；公共服务可及性；科研仪器开放共享；中国科技与产业崛起；面向 2035 的 20 个人工智能基础科学问题；人工智能赋能科学研究；国产大飞机自主创新、出海与适航认证及国际经验；战略科学家与科学家精神；可持续发展转型两种模式；资源安全与 4A 模型；新科普与“两翼理论”；气候投融资试点；半导体产业链；关键核心技术攻关模式；未来产业“四链”融合；人工智能制药；三北工程；重大科技基础设施人才；未来产业基础研究；科学城建设；有组织基础研究；AI4S 科研组织；双螺旋创新路径；一带一路自然保护地网络；分子重构中药；智能体就绪科学数据；技术科学与大模型基础设施；智能网联汽车融合路径；科研组织转化链；韧性海岸带；机器人产业政策。本期日报网络首发新登记 0 条，页面内既有网络首发条目未纳入播报。</description>
-    <itunes:summary>《中国科学院院刊》V41-I9/I10/I11 共 51 篇带摘要正式论文逐篇介绍。</itunes:summary>
     <enclosure url="https://aka.doubaocdn.com/s/u4aaQzNUPz" length="47374672" type="audio/mpeg"/>
     <guid isPermaLink="false">gisai-audio-2026-12-20</guid>
     <pubDate>Sun, 20 Dec 2026 13:40:00 +0800</pubDate>
