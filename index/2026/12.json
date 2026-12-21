@@ -1,5 +1,5 @@
 {
-  "brief_count": 20,
+  "brief_count": 21,
   "briefs": [
     {
       "brief_id": "DAILY-20261201",
@@ -842,7 +842,7 @@
       "release_summary_image": "releases/DAILY-20261220-130839-95fb4468/2026/12/assets/2026-12-20_GIS-AI期刊每日摘要_第20组.png",
       "report": "2026/12/2026-12-20_GIS-AI期刊每日轮检简报_第20组.html",
       "scheduled_date": "2026-12-20",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 20 组共检查 3 种正式期刊；确认 3 个新完整期次、51 篇正式论文（含归期 38 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 243 条，重复抑制 153 条。新完整期为 中国科学院院刊 claim 2026-V41-I9（19 篇，归期 38 篇）；中国科学院院刊 claim 2026-V41-I10（16 篇，归期 38 篇）；中国科学院院刊 claim 2026-V41-I11（16 篇，归期 38 篇）。Environment and Planning B: Urban Analytics and City Science 已见表 2026-V53-I9 保持；Applied Soft Computing 基线 2026-V197 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-20_GIS-AI期刊每日摘要_第20组.png",
       "summary_image_sha256": "96a431cd1e187406843fe63d92a5526241146dec5a4e022fae2a9ccbd6a16573",
@@ -860,6 +860,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 20 组",
       "updated_at": "2026-12-20T13:10:26.368021+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261221",
+      "commit_id": "DAILY-20261221-115736-17e599dd",
+      "completed_run_date": "2026-12-21",
+      "counts": {
+        "changed_journals": 3,
+        "complete_issues": 1,
+        "degraded_sources": 2,
+        "formal_articles": 40,
+        "formal_assignments": 40,
+        "journals": 3,
+        "online_first_updates": 92
+      },
+      "format": "HTML",
+      "group_id": 21,
+      "html_sha256": "0b628dab0f249df3c1ad35524e51d21c4cb7f09d9d8451a87a44f7a3f66f8e43",
+      "index_anchor": "brief-DAILY-20261221",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-21",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-21_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC21%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261221-115736-17e599dd/2026/12/2026-12-21_GIS-AI期刊每日轮检简报_第21组.html",
+      "release_summary_image": "releases/DAILY-20261221-115736-17e599dd/2026/12/assets/2026-12-21_GIS-AI期刊每日摘要_第21组.png",
+      "report": "2026/12/2026-12-21_GIS-AI期刊每日轮检简报_第21组.html",
+      "scheduled_date": "2026-12-21",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 21 组共检查 3 种正式期刊；确认 1 个新完整期次、40 篇正式论文（含归期 40 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 92 条，重复抑制 270 条。新完整期为 Soft Computing claim 2026-V30-I12（40 篇，归期 40 篇）。Computers & Geosciences 基线 2026-V212 尚未简报，按不回溯规则保持；Artificial Intelligence 基线 2026-V355 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
+      "summary_image": "2026/12/assets/2026-12-21_GIS-AI期刊每日摘要_第21组.png",
+      "summary_image_sha256": "41cd310aa942d26cbe54e7e71056571ea2602e580b83878b6678f0f9b83332c1",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261221-G21",
+          "coverage_month": "2026-12",
+          "group": 21,
+          "scheduled_date": "2026-12-21",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261221-G21",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 21 组",
+      "updated_at": "2026-12-21T12:02:37.038364+08:00"
     }
   ],
   "level": "MONTH",
@@ -925,6 +968,9 @@
     ],
     "2026-12-20": [
       "ROUTINE-20261220-G20"
+    ],
+    "2026-12-21": [
+      "ROUTINE-20261221-G21"
     ]
   },
   "schema_version": "2.1",
@@ -1108,9 +1154,18 @@
       "logical_date": "2026-12-20",
       "report": "2026/12/2026-12-20_GIS-AI期刊每日轮检简报_第20组.html",
       "scheduled_date": "2026-12-20"
+    },
+    "ROUTINE-20261221-G21": {
+      "anchor": "brief-DAILY-20261221",
+      "brief_id": "DAILY-20261221",
+      "commit_id": "DAILY-20261221-115736-17e599dd",
+      "completed_run_date": "2026-12-21",
+      "logical_date": "2026-12-21",
+      "report": "2026/12/2026-12-21_GIS-AI期刊每日轮检简报_第21组.html",
+      "scheduled_date": "2026-12-21"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-20",
+  "updated_date": "2026-12-21",
   "year": 2026
 }
