@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Tue, 22 Dec 2026 03:05:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:20:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,18 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-22 · 第 22 组 · Geographical Analysis 2026-V58-I4（4 篇）</title>
+    <itunes:title>2026-12-22 · Geographical Analysis 差异复核（4 篇）</itunes:title>
+    <description>本期为 2026-12-22 第 22 组日报：检查 3 种正式期刊，确认 0 个新完整期次、0 篇新增正式论文；Geographical Analysis 2026 年第 58 卷第 4 期出现 4 条目录差异，本音频按差异复核条目逐篇播报这 4 篇带摘要论文：多尺度属性相似性与地理加权回归 M-SGWR；捕捉非线性邻里结构——面向居住分异普查降维的自编码器方法；ML-SAS——面向混合类型数据的机器学习空间自相关统计量；尺度条件化几何——测量分辨率如何引致距离、邻近与空间依赖。本期另登记 51 条网络首发条目（Journal of Machine Learning Research 46 条、Geographical Analysis 5 条）及期刊总览、数据源健康等非学术内容，按既定口径未纳入播报。</description>
+    <itunes:summary>《Geographical Analysis》2026-V58-I4 目录差异 4 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/e5B93jyGnV" length="4734372" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 12:04:00 +0800</pubDate>
+    <itunes:duration>00:06:34</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026-12-21 · 第 21 组 · Soft Computing 2026（40 篇）</title>
     <itunes:title>2026-12-21 · Soft Computing（40 篇）</itunes:title>
