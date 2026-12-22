@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Tue, 22 Dec 2026 13:20:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:30:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -83,7 +83,31 @@
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
+    <item>
+    <title>2026-09-13 · 第 13 组 · Transactions in GIS / WIREs Data Mining and Knowledge Discovery / GeoHealth（47 篇）</title>
+    <itunes:title>2026-09-13 · Transactions in GIS / WIREs DMKD / GeoHealth（47 篇）</itunes:title>
+    <description>本期播报《Transactions in GIS》14 篇、《WIREs Data Mining and Knowledge Discovery》23 篇、《GeoHealth》10 篇带摘要正式论文，共 47 篇：少样本高光谱分类 FS-MambaDiff；LiDAR 树种自动检测；垃圾收集点选址 SCAN；输电网结构演化；损毁建筑三维形态诊断；S 曲线耦合元胞自动机模拟城市经济；XGBoost-GeoShapley 碳平衡与城市韧性；澳门网络使用与城市功能；多边形约束多源地理编码；ANN-SGCCA 生态约束城市增长；街景影像雨水口重建；格网人口产品滑坡暴露尺度依赖；路侧扫描智能路径；RNMV-TFormer 城市功能区预测；呼吸系统疾病时空风险；芝加哥树冠与死亡率；重金属与自闭症综述；瓦伦西亚高温死亡空间异质性；移动健康追踪与新发传染病；气候健康模型空间尺度；城市化与老龄化的环境因素；非洲脑膜炎带气候因素；地球科学与环境公正；母亲血清硝酸盐与出生结局；地球健康十年调查倡议；气候变暖与中国全因死亡；西尼罗病毒可解释预测 DVI；24 小时个人热暴露差异；抑郁症多模态 AI 综述；医学影像隐私保护联邦学习综述；大语言模型与医疗研究；大语言模型幻觉缓解综述；RF-AHP 混合范式综述；血液动力学物理信息神经网络；本体对齐综述；花粉粒图像数据库综述；野火遥感早期发现综述；大模型智能体综述；数字营销消费者行为分析综述；糖尿病视网膜病变数据综述；老年护理跌倒检测综述；复制粘贴篡改检测基准；以人为本数字主权综述；AI 驱动生物医学统计转型；医学信息融合综述；大模型检索增强生成综述；区块链以患者为中心医疗体系综述。本期另含网络首发与无摘要条目，未纳入播报。</description>
+    <itunes:summary>Transactions in GIS / WIREs DMKD / GeoHealth（47 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/g1iJUYPUYA" length="55657474" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-13</guid>
+    <pubDate>Sun, 13 Sep 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>01:17:18</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
+    <title>2026-09-12 · 第 12 组 · Data Mining and Knowledge Discovery（12 篇）</title>
+    <itunes:title>2026-09-12 · Data Mining and Knowledge Discovery（12 篇）</itunes:title>
+    <description>本期播报《Data Mining and Knowledge Discovery》12 篇带摘要正式论文：联邦离散化（单轮通信全局策略，十数据集与集中式相当）；CODAC 基于约束的深度主动聚类（100-200 次查询显著提升）；属性多重网络 AMN-ARMA 频率自适应表示学习（链路预测 +1.8%、聚类 +2.6%）；PALAUNER 策略式主动学习扩充命名实体识别（F1 +0.5~7.1 点）；Deep UCSL 对照式疾病亚组发现；偏斜特征低分离度聚类框架（30 个基准数据集）；CoLEDS 无标签联邦客户端聚类；T-TExTS 知识图谱推荐选文（Node2Vec AUC 0.9642-0.9750）；FastPACE 时间序列反事实解释；CLOUD 未观测共同原因检测扩展至离散/混合/连续变量；Logs2Graphs 日志异常检测与解释；ProtoTSNet 原型部件可解释时间序列分类。本期另含网络首发与无摘要条目，未纳入播报。</description>
+    <itunes:summary>Data Mining and Knowledge Discovery（12 篇）</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/xZXdLVThly" length="11677092" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-12</guid>
+    <pubDate>Sat, 12 Sep 2026 02:40:00 +0800</pubDate>
+    <itunes:duration>00:16:13</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+<item>
     <title>2026-09-11 · 第 11 组 · 应用空间分析与政策 / 知识与信息系统（15 篇）</title>
     <itunes:title>2026-09-11 · 应用空间分析与政策 / 知识与信息系统（15 篇）</itunes:title>
     <description>本期播报《Applied Spatial Analysis and Policy》9 篇与《Knowledge and Information Systems》6 篇带摘要正式论文，共 15 篇：风险地形建模的空间分辨率效应（32 个瑞典城市）；巴厘岛疫情前后游客情感（398 万条推特）；科伦坡多中心形态与基础设施脆弱性；波兰市镇内部迁移与失业（2004—2023）；撒哈拉以南非洲五岁以下儿童生长迟缓与低体重；G7 环境可持续性时间规制（MiniROCKET+PCA+DML）；埃塞俄比亚血红蛋白地理空间小域估计；欧洲地区 ICT 与可持续社会经济目标；建成环境类型与儿童独立出行的方法比较；残障友好视角下城市包容性关注与满意度；流式推理与知识图谱综述；法律信息抽取综述；少样本异常检测与分类 FADScr；非连续数据 TFCG 分布自动对比优化；符号网络极化社区定位。本期另有 210 条无摘要正式期次条目与 10 条网络首发条目，未纳入播报。</description>
