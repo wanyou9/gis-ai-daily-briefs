@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-22 · 第 22 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 22 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 22 组</h1>
+<p class="lead">第 22 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 4 篇；登记网络首发/在编新条目 51 条，重复抑制 268 条。Geographical Analysis 已见表 2026-V58-I4 保持；Journal of Machine Learning Research 基线 2025-V26 尚未简报，按不回溯规则保持；Evolutionary Computation 基线 2026-V34-I2 尚未简报，按不回溯规则保持。差异复核 4 条见正文。其中 1 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2026-12-22（北京时间）· 实际完成 2026-12-22 12:04 CST · 任务类型 ROUTINE · 第 22 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>51</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>1</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-21_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC21%E7%BB%84.html">上一篇：2026-12-21 第 21 组</a> · 下一篇计划：2026-12-23 第 23 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">差异复核</span> <strong>Geographical Analysis</strong> — 已见表期次出现 4 条差异，不重印整期。核查时间 2026-12-22 12:04 CST。 <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/15384632/current" rel="noopener noreferrer">官方目录</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 一级证据</small></span> <span class="evidence"><a href="https://onlinelibrary.wiley.com/toc/15384632/2026/58/4" rel="noopener noreferrer">官方期次目录</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Evolutionary Computation</strong> — Evolutionary Computation：MIT Press Direct 首页、期次目录与 34/3、34/4 在 curl、无头与有头 Playwright 下均为 Cloudflare 403，未能取得官方完整期证据。Crossref ISSN 1063-6560 仅作发现：Volume 34 条目相对账本新增 0 条，已知抑制 14 条。不得根据 Crossref 卷期号 clai 核查时间 2026-12-22 12:04 CST。 <span class="evidence"><a href="https://direct.mit.edu/evco" rel="noopener noreferrer">官方目录</a><small>direct.mit.edu · 2026-12-22 12:04 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-022<br><strong>Geographical Analysis</strong></td><td>保持已见表 2026-V58-I4；网络首发新登记 5 条；差异复核 4 条</td><td>0</td><td>0</td><td>0</td><td>4</td><td>5</td><td><code>OFFICIAL_CURRENT_TOC_OK_LOI_CLOUDFLARE</code></td><td>COMPLETED</td></tr><tr><td>REG-052<br><strong>Journal of Machine Learning Research</strong></td><td>保持已见表 —；网络首发新登记 46 条</td><td>0</td><td>0</td><td>0</td><td>0</td><td>46</td><td><code>OFFICIAL_PAGE_OK</code></td><td>COMPLETED</td></tr><tr><td>REG-082<br><strong>Evolutionary Computation</strong></td><td>Evolutionary Computation：MIT Press Direct 首页、期次目录与 34/3、34/4 在 curl、无头与有头 Playwright 下均为 Cloudflare 403，未能取得官方完整期证据。Cros</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_403_MIT_PRESS</code></td><td>DEGRADED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<p>本批无新 claim 的完整期次。</p>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<section class="issue" id="delta-reg-022"><h3>Geographical Analysis · 2026-V58-I4 · 差异 4 条</h3>
+<p>已见表期次出现目录差异，只列出增量，不重印整期。 原简报：<a href="../../../../releases/DAILY-20260922-121646-56e716e5/2026/09/2026-09-22_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC22%E7%BB%84.html">2026-09-22 第 22 组</a>（Commit_ID DAILY-20260922-121646-56e716e5）。</p>
+<article class="paper" id="REG-022-DELTA-001">
+<p class="kicker">Geographical Analysis · DELTA</p>
+<h3>M‐ SGWR : Multiscale Attribute‐Similarity and Geographically Weighted Regression</h3>
+<p>M. Naser Lessani; Zhenlong Li; Manzhu Yu; Helen Greatrex; Chan Shen</p>
+<dl>
+<div><dt>卷期</dt><dd>V58 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70058</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70058" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70058" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>M‐ SGWR : Multiscale Attribute‐Similarity and Geographically Weighted Regression</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70058 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The first law of geography is a cornerstone of spatial analysis, emphasizing that nearby locations tend to be more strongly related and similar. However, defining what constitutes “near” and “related” remains challenging because different phenomena operate across distinct spatial dimensions, including physical, social, and network‐based spaces. Conventional local regression models, such as GWR and MGWR, represent nearness and relatedness primarily through geographic proximity. In an era of globalization and digital connectivity, however, geographic proximity alone may not adequately characterize relationships among locations, as many phenomena are shaped by connections that extend beyond physical distance. To address this limitation, we propose a new model, termed M‐SGWR, that characterizes relationships among locations in two dimensions: geographic space and predictor‐specific attribute space. For each predictor, geographic and attribute‐similarity weight matrices are constructed separately and combined using an optimized parameter, , which determines their relative contributions to local model estimation. Analogous to the predictor‐specific bandwidths used in MGWR, the optimal varies across predictors, allowing M‐SGWR to identify geographically dominant, mixed, or attribute‐dominant relationships, including similarities among geographically distant locations. Results from two simulation experiments and one empirical application demonstrate that M‐SGWR consistently outperforms GWR, SGWR, and MGWR across the evaluated goodness‐of‐fit measures.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70058" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-DELTA-002">
+<p class="kicker">Geographical Analysis · DELTA</p>
+<h3>Capturing Non‐Linear Neighborhood Structure: An Autoencoder Approach to Census‐Based Dimensionality Reduction for Residential Differentiation</h3>
+<p>Alex Singleton; Owen Goodwin; Stef De Sabbata</p>
+<dl>
+<div><dt>卷期</dt><dd>V58 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70059</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70059" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70059" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Capturing Non‐Linear Neighborhood Structure: An Autoencoder Approach to Census‐Based Dimensionality Reduction for Residential Differentiation</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70059 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Dimensionality reduction is fundamental to applied spatial data analysis, condensing high‐dimensional indicators into parsimonious representations for mapping and modeling. Principal component analysis (PCA) remains a dominant approach, yet its linearity assumptions constrain its capacity to capture the complex, non‐linear dependencies characteristic of spatial socio‐economic data. We evaluate the effectiveness of autoencoders as a flexible, parametric alternative for constructing composite measures of neighborhood structure. Through encoder‐decoder architectures, AEs learn non‐linear representations that better reflect underlying data complexity, enable projection of new observations without refitting, and provide reconstruction‐based diagnostics that enhance transparency. We demonstrate the approach using small‐area data from the 2021 Census of England and Wales, evaluating how effectively AEs summarize spatial variability and recover composite dimensions of residential differentiation compared with PCA.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70059" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-DELTA-003">
+<p class="kicker">Geographical Analysis · DELTA</p>
+<h3>ML ‐ SAS : A Machine‐Learning‐Based Spatial Autocorrelation Statistic for Mixed‐Type Data</h3>
+<p>Woohyung Kim; Sang‐Il Lee</p>
+<dl>
+<div><dt>卷期</dt><dd>V58 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70062</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70062" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70062" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>ML ‐ SAS : A Machine‐Learning‐Based Spatial Autocorrelation Statistic for Mixed‐Type Data</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70062 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Existing measures of multivariate spatial autocorrelation often rely on covariance structures or fixed distances that are difficult to apply to nonlinear and mixed‐type attributes. This paper proposes the Machine‐Learning‐Based Spatial Autocorrelation Statistic (ML‐SAS), which combines a spatial weights matrix with an attribute‐similarity matrix learned from unsupervised random‐forest path proximities. Global and local statistics are defined within a generalized matrix‐correlation framework, with analytical randomization moments as theoretical references and rank‐based permutation tests for inference. Simulations assess correspondence with classical statistics, sensitivity to forest specifications and proximity definitions, null calibration, and local detection under continuous and nonlinear mixed‐type processes. Path‐based ML‐SAS was stable across the tested forest settings and less sensitive than terminal‐node proximity. Under the spatial null, the empirical probability of any rejection was 0.040. In a continuous multivariate design, ML‐SAS was more selective than Multivariate Local Geary. In a nonlinear mixed‐type design, adding a nominal attribute substantially increased recall and F1 relative to continuous‐only ML‐SAS, and leave‐one‐variable‐out analysis identified that attribute as the largest contributor to changes in the local similarity surface. In Dutch municipalities, adding ordered urbanity changed 23 local classifications. ML‐SAS provides a complementary framework for jointly analyzing continuous and categorical spatial attributes.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70062" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-DELTA-004">
+<p class="kicker">Geographical Analysis · DELTA</p>
+<h3>Scale‐Conditioned Geometry: How Measurement Resolution Induces Distance, Proximity, and Spatial Dependence</h3>
+<p>Eric Vaz</p>
+<dl>
+<div><dt>卷期</dt><dd>V58 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70061</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70061" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70061" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Scale‐Conditioned Geometry: How Measurement Resolution Induces Distance, Proximity, and Spatial Dependence</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70061 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Scale is central to inference in natural and social systems, and geography and ecology have treated it as an explicit object of theory for decades. This paper builds on that work with a formal view in which scale is a degree of freedom of description, parameterizing both the mappings between representations and the metric defining distance and neighborhood. Distance is induced by the representation and can change with resolution even when the underlying system is unchanged. In simulated autocorrelated fields aggregated across seven block sizes (30 Monte Carlo replications), Moran&#x27;s I declines by a factor of 3.4 while a correlation‐threshold range proxy remains comparatively stable. An explicit metric on the family of representations (Fused Gromov–Wasserstein) shows that scale and zoning are distinct, measurable directions. A change‐of‐support null describes the change expected from information loss under a single correlation structure; a mixed‐scale scenario departs from it at six of seven scales, which rejects that null without by itself establishing a change in coupling. Two observational datasets, each analyzed at a single support, show that the induced metric changes global and local dependence. These results motivate a scale‐explicit workflow that treats proximity and dependence as conditional on representation.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70061" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-022"><h3>Geographical Analysis · 网络首发 5 条</h3>
+<p>Geographical Analysis 当前官方目录为 Volume 59 Issue 1（January 2027）。该期仍可能增长，本轮只把相对账本新增条目登记为网络首发，不作为新完整期次。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-022-OF-001">
+<p class="kicker">Geographical Analysis · ONLINE_FIRST</p>
+<h3>The p‐Median Problem for Unified Location Modeling: A Strengthened Formulation</h3>
+<p>Zhen Lei; Ting L. Lei</p>
+<dl>
+<div><dt>卷期</dt><dd>V59 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70074</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70074" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70074" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The p‐Median Problem for Unified Location Modeling: A Strengthened Formulation</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70074 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Location‐allocation problems are central to spatial decision‐making in GIS and planning. Numerous location‐allocation models have emerged since the 1960s due to their wide use in geospatial analysis. Four models have been commonly recognized as the classic location‐allocation problems: the p‐median problem, the Simple Plant Location Problem (SPLP), the coverage location problem, and the p‐center problem. A somewhat surprising fact, historically, is that three of the four models can be reduced to one unifying location model (ULM): the p‐median problem. This unifying structure has been employed by GIS vendors to implement heuristic‐based generalized location problem solvers since the 1990s. In this article, we revisit the use of the p‐median problem as a ULM. We found that the conventional p‐median model cannot be used to solve the SPLP and LSCP correctly, and its formulation must be augmented appropriately. We also present a system of composable transforms in which the relevant ULM transforms are encapsulated as reusable units. Such a modular design allows the transforms to be studied, compared and even composed to form new transforms, uncovering the long‐standing issue over 40 years. Additionally, the problem transformation approach reduces development costs via its compositional design and facilitates location modeling.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70074" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-OF-002">
+<p class="kicker">Geographical Analysis · ONLINE_FIRST</p>
+<h3>Spatial Probability Impacts in Binary Response Models: Inference and Finite‐Sample Evidence</h3>
+<p>Mauricio Sarrias</p>
+<dl>
+<div><dt>卷期</dt><dd>V59 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70077</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70077" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70077" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatial Probability Impacts in Binary Response Models: Inference and Finite‐Sample Evidence</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70077 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Spatial probit models are useful for analyzing binary outcomes across interdependent regions, but their coefficients are not probability effects. This paper studies finite‐sample inference for probability impacts in a spatial Durbin probit model. We distinguish between scalar average direct, indirect, and total impacts, and region‐specific direct, spill‐in, and spill‐out effects. Using Monte Carlo experiments, we compare GMM, the Mendell–Elston (ME) approximate‐likelihood estimator, and Bayesian MCMC, together with delta‐method, simulation‐based, and posterior interval inference. The results show that average direct probability impacts are generally the most stable. Indirect and total impacts are more sensitive to strong spatial dependence, while region‐specific inference is less reliable than inference for scalar averages. No estimator uniformly dominates across designs. Simulation‐based intervals can improve coverage, but neither they nor Bayesian posterior intervals eliminate undercoverage in all designs. These results show that uncertainty propagation matters for impact inference and suggest complementing scalar average impacts with regional diagnostics when the spatial distribution of effects is central to the application.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70077" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-OF-003">
+<p class="kicker">Geographical Analysis · ONLINE_FIRST</p>
+<h3>Exact Inference for Local Multivariate Moran&#x27;s I and Geary&#x27;s c</h3>
+<p>Julie Le Gallo</p>
+<dl>
+<div><dt>卷期</dt><dd>V59 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70075</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70075" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70075" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Exact Inference for Local Multivariate Moran&#x27;s I and Geary&#x27;s c</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70075 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Multivariate Moran&#x27;s I and Geary&#x27;s c summarize joint spatial autocorrelation, but their local forms lack an analytic reference distribution. Each statistic, global or local, is a fixed multiple of a canonical quadratic form. Under a Gaussian null with known means, variances and cross‐correlation matrix , its exact law is a weighted sum of chi‐squares with weights proportional to the Kronecker product of the eigenvalues of and of the spatial kernel (from the symmetric part of the spatial weights matrix for Moran, the graph Laplacian for Geary), evaluable by Imhof&#x27;s method. The null variance scales with , so a naïve test assuming independent variables understates it and rejects at 8% to 9% against a nominal 5% level in Gaussian simulations. Without normality, the Moran statistics keep their null variance at known means and variances. In non‐Gaussian simulations at the 5% level, Moran tests are close to nominal size or conservative, whereas Geary tests over‐reject at known variances, so permutation remains preferable for Geary on heavy‐tailed data. Across 228 European regions, the naïve test yields 42 Benjamini–Hochberg‐adjusted local Moran discoveries at a nominal 5% level against 13 for the analytic plug‐in test.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70075" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-OF-004">
+<p class="kicker">Geographical Analysis · ONLINE_FIRST</p>
+<h3>Identification of Territorial Communities of Interest Partitions Using Dual Graphs</h3>
+<p>James Syme</p>
+<dl>
+<div><dt>卷期</dt><dd>V59 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70076</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70076" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70076" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Identification of Territorial Communities of Interest Partitions Using Dual Graphs</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70076 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Communities of interest (COIs) are foundational to democratic representation in territorial constituencies yet are often broadly‐ or un‐defined. The ambiguity of definition and process of community identification leaves practitioners, legal experts, and academics with relatively little clear empirical evidence from which to draw reliable conclusions, which leads to underrepresentation of communities in the redistricting process and districting algorithms. To help mitigate this problem, I combine Census block dual graphs of states with the Leiden community detection algorithm to develop a model of territorial COIs using assumptions derived from available statutory and academic definitions, and I introduce cohabitation frequency to improve the stability and reproducibility of COI maps generated using community detection algorithms. Census data are used to explore this approach, though the method is broadly extendable to a range of empirical characterizations of interest. The approach is validated through calibration to empirical communities and an exploration of reproducibility and stability. I end by demonstrating a use case for comparing redistricting plans. I find that this approach is a promising step in integrating COIs into computational redistricting that can also supporting practitioners&#x27; needs; however, work remains to quantify and characterize parameter uncertainty to improve its utility in redistricting.</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70076" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-022-OF-005">
+<p class="kicker">Geographical Analysis · ONLINE_FIRST</p>
+<h3>Generating a Spatial Pattern With Specific Moran&#x27;s I Value via Simple Optimization Problems</h3>
+<p>Hayato Nishi</p>
+<dl>
+<div><dt>卷期</dt><dd>V59 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1111/gean.70079</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70079" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1111/gean.70079" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-22 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Generating a Spatial Pattern With Specific Moran&#x27;s I Value via Simple Optimization Problems</strong></p><p class="abstract-meta">期刊：Geographical Analysis · DOI：10.1111/gean.70079 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Moran&#x27;s I is widely used to quantify spatial autocorrelation in spatial patterns. Despite its popularity and well‐established statistical properties, methods for generating spatial patterns conditioned on specific values of Moran&#x27;s I remain underexplored. This study presents efficient algorithms for generating spatial patterns with Moran&#x27;s I values that exactly match the predetermined targets. These algorithms can be implemented using standard optimization software, and several use cases are demonstrated. The presented examples enhance visual understanding of the properties of Moran&#x27;s I , including its difference from Geary&#x27;s .</p><p class="abstract-meta"><span class="evidence"><a href="https://onlinelibrary.wiley.com/doi/10.1111/gean.70079" rel="noopener noreferrer">官方论文页面</a><small>onlinelibrary.wiley.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-052"><h3>Journal of Machine Learning Research · 网络首发 46 条</h3>
+<p>JMLR Volume 27 仍为开放卷，官网未见 Volume 27 completed 公告；下列为官方卷目录相对账本新增条目，仅登记。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-052-OF-001">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Reward Compatibility: A Framework for Inverse RL</h3>
+<p>Filippo Lazzati; Mirco Mutti; Alberto Maria Metelli</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-0105</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0105.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Reward Compatibility: A Framework for Inverse RL</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We provide an original theoretical study of Inverse Reinforcement Learning (IRL) through the lens of reward compatibility, a novel framework to quantify the compatibility of a reward with the given expert’s demonstrations. Intuitively, a reward is more compatible with the demonstrations the closer the performance of the expert’s policy computed with that reward is to the optimal performance for that reward. This generalizes the notion of feasible reward set, the most common framework in the theoretical IRL literature, for which a reward is either compatible or not compatible. The grayscale introduced by the reward compatibility is the key to extend the realm of provably efficient IRL far beyond what is attainable with the feasible reward set: from tabular to large-scale MDPs. We analyze the IRL problem across various settings, including optimal and suboptimal expert’s demonstrations and both online and offline data collection. For all of these dimensions, we provide a tractable algorithm and corresponding sample complexity analysis, as well as various insights on reward compatibility and how the framework can pave the way to yet more general problem settings.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0105.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-002">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Decision-Dependent Stochastic Optimization: The Role of Distribution Dynamics</h3>
+<p>Zhiyu He; Saverio Bolognani; Florian Dörfler; Michael Muehlebach</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-0514</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0514.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Decision-Dependent Stochastic Optimization: The Role of Distribution Dynamics</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Distribution shifts have long been regarded as troublesome external forces that a decision-maker should either counteract or conform to. An intriguing feedback phenomenon termed decision dependence arises when the deployed decision affects the environment and alters the data-generating distribution. In the realm of performative prediction, this is encoded by distribution maps parameterized by decisions due to strategic behaviors. In contrast, we formalize an endogenous distribution shift as a feedback process featuring nonlinear dynamics that couple the evolving distribution with the decision. Stochastic optimization in this dynamic regime provides fertile ground to examine the various roles played by dynamics in the composite problem structure. To this end, we develop an online decision-making algorithm that both adapts to and shapes the dynamic distribution. Throughout the paper, we adopt a distributional perspective and demonstrate how this view facilitates characterizations of distribution dynamics and the optimality and generalization performance of the proposed algorithm. We showcase the theoretical results in an opinion dynamics context, where an opportunistic party maximizes the affinity of a population with evolving, polarized opinions, and in a recommender system scenario, featuring performance optimization with discrete distributions in the probability simplex.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0514.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-003">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Extensions of Robbins-Siegmund Theorem with Applications in Reinforcement Learning</h3>
+<p>Xinyu Liu; Zixuan Xie; Shangtong Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2392</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2392.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Extensions of Robbins-Siegmund Theorem with Applications in Reinforcement Learning</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">The Robbins-Siegmund theorem establishes the convergence of stochastic processes that are almost supermartingales and is one of the most commonly used approaches for analyzing stochastic iterative algorithms in stochastic approximation and reinforcement learning (RL). However, its original form has a significant limitation as it requires the zero-order term to be summable. In many important RL applications, this summable condition, however, cannot be met. This limitation motivates us to extend the Robbins-Siegmund theorem for almost supermartingales where the zero-order term is not summable, but only square-summable. In particular, we introduce a novel and mild assumption on the increments of the stochastic processes. This together with the square-summable condition enables an almost sure convergence to a bounded set. Additionally, we further provide almost sure convergence rates, high probability concentration bounds, and L^p convergence rates. We then apply the new results to stochastic approximation and RL. Notably, we obtain the first almost sure convergence rate, the first high probability concentration bound, and the first L^p convergence rate for Q-learning with linear function approximation.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2392.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-004">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies</h3>
+<p>Carles Balsells-Rodas; Toshiko Matsui; Pedro A.M. Mediano; Yixin Wang; Yingzhen Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2778</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2778.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Identifiability is central to the interpretability of deep latent variable models, ensuring parameterisations are uniquely determined by the data-generating distribution. However, it remains underexplored for deep regime-switching time series. We develop a general theoretical framework for multi-lag Regime-Switching Models (RSMs), encompassing Markov Switching Models (MSMs) and Switching Dynamical Systems (SDSs). For MSMs, we formulate the model as a temporally structured finite mixture and prove identifiability of both the number of regimes and the multi-lag transitions in a nonlinear-Gaussian setting. For SDSs, we establish identifiability of the latent variables up to permutation and scaling via temporal structure, which in turn yields conditions for identifiability of regime-dependent latent causal graphs (up to regime/node permutations). Our results hold in a fully unsupervised setting through architectural and noise assumptions that are directly enforceable via neural network design. We complement the theory with a flexible variational estimator that satisfies the assumptions and validate the results on synthetic benchmarks. Across real-world data sets from neuroscience, finance, and climate, identifiability leads to more trustworthy interpretability analysis, which is crucial for scientific discovery.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2778.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-005">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>A Detailed Survey of Machine Learning Interpretability through Feature Interactions and Additive Models</h3>
+<p>James Enouen; Yan Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-1976</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1976.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Detailed Survey of Machine Learning Interpretability through Feature Interactions and Additive Models</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Interpretability has gained an immense amount of popularity over the past decade, mostly riding the wake of neural networks’ impact on the field of machine learning. The growth in success and application of neural networks, as well as other blackbox machine learning approaches, in everyday life has led to a revitalized interest in understanding the blackbox models making those decisions. In this survey, we give a holistic coverage of the current state of the interpretability literature, focusing on a detailed coverage only for machine learning tasks and feature interaction methods like SHAP explanations, functional ANOVA, and the generalized additive model. We achieve this by first mapping out the many different subareas and paradigms under the larger umbrella of the Interpretability or XAI literature. We next isolate the scope of this survey and provide a detailed account of historical developments leading to the modern convergence of interpretability through feature interactions and interpretability through additive models. Finally, we conclude with a discussion of specific domains of application and with future directions for interpretability.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1976.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-006">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Test-Time Augmentation Meets Variational Bayes</h3>
+<p>Masanari Kimura; Howard Bondell</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-1603</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1603.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Test-Time Augmentation Meets Variational Bayes</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Data augmentation is known to contribute significantly to the robustness of machine learning models. In most instances, data augmentation is utilized during the training phase. Test-Time Augmentation (TTA) is a technique that instead leverages these data augmentations during the testing phase to achieve robust predictions. More precisely, TTA averages the predictions of multiple data augmentations of an instance to produce a final prediction. Although the effectiveness of TTA has been empirically reported, it can be expected that the predictive performance achieved will depend on the set of data augmentation methods used during testing. In particular, the data augmentation methods applied should make different contributions to performance. That is, it is anticipated that there may be differing degrees of contribution in the set of data augmentation methods used for TTA, and these could have a negative impact on prediction performance. In this study, we consider a weighted version of the TTA based on the contribution of each data augmentation. Some variants of TTA can be regarded as considering the problem of determining the appropriate weighting. We demonstrate that the determination of the coefficients of this weighted TTA can be formalized in a variational Bayesian framework. We also show that optimizing the weights to maximize the marginal log-likelihood suppresses candidates of unwanted data augmentations at the test phase.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1603.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-007">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Efficient Last-Iterate Convergence in Regret Minimization via Adaptive Reward Transformation</h3>
+<p>Hang Ren; Yulin Wu; Shuhan Qi; Jiajia Zhang; Xiaozhen Sun; Tianzi Ma; Xuan Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-2008</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-2008.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Efficient Last-Iterate Convergence in Regret Minimization via Adaptive Reward Transformation</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Regret minimization is a powerful method for finding Nash equilibria in Normal-Form Games (NFGs) and Extensive-Form Games (EFGs), but it typically guarantees convergence only for the average strategy. However, computing the average strategy requires significant computational resources or introduces additional errors, limiting its practical applicability. The Reward Transformation (RT) framework was introduced to regret minimization to achieve last-iterate convergence through reward function regularization. Its practical performance is sensitive to reference updates, regularization weights, and regret accumulation, which can lead to slow convergence and oscillations. Inspired by previous work, we propose an adaptive RT framework for RT Regret Matching (RTRM), RT Counterfactual Regret Minimization (RTCFR), and their variants. The framework dynamically selects reference strategies, adjusts RT weights to balance exploration and exploitation, and improves regret accumulation through discounting. Our analysis extends RTRM+ to the RTDRM family, proving an O(T^(-1/2)) best-iterate strategy-distance bound and last-iterate convergence for fixed regularized NFGs under summable positive-regret discounting. Local RT terms and laminar regret decomposition extend the analysis to EFGs, establishing fixed-subproblem convergence under reach and tree-coupling conditions and convergence of exact reference updates. Experiments on NFGs and EFGs demonstrate substantial improvements in exploitability over the tested baselines.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-2008.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-008">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise</h3>
+<p>Xiaochi Qian; Zixuan Xie; Xinyu Liu; Shangtong Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-2075</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-2075.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">This paper establishes, to our knowledge, the first almost sure convergence rate and the first maximal concentration bound with sub-Weibull tails for general contractive stochastic approximation algorithms with Markovian noise. As a corollary, we also obtain convergence rates in L^p. Key to our successes is a novel discretization of the mean ODE of stochastic approximation algorithms using intervals with diminishing (instead of constant) length. Applications yield the first almost sure convergence rate for Q-learning without count-based learning rates and the first maximal concentration bound for off-policy temporal difference learning, both with Markovian samples.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-2075.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-009">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Dual Filter: A Transformer-like Inference Architecture for Hidden Markov Models</h3>
+<p>Heng-Sheng Chang; Prashant G. Mehta</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-1125</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1125.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Dual Filter: A Transformer-like Inference Architecture for Hidden Markov Models</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">This paper presents a mathematical framework for causal nonlinear prediction in settings where observations are generated from an underlying hidden Markov model (HMM). Both the problem formulation and the proposed solution are motivated by the decoder-only transformer architecture, in which a finite sequence of observations (tokens) is mapped to the conditional probability of the next token. Our objective is not to construct a mathematical model of a transformer. Rather, our interest lies in deriving, from first principles, transformer-like architectures that solve the prediction problem for which the transformer is designed. The proposed framework is based on an original optimal control approach, where the prediction objective (MMSE) is reformulated as an optimal control problem. An analysis of the optimal control problem is presented leading to a fixed-point equation on the space of probability measures. To solve the fixed-point equation, we introduce the dual filter, an iterative algorithm that closely parallels the architecture of decoder-only transformers. These parallels are discussed in detail along with the relationship to prior work on mathematical modeling of transformers as transport on the space of probability measures. Numerical experiments are provided to illustrate the performance of the algorithm using parameter values typical of research-scale transformer models.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1125.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-010">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Concentration inequalities for leave-one-out cross-validation</h3>
+<p>Benny Avelin; Lauri Viitasaari</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2106</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2106.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Concentration inequalities for leave-one-out cross-validation</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">In this article we prove that estimator stability, together with a gradient-growth condition on the expected fitted loss, is enough to provide concentration bounds for leave-one-out cross-validation in a general framework. In particular, we provide concentration bounds beyond Lipschitz continuity assumptions on the loss or on the estimator. We obtain our results by relying on random variables with distribution satisfying the logarithmic Sobolev inequality, providing us a relatively rich class of distributions. We illustrate our method by considering several interesting examples, including linear regression, kernel density estimation, and stabilized/truncated estimators such as stabilized kernel regression.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2106.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-011">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>An Error Analysis of Implicit Score Matching-based Diffusion Models</h3>
+<p>Chenghao Li; Yuanyuan Lin; Yiqun Xiao; Xingqiu Zhao</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2159</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2159.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>An Error Analysis of Implicit Score Matching-based Diffusion Models</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We study implicit score matching-based diffusion models (ISM-Diffusion) for learning probability distributions. While implicit score matching has long been overlooked due to computational costs since it was first proposed in Hyvärinen (2005), it can be implemented with enhanced computational efficiency in diffusion models. We use rectified power unit (RePU)-activated neural networks to approximate the score function and its derivatives involved in the objective function. We derive a new score approximation result using deep RePU neural networks. One novelty of this result is that we establish Lipschitz continuity of the score approximation in both spatial and temporal variables. Moreover, we establish a non-asymptotic error bound for score estimation, which coincides with the minimax rate of nonparametric regression in the first-order Sobolev space. We also conduct error analysis for the distribution estimator of ISM-Diffusion in terms of total variation distance. To the best of our knowledge, our work is the first to provide an error analysis of implicit score matching-based diffusion models using RePU-activated neural networks. Simulation studies provide empirical evidence for the effectiveness of ISM-Diffusion and its relative stability at small early stopping times in the considered settings.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2159.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-012">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Multiple-surrogate-assisted distributed Poisson subsampling under measurement constraints</h3>
+<p>Junhao Shan; Lei Wang; Haiying Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-0195</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0195.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Multiple-surrogate-assisted distributed Poisson subsampling under measurement constraints</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Under measurement constraints, obtaining responses for massive datasets can be impractical. Response-free subsampling, while being effective in reducing cost, often sacrifices statistical efficiency. In practice, multiple surrogate variables are often available and can serve as proxies for the true response. To exploit this, we propose a multiple-surrogate-assisted distributed (MSAD) subsample estimator that combines information from multiple working models relating surrogates to covariates. We establish consistency and asymptotic normality of the MSAD estimator and show it attains substantially smaller asymptotic variance than estimators that ignore surrogates or rely on a single surrogate. For settings where the covariate dimension exceeds the subsample size, we adopt a decorrelated-score technique to mitigate the impact of slowly-converging nuisance-parameter estimators. We further derive an A-optimal response-free subsampling strategy and present a scalable two-step algorithm for its implementation. Simulations and a real-data example confirm the considerable efficiency gains and practical advantages of the proposed method.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0195.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-013">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration</h3>
+<p>Yuchen Hu; Xi Chen; Weidong Liu; Xiaojun Mao</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-0243</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0243.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochastic noise and data heterogeneity, leading to a longer transient time required to achieve linear speedup. In this paper, we propose a momentum-accelerated decentralized stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias induced by data heterogeneity and incorporates momentum techniques to enhance convergence performance. We analyze the convergence properties of the algorithm under both general nonconvex objectives and those satisfying the Polyak-Łojasiewicz (PL) condition. Our theoretical results show that the proposed method can eliminate the effects of data heterogeneity and reduce the additional stochastic variance introduced by decentralization. Specifically, our theory not only matches the optimal upper bounds established for the original algorithm but also explains how momentum, in the decentralized setting, mitigates the impact of network sparsity on stochastic-gradient noise. As a consequence, the transient time is reduced from O(n³(1-λ)⁻²) to O(max{n^(5/3)(1-λ)^(-4/3), n(1-λ)⁻²}) in the nonconvex case, and from Õ(n(1-λ)⁻¹) to Õ(max{n^(1/3)(1-λ)^(-2/3), (1-λ)⁻¹}) under the PL condition. We further validate our theoretical findings through simulation.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0243.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-014">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>When PINNs Go Wrong: Pseudo-Time Stepping Against Spurious Solutions</h3>
+<p>Sifan Wang; Shawn Koohy; Yiping Lu; Paris Perdikaris</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-1486</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1486.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>When PINNs Go Wrong: Pseudo-Time Stepping Against Spurious Solutions</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Physics-informed neural networks (PINNs) provide a promising machine learning framework for solving partial differential equations, but their training often breaks down on challenging problems, sometimes converging to physically incorrect solutions despite achieving small residual losses. This failure, we argue, is not merely an optimization difficulty. Rather, it reflects a fundamental weakness of the empirical PDE residual loss, which can admit trivial or spurious solutions during training. From this perspective, we revisit pseudo-time stepping, a technique that has recently shown strong empirical success in PINNs. We show that its main benefit is not simply to ease optimization; instead, when combined with collocation-point resampling, it helps reveal and avoid spurious solutions. At the same time, we find that the effectiveness of pseudo-time stepping depends critically on the choice of step size, which cannot be tuned reliably from the training loss alone. black To overcome this limitation, we propose an adaptive pseudo-time stepping strategy based on a Barzilai--Borwein-style finite-difference estimate of the local residual-operator scale, allowing the relaxation coefficient to adjust automatically during training without per-problem tuning of the pseudo step size. Across a diverse set of PDE benchmarks, the proposed method consistently improves both accuracy and robustness. Together, these findings provide a clearer understanding of why PINNs fail and suggest a practical pathway toward more reliable physics-informed learning.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1486.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-015">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Two-Channel Robust Kalman Temporal-Difference Learning under Drift and Contamination</h3>
+<p>Jiayan Chen; Weidong Liu; Xiaojun Mao</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-2195</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-2195.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Two-Channel Robust Kalman Temporal-Difference Learning under Drift and Contamination</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Online policy evaluation from streaming data is a central component of reinforcement learning, and the temporal-difference (TD) innovation is widely used as an update signal. This paper formulates an attribution problem within this setting: a large TD innovation may reflect reward drift, a genuine change in the reward mechanism, or reward contamination, an unreliable reward observation caused by outliers or heavy-tailed noise. Prior methods typically focus on one side of this ambiguity: adaptation-oriented methods may overreact to contaminated rewards, whereas robustness-oriented methods may underreact to genuine reward drift. We propose Two-Channel Robust Kalman Temporal-Difference learning (TC-RKTD), an online policy-evaluation method that separates plasticity from robustification through a process-side plasticity channel and a measurement-side Huberized Kalman correction. The process channel adapts to sustained innovation energy, while the measurement channel limits the influence of suspicious individual rewards. Under linear function approximation, we analyze the induced one-step robust recursion and establish covariance control and tracking guarantees. We further derive dynamic-regret bounds for a localized restarted variant. Controlled Markov reward process experiments demonstrate complementary channel responses and gains from combining them under mixed drift and contamination. Fixed-policy MuJoCo value estimation and a contextual decision benchmark further illustrate the method&#x27;s benefits and tradeoffs in application-oriented settings.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-2195.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-016">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Heavy-tailed Linear Bandits: Adversarial Robustness, Best-of-both-worlds, and Beyond</h3>
+<p>Canzhe Zhao; Shinji Ito; Shuai Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2141</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2141.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Heavy-tailed Linear Bandits: Adversarial Robustness, Best-of-both-worlds, and Beyond</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We study adversarial heavy-tailed linear bandit problems. Prior studies focus almost exclusively on stochastic regimes, with few exceptions limited to the special case of heavy-tailed multi-armed bandits (MABs) (Huang et al., 2022; Cheng et al., 2024; Chen et al., 2025). Nevertheless, these approaches face intrinsic barriers in linear settings, due either to assuming truncated non-negativity of the optimal arm&#x27;s losses or to the reliance on follow-the-regularized-leader (FTRL) with a log-barrier regularizer. In this work, we propose a general framework for adversarial heavy-tailed bandit problems, which performs FTRL over the loss estimates shifted by a bonus function. Via a delicate setup of the bonus function, we devise the first FTRL-type best-of-both-worlds (BOBW) algorithm for heavy-tailed MABs that does not require the truncated non-negativity assumption. Our algorithm achieves a regret upper bound that matches the corresponding regret lower bound in all factors in both the adversarial and stochastic regimes, improving upon the current best BOBW result in both regimes for heavy-tailed MABs without the truncated non-negativity assumption. We then extend our framework to the linear case, proposing the first algorithm for adversarial heavy-tailed linear bandits with finite arm sets. This algorithm achieves an Õ(d^(1/2)T^(1/ε)) regret, where d is the dimension of the arm feature vector and T is the time horizon, matching the current best-known worst-case regret in stochastic regimes. Moreover, we propose a general data-dependent learning rate, termed heavy-tailed noise aware stability-penalty matching (HT-SPM). We prove that HT-SPM guarantees BOBW regret bounds for general heavy-tailed bandit problems once certain conditions are satisfied. By using HT-SPM and, in particular, a variance-reduced linear loss estimator, we obtain the first BOBW result for heavy-tailed linear bandits.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2141.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-017">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Nested stochastic block model for simultaneously clustering networks and nodes</h3>
+<p>Nathaniel Josephs; Arash A. Amini; Marina Paez; Lizhen Lin</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-23-0948</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-0948.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Nested stochastic block model for simultaneously clustering networks and nodes</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We introduce the nested stochastic block model (NSBM) to cluster a collection of networks while simultaneously detecting communities within each network. NSBM has several appealing features including the ability to work on unlabeled networks with potentially different node sets, the flexibility to model heterogeneous communities, and the means to automatically select the number of classes for the networks and the number of communities within each network. This is accomplished via a Bayesian model, with a novel application of the nested Dirichlet process (NDP) as a prior to jointly model the between-network and within-network clusters. The dependency introduced by the network data creates nontrivial challenges for the NDP, especially in the development of efficient samplers. For posterior inference, we propose several Markov chain Monte Carlo algorithms including a standard Gibbs sampler, a collapsed Gibbs sampler, and two blocked Gibbs samplers that ultimately return two levels of clustering labels from both within and across the networks. Extensive simulation studies are carried out which demonstrate that the model provides very accurate estimates of both levels of the clustering structure. We also apply our model to two social network datasets that cannot be analyzed using any previous method in the literature due to the anonymity of the nodes and the varying number of nodes in each network.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-0948.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-018">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Manifold Learning with Sparse Regularised Optimal Transport</h3>
+<p>Stephen Zhang; Gilles Mordant; Tetsuya Matsumoto; Geoffrey Schiebinger</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-23-1079</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-1079.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Manifold Learning with Sparse Regularised Optimal Transport</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Manifold learning is a central task in modern statistics and data science. Many datasets (cells, documents, images, molecules) can be represented as point clouds embedded in a high dimensional ambient space, however the degrees of freedom intrinsic to the data are usually far fewer than the number of ambient dimensions. The task of detecting a latent manifold along which the data are embedded is a prerequisite for a wide family of downstream analyses. Real-world datasets are subject to noisy observations and sampling, so that distilling information about the underlying manifold is a major challenge. We propose a method for manifold learning that utilises a symmetric version of optimal transport with a quadratic regularisation that constructs a sparse and adaptive affinity matrix, that can be interpreted as a generalisation of the bistochastic kernel normalisation. Under a first order approximation of the potentials, we prove that the resulting kernel is consistent with a Laplace-type operator in the continuous limit, establish robustness to heteroskedastic noise and exhibit these results in numerical experiments. We identify a highly efficient computational scheme for computing this optimal transport for discrete data and demonstrate that it outperforms competing methods in a set of examples.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-1079.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-019">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Approximate Posterior Calibration</h3>
+<p>Tiffany (Tianhui) Cai; Philip Greengard; Ben Goodrich; Andrew Gelman</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-1165</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1165.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Approximate Posterior Calibration</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Bayesian inference is often implemented using approximations, which can yield interval estimates that are too narrow, not fully capturing the uncertainty in the posterior distribution. We address the question of how to adjust these approximate posteriors so that they appropriately capture uncertainty. We introduce two methods that extend simulation-based calibration checking (SBC) to widen approximate posterior uncertainty intervals to aim for marginal calibration. We demonstrate these methods in several experimental settings, and we discuss the challenge of calibration using posterior draws and also its use in hierarchical models.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1165.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-020">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Tensor Topic Modeling Via HOSVD</h3>
+<p>Yating Liu; Claire Donnat</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-0207</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0207.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Tensor Topic Modeling Via HOSVD</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">By representing documents as mixtures of latent topics, topic models have become a fundamental tool for analyzing high-dimensional count data across a wide range of applications. Recent work has demonstrated the computational and statistical efficiency of probabilistic Latent Semantic Indexing (pLSI)---a topic-modeling approach---for estimating both the topic and the document mixture matrices. However, these methods are not easily extendable to the incorporation of additional temporal, spatial, or document-specific information, thereby neglecting useful information in the analysis of spatial or longitudinal datasets that can be represented as tensors. Consequently, we introduce a tensor topic model based on a Tucker decomposition and develop a modified Higher-Order Singular Value Decomposition (HOSVD) estimator. Our approach leverages the multi-way structure of tensor data to jointly recover topic factors, cluster structure along each mode, and a low-dimensional core tensor that captures interactions among latent factors. We establish explicit entrywise ℓ₁ convergence rates for our estimator and characterize its statistical performance in high-dimensional settings. Experiments on synthetic data, as well as text, microbiome, and consumer purchase datasets, demonstrate that our method is both computationally efficient and capable of uncovering complex patterns across multiple dimensions that are hard to achieve with matrix-based approaches.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0207.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-021">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Nonlinear Causal Discovery through a Sequential Edge Orientation Approach</h3>
+<p>Stella Huang; Qing Zhou</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-1285</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1285.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Nonlinear Causal Discovery through a Sequential Edge Orientation Approach</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Recent advances have established the identifiability of a directed acyclic graph (DAG) under additive noise models (ANMs), spurring the development of various causal discovery methods. However, most existing methods make restrictive model assumptions, rely heavily on general independence tests, or require substantial computation. To address these limitations, we propose a sequential procedure to orient undirected edges in a completed partially DAG (CPDAG), representing an equivalence class of DAGs, by leveraging a pairwise additive noise model (PANM) to identify their causal directions. We prove that this procedure can recover the true causal DAG under certain identifiability conditions. Building on this result, we develop a novel constraint-based algorithm for learning causal DAGs under nonlinear ANMs. Given an estimated CPDAG, we sort undirected edges by their adherence to the PANM, which defines an evaluation order of the edges. To determine the edge direction, we devise a statistical test that compares the log-likelihood values, evaluated with respect to the competing directions, of a subgraph containing only the candidate nodes and their identified parents in the partial DAG. We further establish the structural learning consistency of our algorithm in the large-sample limit. Extensive experiments on synthetic and real-world data sets demonstrate that our method is computationally efficient, robust to model misspecification, and consistently outperforms many existing nonlinear DAG learning methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1285.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-022">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Conformalized Regression for Continuous Bounded Outcomes</h3>
+<p>Zhanli Wu; Fabrizio Leisen; F. Javier Rubio</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-1665</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1665.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Conformalized Regression for Continuous Bounded Outcomes</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Regression problems with continuous bounded outcomes frequently arise in statistical and machine learning applications, such as the analysis of rates and proportions. A central challenge in this setting is predicting the response at a new covariate value. Most of the existing literature has focused either on point prediction or on interval prediction based on asymptotic approximations. We develop conformal prediction intervals for bounded outcomes within the framework of transformation regression models, encompassing widely used models such as beta regression and logit-normal regression. We construct non-conformity scores based on model-aligned residuals and identify a quantile-residual score that is particularly well suited to bounded outcomes, bridging normalized conformal prediction and distributional conformal prediction. This score accounts for both the heteroscedasticity inherent in such data and the asymmetry that emerges near the boundaries of the response space. We establish marginal validity and asymptotic conditional validity for both full and split conformal prediction, holding under model misspecification. A comprehensive simulation study confirms that both methods empirically attain valid finite-sample coverage, including cases under model misspecification. A real-data application demonstrates their practical performance against bootstrap-based alternatives.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1665.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-023">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Beyond Cross-Validation: Adaptive Parameter Selection for Kernel-Based Gradient Descent</h3>
+<p>Xiaotong Liu; Yunwen Lei; Xiangyu Chang; Shao-Bo Lin</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2120</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2120.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Beyond Cross-Validation: Adaptive Parameter Selection for Kernel-Based Gradient Descent</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">This paper proposes a novel parameter selection strategy for kernel-based gradient descent (KGD) algorithms, integrating bias–variance analysis with the splitting method. We introduce empirical effective dimension to quantify iteration increments in KGD, deriving an adaptive parameter selection strategy that is implementable. Theoretical verifications are provided within the framework of learning theory. Using the recently developed integral operator approach, we rigorously demonstrate that KGD, equipped with the proposed adaptive parameter selection strategy, achieves the optimal generalization error bound and adapts effectively to different kernels, target functions, and error metrics. Consequently, this strategy showcases significant advantages over existing parameter selection methods for KGD.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2120.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-024">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Scale-invariant Optimal Sampling for Rare-events Data with Sparse Models</h3>
+<p>Jing Wang; HaiYing Wang; Qiang Zhang; Hao Helen Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2255</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2255.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Scale-invariant Optimal Sampling for Rare-events Data with Sparse Models</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Subsampling is effective in tackling computational challenges for massive data with rare events. Overly aggressive subsampling may adversely affect estimation efficiency, and optimal subsampling is essential to mitigate the information loss. However, existing optimal subsampling probabilities depend on data scales, and some scaling transformations may result in inefficient subsamples. This problem is more significant when there are inactive features, because their influence on the subsampling probabilities can be arbitrarily magnified by inappropriate scaling transformations. We tackle this challenge and introduce a scale-invariant optimal subsampling function in the context of sparse models, where inactive features are commonly assumed. Instead of focusing on estimating model parameters, we define an optimal subsampling function to minimize the prediction error, using adaptive lasso to outline the estimation procedure and study its theoretical guarantee. We first introduce the adaptive lasso estimator for rare-events data and establish its oracle properties, thereby validating the use of subsampling. Then we derive a scale-invariant optimal subsampling function that minimizes the prediction error of the inverse probability weighted (IPW) adaptive lasso. Finally, we present an estimator based on the maximum sampled conditional likelihood (MSCL) to further improve the estimation efficiency. We conduct numerical experiments using both simulated and real-world data sets to demonstrate the performance of the proposed methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2255.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-025">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>One-shot federated conformal prediction: Marginal and training-conditional guarantees</h3>
+<p>Pierre Humbert; Batiste Le Bars; Aurélien Bellet; Sylvain Arlot</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2713</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2713.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>One-shot federated conformal prediction: Marginal and training-conditional guarantees</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We study conformal prediction in the one-shot federated learning setting. The main goal is to compute marginally and training-conditionally valid prediction sets, at the server-level, in only one round of communication between the agents and the server. Using the quantile-of-quantiles family of estimators and split conformal prediction, we introduce a collection of computationally-efficient and distribution-free algorithms that satisfy the aforementioned requirements. Our approaches come from theoretical results related to order statistics (some of them new) and the analysis of the Beta-Beta distribution. We also prove upper bounds on the coverage of all proposed algorithms when the nonconformity scores are almost surely distinct. For algorithms with training-conditional guarantees, these bounds are of the same order of magnitude as those of the centralized case. Remarkably, this implies that, up to constants, our one-shot federated learning method incurs no loss in the asymptotic order of the coverage upper bound compared to the centralized case. Our experiments confirm that our algorithms return prediction sets with coverage and length similar to those obtained in a centralized setting.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2713.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-026">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Recommending Best Paper Awards for ML/AI Conferences via the Isotonic Mechanism</h3>
+<p>Garrett G. Wen; Buxin Su; Natalie Collina; Zhun Deng; Weijie Su</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-0182</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0182.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Recommending Best Paper Awards for ML/AI Conferences via the Isotonic Mechanism</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Machine learning and artificial intelligence conferences such as NeurIPS and ICML now regularly receive tens of thousands of submissions, posing significant challenges to maintaining the quality and consistency of the peer review process. This challenge is particularly acute for best paper awards, which are an important part of the peer review process, yet whose selection has increasingly become a subject of debate in recent years. In this paper, we introduce an author-assisted mechanism to facilitate the selection of best paper awards. Our method employs the Isotonic Mechanism for eliciting authors&#x27; assessments of their own submissions in the form of a ranking, which is subsequently utilized to adjust the raw review scores for optimal estimation of the submissions&#x27; ground-truth quality. We demonstrate that authors are incentivized to report truthfully when their utility is a convex additive function of the adjusted scores. To connect the theory to practice, we validate this convexity assumption using publicly accessible review data of ICLR from 2019 to 2023 and NeurIPS from 2021 to 2023 for a canonical observable utility, defined as the expected number of an author&#x27;s nominated papers selected for best paper awards. Crucially, in the special case where an author has a single quota---that is, may nominate only one paper---we prove that truthfulness holds even when the utility function is merely nondecreasing and additive. This finding represents a substantial relaxation of the assumptions required in prior work. For practical implementation, we extend our mechanism to accommodate the common scenario of overlapping authorship. Finally, simulation results demonstrate that our mechanism significantly improves the quality of papers selected for awards.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0182.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-027">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Optimal multiple-prediction-powered inference for convolution-smoothed quantile regression</h3>
+<p>Jialei Yu; Junhao Shan; Lei Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-1011</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1011.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Optimal multiple-prediction-powered inference for convolution-smoothed quantile regression</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">This paper develops a prediction-powered inference (PPI) framework for quantile regression by integrating convolution smoothing techniques and post-prediction inference. Within this framework, we propose a principled, data-adaptive weighting hierarchy (general-weighting, diagonal-weighting and scalar-weighting) to leverage single or multiple machine learning (ML) predictions of unknown quality for valid statistical inference. Under mild regularity conditions, the proposed PPI estimators are asymptotically normal without assumptions on the quality of the predictions. A unified minimization criterion based on the trace of the asymptotic covariance matrix is proposed to derive the optimal weighting schemes. By plugging in consistently estimated optimal weights, the resulting PPI estimators enjoy both safety and adaptivity. To address the finite-sample instability of weighting matrix estimation, we further propose ridge-regularization and sparsity-regularization methods. Extensive numerical experiments under both synthetic and highly realistic ML prediction settings, together with a real-data application, demonstrate the favorable performance of the proposed PPI estimators in terms of finite-sample efficiency and computational stability.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1011.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-028">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Adaptive Reparametrized Time for Score-Based Diffusion Sampling</h3>
+<p>Yilie Huang; Wenpin Tang; Xun Yu Zhou</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-2152</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-2152.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Adaptive Reparametrized Time for Score-Based Diffusion Sampling</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We study timestep allocation for score-based diffusion sampling, where the learned reverse-time dynamics is discretized on a finite grid. Uniform and hand-crafted schedules are standard, but their fixed, ad hoc prescriptions can be suboptimal. We propose Adaptive Reparameterized Time (ART), a continuous-time control formulation that learns a time change by treating sampling-clock speed as the control, so a uniform grid on the learned clock induces adaptive timesteps in diffusion time and a leading-order Euler error surrogate defines the allocation objective. To solve the resulting high-dimensional deterministic control problem, we introduce ART-RL, an auxiliary randomized Gaussian-policy formulation that turns schedule learning into continuous-time reinforcement learning. We prove ART-RL is equivalent to ART at optimality: the mean of the optimal Gaussian policy solves ART. We further establish policy evaluation and policy improvement characterizations and derive trajectory-based moment identities that yield implementable actor–critic updates. Experiments ranging from controlled low-dimensional settings to image generation show that ART-learned schedules, when plugged into existing samplers by changing only the timestep grid, consistently improve sample quality over strong baselines at matched budgets. The learned schedules also exhibit broad generalizability, transferring without retraining across sampling budgets, data sets, solvers, pipelines, and representation spaces.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-2152.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-029">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Data-Driven Stochastic Optimization with Dependent Data: Multiple Optimality Guarantees and Tractability</h3>
+<p>Bo Pan; Yafei Wang; Xiaotian Chang; Matthew Pietrosanu; Ting Li; Bei Jiang; Linglong Kong</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-23-1100</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-1100.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Data-Driven Stochastic Optimization with Dependent Data: Multiple Optimality Guarantees and Tractability</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We consider optimization for data-driven decision-making under uncertainty within a sample average approximation-based modelling paradigm, where samples are generated from a stationary stochastic process with the stationary distribution being the unknown true distribution. Given the data generation procedure that includes ergodic Markov chains and various types of autoregressive processes, we demonstrate that sample average approximation retains optimality with these correlated training samples. In particular, we derive conditions on the considered data-generating process, under which solutions of sample average approximations retain asymptotic optimality and enjoy finite-sample performance guarantees. While the sample average approximations obtained are tractable, learning the resulting surrogate optimizations can be computationally burdensome. To circumvent the numerical difficulty, we then propose a stochastic operator-splitting scheme, referring to a stochastic Krasnosel&#x27;skii–Mann iteration, that is easy to implement and highly parallelizable in solving sample average approximation with complicated forms of the objective function. We establish convergence rates and finite-sample error bounds for the iterates. More importantly, the proposed computational scheme has implications for several stochastic optimization paradigms and is suitable for parametric, non-parametric, and semi-parametric learning tasks.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-1100.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-030">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Distributionally Robust Approximation Property of Neural Networks</h3>
+<p>Mihriban Ceylan; David J. Prömel</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2564</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2564.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Distributionally Robust Approximation Property of Neural Networks</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">The universal approximation property uniformly with respect to weakly compact families of measures is established for several classes of neural networks. To that end, we prove that these neural networks are dense in Orlicz spaces, thereby extending classical universal approximation theorems even beyond the traditional L^p-setting. The covered classes of neural networks include widely used architectures like feedforward neural networks with non-polynomial activation functions, deep narrow networks with ReLU activation functions and functional input neural networks.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2564.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-031">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Generalization Bounds for Few-Shot Transfer Learning with Pretrained Classifiers</h3>
+<p>Tomer Galanti; Andras Gyorgy; Marcus Hutter</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-23-0929</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-0929.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Generalization Bounds for Few-Shot Transfer Learning with Pretrained Classifiers</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We study the ability of foundation models to learn representations for classification that are transferable to new, unseen classes. Recent results in the literature show that representations learned by a single classifier over many classes are competitive on few-shot learning problems with representations learned by special-purpose algorithms designed for such problems. We offer a theoretical explanation for this behavior based on the recently discovered phenomenon of class-feature-variability collapse, that is, that during the training of deep classification networks the feature embeddings of samples belonging to the same class tend to concentrate around their class means. More specifically, we show that the few-shot error of the learned feature map on new classes (defined as the classification error of the nearest class-center classifier using centers learned from a small number of random samples from each new class) is small in case of class-feature-variability collapse, under the assumption that the classes are selected independently from a fixed distribution. This suggests that foundation models can provide feature maps that are transferable to new downstream tasks, even with very few samples; to our knowledge, this is the first generalization guarantee for transfer learning that is applicable in the few-shot setting in the sense that the error bound can converge to zero even if the number of samples from the new classes remains bounded (as the number of training classes and samples increases and class-feature-variability collapse happens).</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/23-0929.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-032">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Bayesian Estimation of Causal Effects Using Proxies of a Latent Interference Network</h3>
+<p>Bar Weinstein; Daniel Nevo</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-1060</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1060.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Bayesian Estimation of Causal Effects Using Proxies of a Latent Interference Network</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Network interference occurs when treatments assigned to some units affect the outcomes of others. Traditional approaches often assume that the observed network correctly specifies the interference structure. However, in practice, researchers frequently only have access to proxy measurements of the interference network due to limitations in data collection or potential mismatches between measured networks and actual interference pathways. In this paper, we introduce a framework for estimating causal effects when only proxy networks are available. Our approach leverages a structural causal model that accommodates diverse proxy types, including noisy measurements, multiple data sources, and multilayer networks, and defines causal effects as interventions on population-level treatments. The latent nature of the true interference network poses significant challenges. To overcome them, we develop a Bayesian inference framework. We propose a Block Gibbs sampler with Locally Informed Proposals to update the latent network, thereby efficiently exploring the high-dimensional posterior space composed of both discrete and continuous parameters. The latent network updates are driven by information from the proxy networks, treatments, and outcomes. We illustrate the performance of our method through numerical experiments, demonstrating its accuracy in recovering causal effects even when only proxies of the interference network are available.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1060.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-033">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Elementary Analysis of Policy Gradient Methods</h3>
+<p>Jiacai Liu; Wenye Li; Ke Wei</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-1626</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1626.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Elementary Analysis of Policy Gradient Methods</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Projected policy gradient under the simplex parameterization, policy gradient and natural policy gradient under the softmax parameterization, are fundamental algorithms in reinforcement learning. There have been a flurry of recent activities in studying these algorithms from the theoretical aspect. Despite this, their convergence behavior is still not fully understood, even given the access to exact policy evaluations. In this paper, we focus on the discounted MDP setting and conduct a systematic study of the aforementioned policy gradient methods. Novel results have been obtained, including 1) global linear convergence of projected policy gradient for any constant step size, 2) sublinear convergence of softmax policy gradient for any constant step size, 3) global linear convergence of softmax natural policy gradient for any constant step size, 4) global linear convergence of entropy regularized softmax policy gradient for a wider range of constant step sizes than existing result, 5) tight local linear convergence rate of entropy regularized natural policy gradient, and 6) a new and concise local quadratic convergence rate of soft policy iteration without the assumption on the stationary distribution under the optimal policy. New and elementary analysis techniques have been developed to establish these results.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-1626.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-034">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Randomized Local Coordination for Decentralized Optimization</h3>
+<p>Ying Lin; Yao Kuang; Ahmet Alacaoglu; Michael Friedlander</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2286</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2286.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Randomized Local Coordination for Decentralized Optimization</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Decentralized optimization over networks is limited by communication rather than computation: standard proximal methods scale poorly because they may require global coordination at every iteration, and the per-iteration cost grows with the number of pairwise interactions. We propose a decentralized randomized proximal algorithm and a specialization to graph-guided regularizers that exploit the partial separability of the regularizer: at each iteration, every node independently samples one regularizer component and exchanges information only with the few other nodes that share it. The expected per-iteration communication is then a constant number of vectors, independent of the network&#x27;s size and topology. For graph-guided regularizers, the constant is exactly two. We prove Õ(ε⁻²) iteration complexity for convex objectives and, under strong convexity, O(ε⁻¹) to an ε-solution together with O(log(1/ε)) to a neighborhood. Experiments on synthetic and real-world data sets confirm both the rates and the order-of-magnitude reduction in communication.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2286.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-035">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>HardNet: Hard-Constrained Neural Networks with Universal Approximation Guarantees</h3>
+<p>Youngjae Min; Navid Azizan</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2409</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2409.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>HardNet: Hard-Constrained Neural Networks with Universal Approximation Guarantees</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Incorporating prior knowledge or specifications of input-output relationships into machine learning models has attracted significant attention, as it enhances generalization from limited data and yields conforming outputs. However, most existing approaches use soft constraints by penalizing violations through regularization, which offers no guarantee of constraint satisfaction, especially on inputs far from the training distribution—an essential requirement in safety-critical applications. On the other hand, imposing hard constraints on neural networks may hinder their representational power, adversely affecting performance. To address this, we propose HardNet, a practical framework for constructing neural networks that inherently satisfy hard constraints without sacrificing model capacity. Unlike approaches that modify outputs only at inference time, HardNet enables end-to-end training with hard constraint guarantees, leading to improved performance. To the best of our knowledge, HardNet is the first method that enables efficient and differentiable enforcement of more than one input-dependent inequality constraint. It allows unconstrained optimization of the network parameters using standard algorithms by appending a differentiable closed-form enforcement layer to the network’s output. Furthermore, we show that HardNet retains neural networks’ universal approximation capabilities. We demonstrate its versatility and effectiveness across various applications: learning with piecewise constraints, learning optimization solvers with guaranteed feasibility, and optimizing control policies in safety-critical systems.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2409.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-036">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Symplectic Representations of Legendre Dynamics</h3>
+<p>Robert Simon Fong; Gouhei Tanaka; Kazuyuki Aihara</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-3200</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3200.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Symplectic Representations of Legendre Dynamics</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Modern learning systems act on internal representations of data, yet how these representations encode underlying physical or statistical structure is often left implicit. In physics, symplecticity keeps Hamiltonian systems faithful to their phase-space geometry. Recent learning methods impose such geometric structure either in the dynamics or through training losses. Here we ask a different question: what would it mean for the representation itself to obey a symplectic conservation law? We pose this representation-level constraint through Legendre duality: the relation p = dψ(q) between primal and dual coordinates, which in exponential family models is the information-geometric pairing of natural and expectation parameters. We formalize Legendre dynamics as stochastic processes whose trajectories remain on Legendre graphs, where the evolving primal-dual parameters stay Legendre dual. We show that this class includes linear time-invariant Gaussian process regression and Ornstein-Uhlenbeck dynamics. Geometrically, we characterize the symplectomorphisms of cotangent bundles that preserve all Legendre graphs. We show that these maps are exactly cotangent lifts of base diffeomorphisms followed by exact fibre translations. This gives an explicit normal form for Legendre-preserving representation updates. Dynamically, we prove that the normal form is realized by Hamiltonians that are at most linear in the momentum. This realization principle is used to construct linear and nonlinear Hamiltonian Symplectic Reservoirs (SR) whose recurrent updates preserve Legendre graphs by construction. This is the only normal form that preserves Legendre duality, so the architecture follows from the invariant. Numerical experiments confirm the normal-form identities and compare Legendre preserving Hamiltonian SRs with linear symplectic and standard reservoir baselines.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3200.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-037">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Invariant Robust Estimation for Sparse Tucker Tensor Models under Heavy-Tailed Distributions</h3>
+<p>Xiaoyu Zhang; Zhiyun Fan; Wenyang Zhang; Di Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-1938</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1938.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Invariant Robust Estimation for Sparse Tucker Tensor Models under Heavy-Tailed Distributions</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Sparse Tucker tensor models are useful for high-dimensional multiway data, but existing nonconvex methods typically rely on light-tailed assumptions and may be sensitive to the non-identifiability of Tucker factorizations. This paper develops an invariant robust tensor gradient descent method for sparse Tucker estimation when both covariates and noise may be heavy-tailed, and establishes statistical guarantees for heavy-tailed sparse Tucker linear and logistic regression. The key idea is to robustify gradients only after a normalization that removes arbitrary Tucker scalings, and to enforce sparsity using tensor-level mode-wise row scores rather than raw factor rows. As a result, the proposed updates are compatible with equivalent Tucker representations and the induced tensor iterates are invariant to the chosen parameterization. We prove local linear convergence under population curvature and normalized robust gradient stability conditions, with a statistical error floor that avoids artificial Tucker condition-number factors. For Tucker linear regression, we obtain non-asymptotic error bounds under finite-moment covariates and noise; the resulting heavy-tail exponent is shown to be minimax optimal. For Tucker logistic regression, bounded residuals yield a root-n local refinement rate under suitable covariate moment conditions. Simulations and an EEG time--frequency classification example demonstrate the benefits of combining robustness, intrinsic sparsity, and representation-invariant Tucker updates.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-1938.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-038">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>cyclinbayes: Bayesian Causal Discovery with Linear Non-Gaussian Directed Acyclic and Cyclic Graphical Models</h3>
+<p>Robert Lee; Raymond K. W. Wong; Yang Ni</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-0709</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0709.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>cyclinbayes: Bayesian Causal Discovery with Linear Non-Gaussian Directed Acyclic and Cyclic Graphical Models</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">We introduce cyclinbayes, an open-source R package for discovering linear causal relationships with both acyclic and cyclic structures. The package employs scalable Bayesian approaches with spike-and-slab priors to learn directed acyclic graphs (DAGs) and directed cyclic graphs (DCGs) under non-Gaussian noise. A central feature of cyclinbayes is comprehensive uncertainty quantification, including posterior edge inclusion probabilities, posterior probabilities of network motifs, and posterior probabilities over entire graph structures. Our implementation addresses two limitations in existing software: (1) while methods for linear non-Gaussian DAG learning are available in R and Python, they generally lack proper uncertainty quantification, and (2) reliable implementations for linear non-Gaussian DCGs remain scarce. The package implements computationally efficient hybrid MCMC algorithms that scale to large data sets. Beyond uncertainty quantification, we propose a new decision-theoretic approach to summarize posterior samples of graphs, yielding principled point estimates based on posterior expected loss such as posterior expected structural Hamming distance and structural intervention distance. The package, supplementary material, and a tutorial are available on GitHub at https://github.com/roblee01/cyclinbayes.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0709.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-039">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence</h3>
+<p>Yuxing Liu; Lesi Chen; Luo Luo</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-26-0921</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0921.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">This paper studies decentralized optimization problem, where the local function on each node is an average of a finite set of convex smooth functions with a convex but possibly nonsmooth regularizer. We propose an efficient stochastic variance reduced first-order proximal method that allows different nodes to establish their stochastic local gradient estimators with different mini-batch sizes per iteration. For the strongly convex objective, we prove our methods enjoy the sharper upper complexity bounds that depend on the global condition numbers, tightening the previous results that only rely on the local ones. We further extend our idea to solve the general convex problem, also achieving the tighter upper complexity bounds that depend on the global smoothness parameters. Moreover, we perform numerical experiments to validate the advantage of proposed methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/26-0921.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-040">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>A Moment-Assisted Approach for Improving Subsampling-Based MLE with Large-Scale Data</h3>
+<p>Miaomiao Su; Qihua Wang; Ruoyu Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-1272</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1272.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Moment-Assisted Approach for Improving Subsampling-Based MLE with Large-Scale Data</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">The maximum likelihood estimation is computationally demanding for large datasets, particularly when the likelihood function includes integrals. Subsampling can reduce the computational burden, but it often results in efficiency loss. This paper proposes a moment-assisted subsampling (MAS) method that can improve the estimation efficiency of existing subsampling-based maximum likelihood estimators. The motivation behind this approach stems from the fact that sample moments can be efficiently computed even if the sample size of the whole data set is huge. Through the generalized method of moments, the proposed method incorporates informative sample moments of the whole data. The MAS estimator can be computed rapidly and is asymptotically normal with an asymptotic variance no larger in Loewner order than that of the corresponding plain estimator without incorporating sample moments of the whole data. The asymptotic variance of the proposed estimator depends on the specific sample moments incorporated. We derive the optimal moment that minimizes the resulting asymptotic variance in terms of Loewner order. When an estimated optimal moment is used and n²/N→∞, both MAS estimators attain the asymptotic efficiency of the whole data-based maximum likelihood estimator under either uniform or nonuniform subsampling, where n and N denote the subsample and whole-data sample sizes, respectively. When the subsample size is small, the MAS estimator still can achieve a faster convergence rate than the plain subsampling estimator, but may not be asymptotically normal. We derive the explicit asymptotic distribution of the MAS estimator and propose an inference procedure tailored to this case. Numerical results demonstrate the promising performance of the proposed method in both estimation and computational efficiency compared with existing subsampling methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1272.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-041">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Probably Approximately Correct Federated Learning</h3>
+<p>Xiaojin Zhang; Anbu Huang; Lixin Fan; Qiang Yang</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-24-1799</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1799.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Probably Approximately Correct Federated Learning</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Federated learning (FL) is a decentralized learning framework that prioritizes privacy, utility, and efficiency. Determining how to balance these three objectives is important for reliable federated learning. Can the trade-off be formulated as a multi-objective optimization problem to minimize utility loss and training cost while limiting privacy leakage? Exploring the Pareto frontier can require many evaluations. We introduce FedPAC, a framework that uses probably approximately correct (PAC) learning to study this trade-off in terms of sample complexity. For a fixed protection mechanism, step size, and distortion budget, we formulate the choice of a client&#x27;s sample size as a single-objective optimization problem. We bound the expected reconstruction fidelity of a specified attack on a single message in terms of gradient distortion and the attack&#x27;s matching residual. When the distortion meets the reconstruction constraint, we give a sufficient sample size to control the gap between protected population loss and unprotected empirical loss after one update. We also derive a separate lower bound on the number of correctly labeled, independent and identically distributed examples needed for a robust PAC classification guarantee at a prescribed test radius.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/24-1799.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-042">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Error Bounds and Optimal Schedules for Masked Diffusions with Factorized Approximations</h3>
+<p>Hugo Lavenant; Giacomo Zanella</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2766</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2766.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Error Bounds and Optimal Schedules for Masked Diffusions with Factorized Approximations</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Recently proposed generative models for discrete data, such as Masked Diffusion Models (MDMs), exploit conditional independence approximations to reduce the computational cost of popular Auto-Regressive Models (ARMs), at the price of some bias in the sampling distribution. We study the resulting computation-vs-accuracy trade-off, providing general error bounds (in relative entropy) that depend only on the average number of tokens generated per iteration and are independent of the data dimensionality (i.e.\ sequence length), thus supporting the empirical success of MDMs. We then investigate the gain obtained by using non-constant schedule sizes (i.e.\ varying the number of unmasked tokens during the generation process) and identify the optimal schedule as a function of a so-called information profile of the data distribution, thus allowing for a principled optimization of schedule sizes. We define methods directly as sampling algorithms and do not use classical derivations as time-reversed diffusion processes, leading to simple and transparent proofs.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2766.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-043">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>LocalKMeans: Convergence of Lloyd’s Algorithm with Distributed Local Iterations</h3>
+<p>Harsh Vardhan; Heng Zhu; Avishek Ghosh; Arya Mazumdar</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-2787</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2787.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>LocalKMeans: Convergence of Lloyd’s Algorithm with Distributed Local Iterations</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">In this paper, we analyze the classical K-means alternating-minimization algorithm, also known as Lloyd&#x27;s algorithm (Lloyd, 1956), for a mixture of Gaussians in a data-distributed setting that incorporates local steps. Assuming unlabeled data distributed across multiple machines, we propose an algorithm, LocalKMeans, that performs Lloyd&#x27;s algorithm in parallel in the machines by running its iterations on local data, synchronizing only every L of such local steps. We characterize the cost of these local iterations against the non-distributed setting, and show that the price paid for the local steps is a higher required signal-to-noise ratio. While local iterations were theoretically studied in the past for gradient-based learning methods, the analysis of unsupervised learning methods is more involved, owing to the presence of latent variables, e.g. cluster identities, than that of an iterative gradient-based algorithm. To obtain our results, we adapt a virtual iterate method to work with a non-convex, non-smooth objective function, in conjunction with a tight statistical analysis of Lloyd steps. Experimental results on a variety of datasets support our theoretical findings.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-2787.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-044">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation</h3>
+<p>Yihang She; Andrew Blake; Clement Atzberger; Adriano Gualandi; Srinivasan Keshav</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-3154</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3154.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Physically meaningful representations are essential for Earth Observation (EO), yet existing physical models are often simplified and incomplete, leading to discrepancies between simulation and observations that hinder reliable forward model inversion. Common approaches to EO inversion either ignored this incompleteness or relied on case-specific preprocessing. Recent methods use physics-informed autoencoders but depend on auxiliary variables that are difficult to interpret and multiple regularizers that are difficult to balance. We propose Physics-Informed Low-Rank Augmentation (PILA), a framework that augments incomplete physical models using a learnable low-rank residual to improve flexibility, while remaining close to governing physics. We evaluate PILA on two EO inverse problems involving diverse physical processes: forest radiative transfer inversion from optical remote sensing; and volcanic deformation inversion from GNSS displacement data. Across domains, PILA yields more accurate and interpretable physical variables. For forest spectral inversion, it improves species separation and, compared to ground measurements, reduces prediction errors by 40-71% relative to the state-of-the-art. For volcanic deformation, PILA&#x27;s recovery of variables captures a major inflation event at the Akutan volcano in 2008, and estimates source depth, volume change, and displacement patterns consistent with prior studies that required substantial preprocessing. Finally, we analyse the effects of model rank, observability, and physical priors. Using synthetic data in a controlled setting, we further demonstrate the effectiveness of PILA&#x27;s low-rank augmentation design, suggesting PILA may offer a general pathway for inverting incomplete physical models beyond Earth Observation.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3154.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-045">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Enhancing Causal Effect Estimation with Diffusion-Generated Data</h3>
+<p>Li Chen; Xiaotong Shen; Wei Pan</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-0717</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0717.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Enhancing Causal Effect Estimation with Diffusion-Generated Data</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">Estimating causal effects from observational data is challenging due to missing counterfactual outcomes and the potential presence of unmeasured confounding. We propose Augmented Causal Effect Estimation (ACEE), a proxy-assisted framework that leverages conditional diffusion models to generate synthetic counterfactual outcomes for causal effect estimation. ACEE represents latent confounding through estimable proxy variables learned from the observed data and introduces a proxy sufficiency condition under which treatment effects are identified by conditioning on observed covariates and these proxies, thereby relaxing classical ignorability without requiring valid instrumental variables. In the binary treatment setting, ACEE estimates potential-outcome response functions by Monte Carlo averages of diffusion-generated samples, and we further propose a nearest-neighbor residual bias-correction procedure to improve robustness when synthetic outcomes are imperfect. We also extend ACEE to total causal effect estimation in directed acyclic graphs by propagating interventions through a topological ordering using a sequence of nodewise conditional diffusion models. We establish convergence results as the learned conditional generative models approach the true conditional distributions, and show that the bias-corrected estimator remains consistent under weaker fidelity requirements. Empirically, simulations, ablation experiments, and benchmark studies demonstrate that ACEE provides accurate and stable estimates in complex regimes with nonlinear relationships and heteroscedastic noise. An implementation of ACEE is available at https://github.com/Cheems7019/ACEE.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-0717.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-052-OF-046">
+<p class="kicker">Journal of Machine Learning Research · ONLINE_FIRST</p>
+<h3>Spectral Representation-based Reinforcement Learning</h3>
+<p>Chenxiao Gao; Haotian Sun; Na Li; Dale Schuurmans; Bo Dai</p>
+<dl>
+<div><dt>卷期</dt><dd>V27 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>N/A</dd></div>
+<div><dt>PII</dt><dd>jmlr-v27-25-3174</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3174.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 2026-12-22 12:04 CST · 论文身份与出版状态证据</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spectral Representation-based Reinforcement Learning</strong></p><p class="abstract-meta">期刊：Journal of Machine Learning Research · 摘要来源：已核验来源</p><p class="abstract-body">In real-world applications with large state and action spaces, reinforcement learning (RL) typically employs function approximation to represent core components like the policies, value functions, and dynamics models. Although powerful approximations such as neural networks offer great expressiveness, they often present theoretical ambiguities, suffer from optimization instability and exploration difficulty, and incur substantial computational costs in practice. In this paper, we introduce the perspective of spectral representations as a solution to address these difficulties in RL. Stemming from the spectral decomposition of the transition operator, this framework yields an effective abstraction of the system dynamics for subsequent policy optimization while also providing a clear theoretical characterization. We reveal how to construct spectral representations for transition operators that possess linear structures, latent variable structures, or energy-based structures, each of which leads to a different learning method for extracting spectral representations from data. Notably, each of these learning methods realizes an effective RL algorithm under this framework. We also provably extend this spectral view to partially observable MDPs. Finally, we validate these algorithms on 27 state-based and 8 pixel-based tasks from the DeepMind Control Suite, as well as on HumanoidBench, where they achieve performance comparable or superior to current state-of-the-art model-free and model-based baselines. Our code is publicly released at https://spectral-rl.github.io.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.jmlr.org/papers/v27/25-3174.html" rel="noopener noreferrer">官方论文页面</a><small>www.jmlr.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>Geographical Analysis</strong>：已见表 2026-V58-I4 差异复核 4 条，不重印整期。</li><li><strong>Journal of Machine Learning Research</strong>：已见表 — 保持；网络首发新登记 46 条。</li><li><strong>Evolutionary Computation</strong>：官方目录未完整取得，基线/已见表 2026-V34-I2 保持，本批无新题名可提示。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>Geographical Analysis（REG-022）：Geographical Analysis：官方 Current Issue（Playwright 两遍，HTTP 200）为 Volume 59 Issue 1，封面 January 2027，目录含 Issue Information，上一期链接指向已简报的 2026-V58-I4，两遍 DOI 集合稳定（14 条，含 Issue Information）。封面月晚于扫描日，且 2026-12-21 仍有论文首次发表并归入该期，List of Issues 仍被 Cloudflare 403 阻断，不能证明该期已停止增长，故保持候选 2026-V59-I1，不 claim。相对账本新登记网 源健康 <code>OFFICIAL_CURRENT_TOC_OK_LOI_CLOUDFLARE</code>，结果 COMPLETED。</li><li>Journal of Machine Learning Research（REG-052）：Journal of Machine Learning Research：官方 Volume 27 目录 HTTP 200，列出 285 篇。官网 News 最近完成公告仍为 2026.03.02：Volume 26 completed; Volume 27 began。Volume 28 返回 404。开放卷只登记，不 claim。相对账本新登记 46 篇，已知抑制 239 篇。基线 2025-V26 按不回溯规则保持未简报。 源健康 <code>OFFICIAL_PAGE_OK</code>，结果 COMPLETED。</li><li>Evolutionary Computation（REG-082）：Evolutionary Computation：MIT Press Direct 首页、期次目录与 34/3、34/4 在 curl、无头与有头 Playwright 下均为 Cloudflare 403，未能取得官方完整期证据。Crossref ISSN 1063-6560 仅作发现：Volume 34 条目相对账本新增 0 条，已知抑制 14 条。不得根据 Crossref 卷期号 claim 2026-V34-I3。本刊 DEGRADED，retry_flag 保持 true。基线 2026-V34-I2 尚未简报，按不回溯规则保持。 源健康 <code>OFFICIAL_403_MIT_PRESS</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-045 job 71（PENDING，due_on=2026-08-15）、REG-076 job 86（PENDING，due_on=2026-08-16）、REG-077 job 87（PENDING，due_on=2026-08-17）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 22 组任务。有界对账 4 项：job 71 REG-045（PENDING）；job 86 REG-076（PENDING）；job 87 REG-077（PENDING）；job 58 REG-017（FAILED_RETRYABLE）。四项均非本组期刊，保持原状态。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-21，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 22 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=23，并将 schedule_reconciled_through 推进到 2026-12-22。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>265acc93-ebfe-4e46-b298-fa452bfb5cae</code></li>
+<li>Commit ID：<code>DAILY-20261222-120417-265acc93</code></li>
+<li>Brief ID：<code>DAILY-20261222</code></li>
+<li>去重抑制：268 · 增量复核：4 · 对账任务：4 · 官方源失败计数：1 · 降级期刊：1 · 勘误撤稿：0</li>
+<li>正式期刊：REG-022、REG-052、REG-082 · 本批 claim 无</li>
+<li>下一次计划扫描日：2026-12-23（第 23 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 23</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 0/0 · 网络首发摘要 51/51</li>
+</ul></details>
+<p><img src="assets/2026-12-22_GIS-AI期刊每日摘要_第22组.png" width="1600" height="900" alt="第22组每日摘要图：3刊，有更新2，新完整期0，正式论文0，归期0，网络首发51，降级1，重复抑制268"></p>
+</section>
+</main>
+</body>
+</html>

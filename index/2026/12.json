@@ -1,5 +1,5 @@
 {
-  "brief_count": 21,
+  "brief_count": 22,
   "briefs": [
     {
       "brief_id": "DAILY-20261201",
@@ -885,7 +885,7 @@
       "release_summary_image": "releases/DAILY-20261221-115736-17e599dd/2026/12/assets/2026-12-21_GIS-AI期刊每日摘要_第21组.png",
       "report": "2026/12/2026-12-21_GIS-AI期刊每日轮检简报_第21组.html",
       "scheduled_date": "2026-12-21",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 21 组共检查 3 种正式期刊；确认 1 个新完整期次、40 篇正式论文（含归期 40 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 92 条，重复抑制 270 条。新完整期为 Soft Computing claim 2026-V30-I12（40 篇，归期 40 篇）。Computers & Geosciences 基线 2026-V212 尚未简报，按不回溯规则保持；Artificial Intelligence 基线 2026-V355 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-21_GIS-AI期刊每日摘要_第21组.png",
       "summary_image_sha256": "41cd310aa942d26cbe54e7e71056571ea2602e580b83878b6678f0f9b83332c1",
@@ -903,6 +903,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 21 组",
       "updated_at": "2026-12-21T12:02:37.038364+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261222",
+      "commit_id": "DAILY-20261222-120417-265acc93",
+      "completed_run_date": "2026-12-22",
+      "counts": {
+        "changed_journals": 2,
+        "complete_issues": 0,
+        "degraded_sources": 1,
+        "formal_articles": 0,
+        "formal_assignments": 0,
+        "journals": 3,
+        "online_first_updates": 51
+      },
+      "format": "HTML",
+      "group_id": 22,
+      "html_sha256": "07155a5062ec6d0dcdd87882fae3ae31104ca35190984334a7a9b9162d00275e",
+      "index_anchor": "brief-DAILY-20261222",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-22",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-22_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC22%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261222-120417-265acc93/2026/12/2026-12-22_GIS-AI期刊每日轮检简报_第22组.html",
+      "release_summary_image": "releases/DAILY-20261222-120417-265acc93/2026/12/assets/2026-12-22_GIS-AI期刊每日摘要_第22组.png",
+      "report": "2026/12/2026-12-22_GIS-AI期刊每日轮检简报_第22组.html",
+      "scheduled_date": "2026-12-22",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 22 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 4 篇；登记网络首发/在编新条目 51 条，重复抑制 268 条。Geographical Analysis 已见表 2026-V58-I4 保持；Journal of Machine Learning Research 基线 2025-V26 尚未简报，按不回溯规则保持；Evolutionary Computation 基线 2026-V34-I2 尚未简报，按不回溯规则保持。差异复核 4 条见正文。其中 1 种期刊因官方源问题降级完成。",
+      "summary_image": "2026/12/assets/2026-12-22_GIS-AI期刊每日摘要_第22组.png",
+      "summary_image_sha256": "d9513951201d614d4d486ac84bb595e3465da69cd7d6bce6fe8957672cdfc839",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261222-G22",
+          "coverage_month": "2026-12",
+          "group": 22,
+          "scheduled_date": "2026-12-22",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261222-G22",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 22 组",
+      "updated_at": "2026-12-22T12:04:53.391137+08:00"
     }
   ],
   "level": "MONTH",
@@ -971,6 +1014,9 @@
     ],
     "2026-12-21": [
       "ROUTINE-20261221-G21"
+    ],
+    "2026-12-22": [
+      "ROUTINE-20261222-G22"
     ]
   },
   "schema_version": "2.1",
@@ -1163,9 +1209,18 @@
       "logical_date": "2026-12-21",
       "report": "2026/12/2026-12-21_GIS-AI期刊每日轮检简报_第21组.html",
       "scheduled_date": "2026-12-21"
+    },
+    "ROUTINE-20261222-G22": {
+      "anchor": "brief-DAILY-20261222",
+      "brief_id": "DAILY-20261222",
+      "commit_id": "DAILY-20261222-120417-265acc93",
+      "completed_run_date": "2026-12-22",
+      "logical_date": "2026-12-22",
+      "report": "2026/12/2026-12-22_GIS-AI期刊每日轮检简报_第22组.html",
+      "scheduled_date": "2026-12-22"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-21",
+  "updated_date": "2026-12-22",
   "year": 2026
 }
