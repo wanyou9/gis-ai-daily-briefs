@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Wed, 23 Dec 2026 13:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 03:40:06 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -95,7 +95,79 @@
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
-    <item>
+  <item>
+    <title>2026-09-28 · 第 28 组 · PE&amp;RS / Applied Intelligence（10 篇）</title>
+    <itunes:title>2026-09-28 · 第 28 组（10 篇）</itunes:title>
+    <description>本期为 2026-09-28 第 28 组日报，逐篇播报 10 篇带摘要论文：Photogrammetric Engineering &amp; Remote Sensing 6 篇（ELFFNet 变化检测、土壤高光谱结合 Sentinel-2 估算水分、FastPro-Gaussian 正射影像生成、无人机激光雷达与摄影测量沙丘监测对比、地形变化感知卫星立体高度估计、室内停车场点云上采样模型对比），Applied Intelligence 4 篇（GenPot 生成式蜜罐、肺炎检测性能与可解释性基准、签名增强图谱波动率预测、ITCD 时序插补）。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>PE&amp;RS 6 篇、Applied Intelligence 4 篇，共 10 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/SYvBVDOJ2k" length="10238267" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-28</guid>
+    <pubDate>Mon, 28 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:14:13</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-25 · 第 25 组 · Journal of Combinatorial Optimization（5 篇）</title>
+    <itunes:title>2026-09-25 · 第 25 组（5 篇）</itunes:title>
+    <description>本期为 2026-09-25 第 25 组日报，逐篇播报 5 篇带摘要的 Journal of Combinatorial Optimization 论文：广义谢尔宾斯基图分形的和式全邻点可区别着色、最短最长路图定向、共享单车再平衡的不确定性感知多目标优化（巴塞罗那 518 站）、最少停靠次数问题的分支定价、最大线性排列的精确与近似算法。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>Journal of Combinatorial Optimization 5 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/KUOMd4EG4G" length="4169500" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-25</guid>
+    <pubDate>Fri, 25 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:05:47</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-23 · 第 23 组 · Machine Learning（8 篇）</title>
+    <itunes:title>2026-09-23 · 第 23 组（8 篇）</itunes:title>
+    <description>本期为 2026-09-23 第 23 组日报，逐篇播报 8 篇带摘要的 Machine Learning 正式期次论文：在线持续图学习中的随机表示、交叉验证模型选择的无分布偏差界与学习空间、面向分类的方程发现 EDC、帕累托最优反事实解释 P2CE、生成式分布预测 GDP、表格自监督学习的无标签数据选择、神经概率电路、基于图像的强化学习想象轨迹异常检测（AUROC 0.853）。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>Machine Learning 8 篇带摘要正式期次论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/SuH6co8HbT" length="7486006" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-23</guid>
+    <pubDate>Wed, 23 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:10:23</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-22 · 第 22 组 · Geographical Analysis（5 篇）</title>
+    <itunes:title>2026-09-22 · 第 22 组（5 篇）</itunes:title>
+    <description>本期为 2026-09-22 第 22 组日报，逐篇播报 5 篇带摘要的 Geographical Analysis 论文：软件编码决策如何隐蔽并约束关键分析判断（空间扫描统计量复现失败追溯）、基于空间分布相似性的经济活动聚类（巴西中西部 272 个农业综合企业活动）、网络约束时空扫描统计量识别地理流热点、功能区分类中的一致性与兼容性、多成员选区与代表制尺度。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>Geographical Analysis 5 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/xUzYxJztgV" length="4834682" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-22</guid>
+    <pubDate>Tue, 22 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:06:42</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-21 · 第 21 组 · Soft Computing（5 篇）</title>
+    <itunes:title>2026-09-21 · 第 21 组（5 篇）</itunes:title>
+    <description>本期为 2026-09-21 第 21 组日报，逐篇播报 5 篇带摘要的 Soft Computing 论文：BSLMM 融合情感分析、大语言模型与多准则决策的产品创新框架、Yager 概率分布否定的信息论分析、双耳节拍音频监管策略的 Fermatean 模糊多准则评估、MV 代数中的弱 Z 圆圈理想、云端遥感评估干旱对植被健康影响。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>Soft Computing 5 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/COM8r7HrIE" length="3529395" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-21</guid>
+    <pubDate>Mon, 21 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:04:54</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-15 · 第 15 组 · The VLDB Journal（4 篇）</title>
+    <itunes:title>2026-09-15 · 第 15 组（4 篇）</itunes:title>
+    <description>本期为 2026-09-15 第 15 组日报，逐篇播报 4 篇带摘要的 The VLDB Journal 正式分配篇目：ResidualPlanner+ 可扩展矩阵机制、PrivMDC 多维相关性范围查询、基于大语言模型的表格概念模式推断（GeSI / EmSI）、面向交通预测的高效提示学习 SimpleST。本期另有若干条目因暂无摘要未作介绍。</description>
+    <itunes:summary>The VLDB Journal 4 篇正式分配篇目逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/UTEQ2fLHXe" length="3659485" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-15</guid>
+    <pubDate>Tue, 15 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:05:04</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>2026-09-13 · 第 13 组 · Transactions in GIS / WIREs Data Mining and Knowledge Discovery / GeoHealth（47 篇）</title>
     <itunes:title>2026-09-13 · Transactions in GIS / WIREs DMKD / GeoHealth（47 篇）</itunes:title>
     <description>本期播报《Transactions in GIS》14 篇、《WIREs Data Mining and Knowledge Discovery》23 篇、《GeoHealth》10 篇带摘要正式论文，共 47 篇：少样本高光谱分类 FS-MambaDiff；LiDAR 树种自动检测；垃圾收集点选址 SCAN；输电网结构演化；损毁建筑三维形态诊断；S 曲线耦合元胞自动机模拟城市经济；XGBoost-GeoShapley 碳平衡与城市韧性；澳门网络使用与城市功能；多边形约束多源地理编码；ANN-SGCCA 生态约束城市增长；街景影像雨水口重建；格网人口产品滑坡暴露尺度依赖；路侧扫描智能路径；RNMV-TFormer 城市功能区预测；呼吸系统疾病时空风险；芝加哥树冠与死亡率；重金属与自闭症综述；瓦伦西亚高温死亡空间异质性；移动健康追踪与新发传染病；气候健康模型空间尺度；城市化与老龄化的环境因素；非洲脑膜炎带气候因素；地球科学与环境公正；母亲血清硝酸盐与出生结局；地球健康十年调查倡议；气候变暖与中国全因死亡；西尼罗病毒可解释预测 DVI；24 小时个人热暴露差异；抑郁症多模态 AI 综述；医学影像隐私保护联邦学习综述；大语言模型与医疗研究；大语言模型幻觉缓解综述；RF-AHP 混合范式综述；血液动力学物理信息神经网络；本体对齐综述；花粉粒图像数据库综述；野火遥感早期发现综述；大模型智能体综述；数字营销消费者行为分析综述；糖尿病视网膜病变数据综述；老年护理跌倒检测综述；复制粘贴篡改检测基准；以人为本数字主权综述；AI 驱动生物医学统计转型；医学信息融合综述；大模型检索增强生成综述；区块链以患者为中心医疗体系综述。本期另含网络首发与无摘要条目，未纳入播报。</description>
@@ -116,18 +188,6 @@
     <guid isPermaLink="false">gisai-audio-2026-09-12</guid>
     <pubDate>Sat, 12 Sep 2026 02:40:00 +0800</pubDate>
     <itunes:duration>00:16:13</itunes:duration>
-    <itunes:author>GIS-AI 日报</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-<item>
-    <title>2026-09-11 · 第 11 组 · 应用空间分析与政策 / 知识与信息系统（15 篇）</title>
-    <itunes:title>2026-09-11 · 应用空间分析与政策 / 知识与信息系统（15 篇）</itunes:title>
-    <description>本期播报《Applied Spatial Analysis and Policy》9 篇与《Knowledge and Information Systems》6 篇带摘要正式论文，共 15 篇：风险地形建模的空间分辨率效应（32 个瑞典城市）；巴厘岛疫情前后游客情感（398 万条推特）；科伦坡多中心形态与基础设施脆弱性；波兰市镇内部迁移与失业（2004—2023）；撒哈拉以南非洲五岁以下儿童生长迟缓与低体重；G7 环境可持续性时间规制（MiniROCKET+PCA+DML）；埃塞俄比亚血红蛋白地理空间小域估计；欧洲地区 ICT 与可持续社会经济目标；建成环境类型与儿童独立出行的方法比较；残障友好视角下城市包容性关注与满意度；流式推理与知识图谱综述；法律信息抽取综述；少样本异常检测与分类 FADScr；非连续数据 TFCG 分布自动对比优化；符号网络极化社区定位。本期另有 210 条无摘要正式期次条目与 10 条网络首发条目，未纳入播报。</description>
-    <itunes:summary>应用空间分析与政策 / 知识与信息系统（15 篇）</itunes:summary>
-    <enclosure url="https://aka.doubaocdn.com/s/RA2MJN02vl" length="15943724" type="audio/mpeg"/>
-    <guid isPermaLink="false">gisai-audio-2026-09-11</guid>
-    <pubDate>Fri, 11 Sep 2026 02:40:00 +0800</pubDate>
-    <itunes:duration>00:22:09</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
