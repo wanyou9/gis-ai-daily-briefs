@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Tue, 22 Dec 2026 14:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:30:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,18 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-23 · 第 23 组 · Geoinformatica / Machine Learning / IEEE TEVC（76 篇）</title>
+    <itunes:title>2026-12-23 · 第 23 组（76 篇）</itunes:title>
+    <description>本期为 2026-12-23 第 23 组日报，逐篇播报 76 篇带摘要的正式期次论文：Geoinformatica 24 条正式期次条目中 23 篇带摘要（多维动态网格数据库架构、GeoKG-PTM 轨迹生成、点云零水印、不规则域炮孔布置、物理约束风场超分辨率、障碍感知分层划分、轨迹生成隐私攻击综述、多标签城市功能分类、PINN 船舶轨迹预测、多粒度时空流模式、分布式三维地理配准、k²树最近邻连接、AI 模型用于矢量数据分析、信誉双拍卖群智感知、MoRAL 移动预测、农机作业模式识别、TIM 多模态农机分类、POI 轨迹生成拷贝诊断、社交媒体多模态评估、k²-MS 栅格结构、AIS 水下噪声模型、视角旋转地理定位、细粒度人口估计等）；Machine Learning 11 篇（MIV 头少样本迁移、R2-NAIM 不平衡表格、MRD-shield 联邦中毒检测、动量收敛极限、DINOv2 火焰检测、类别翻转提升建模、分布因果生成学习器等）；IEEE Transactions on Evolutionary Computation 42 篇（31 篇正式期次 + 11 条 DELTA 差异复核，涵盖多任务语义遗传编程、代理辅助进化、多目标神经架构搜索、质量多样性优化、进化超图学习、符号回归语义库、模糊多因子优化等）。本期另有 26 条网络首发（IEEE TEVC 25 条、Machine Learning 1 条）按既定口径不播报，1 条勘误无摘要未作介绍。</description>
+    <itunes:summary>Geoinformatica 23 篇、Machine Learning 11 篇、IEEE Transactions on Evolutionary Computation 42 篇，共 76 篇带摘要正式期次论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/79ZoRdNgvw" length="84531139" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>01:57:24</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026-12-22 · 第 22 组 · Geographical Analysis 2026-V58-I4（4 篇）</title>
     <itunes:title>2026-12-22 · Geographical Analysis 差异复核（4 篇）</itunes:title>
