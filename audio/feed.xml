@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 03:40:06 +0800</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 16:20:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,18 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-24 · 第 24 组 · IEEE TPAMI 2026-V48-I12 / Evolutionary Intelligence 2026-V19-I6（161 篇）</title>
+    <itunes:title>2026-12-24 · 第 24 组（161 篇）</itunes:title>
+    <description>本期为 2026-12-24 第 24 组日报，含两个新完整期次：IEEE Transactions on Pattern Analysis and Machine Intelligence 2026 年第 48 卷第 12 期（正式归期 142 篇带摘要论文）与 Evolutionary Intelligence 2026 年第 19 卷第 6 期（19 篇带摘要论文），共 161 篇逐篇播报：先说中文题目（附英文原题），再讲研究问题、方法与技术路线、主要结果（保留原文数值与单位）与作者陈述的意义。按既定口径，本期另登记的网络首发条目（IEEE TPAMI 88 条、Remote Sensing of Environment 30 条、Evolutionary Intelligence 4 条）不播报，1 条无摘要正式条目未作介绍，期刊统计、发布与降级说明、审计勘误、期刊总览与主题路线等非学术内容一律跳过。</description>
+    <itunes:summary>IEEE TPAMI 2026-V48-I12 142 篇、Evolutionary Intelligence 2026-V19-I6 19 篇，共 161 篇带摘要正式期次论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/McX2ybzKqt" length="168712717" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>03:54:19</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026-12-23 · 第 23 组 · Geoinformatica / Machine Learning / IEEE TEVC（76 篇）</title>
     <itunes:title>2026-12-23 · 第 23 组（76 篇）</itunes:title>
