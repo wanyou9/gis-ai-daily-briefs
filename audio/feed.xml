@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 11:04:20 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 17:24:09 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,18 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-25 · 第 25 组 · 网络首发专辑（83 条登记，含摘要 2 篇）</title>
+    <itunes:title>2026-12-25 · 第 25 组（2 篇）</itunes:title>
+    <description>本期为 2026-12-25 第 25 组日报。该组无新完整期次，登记网络首发条目 83 条：ISPRS Journal of Photogrammetry and Remote Sensing 64 条、Journal of Combinatorial Optimization 16 条、International Journal on Artificial Intelligence Tools 3 条。按已确认的新口径，网络首发纳入播报，逐篇播报其中带已入库摘要的 2 篇 International Journal on Artificial Intelligence Tools 网络首发论文：《推进大语言模型的检索增强生成：设计权衡、可靠性与评估的结构化技术综述》（RAG 的七维设计框架与失效机制）与《生成对抗网络用于稀有事件模拟中的合成数据增广》（Credit Card Fraud 2025 数据集，LightGBM 分类，准确率 0.975、精确率 0.995、召回率 0.956、F1 0.975、ROC-AUC 0.999）。其余 81 条网络首发条目暂无已入库摘要，未作介绍；期刊统计、发布与降级说明、审计勘误等非学术内容一律跳过。</description>
+    <itunes:summary>网络首发专辑：International Journal on Artificial Intelligence Tools 2 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/15VzUUUVra" length="2633186" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:03:39</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026-12-24 · 第 24 组 · IEEE TPAMI 2026-V48-I12 / Evolutionary Intelligence 2026-V19-I6（161 篇）</title>
     <itunes:title>2026-12-24 · 第 24 组（161 篇）</itunes:title>
