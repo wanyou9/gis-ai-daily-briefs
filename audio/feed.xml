@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 10:12:08 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 10:59:02 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -104,6 +104,18 @@
     <guid isPermaLink="false">gisai-audio-2026-12-17</guid>
     <pubDate>Thu, 17 Dec 2026 12:40:00 +0800</pubDate>
     <itunes:duration>00:21:47</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-01（下）· 第 1 组 · Statistics in Medicine（56 篇）</title>
+    <itunes:title>2026-10-01 · 第 1 组（下集，56 篇）</itunes:title>
+    <description>本期为 2026-10-01 第 1 组日报音频概览的下集，覆盖第 57 至第 112 篇，共 56 篇带摘要正式期次论文，全部出自 Statistics in Medicine，逐篇先报中文题目（附英文原题），再讲研究问题、方法与技术路线、主要结果（保留原文数值与单位）与作者陈述的意义。内容覆盖因果推断中的协变量平衡方法比较、低秩矩阵迁移学习、多层与联合模型、贝叶斯自适应试验设计、中介分析与孟德尔随机化、时变 ROC 曲线与动态预测等主题。本期日报另有 42 条摘要缺失或重复的地球信息科学学报条目，按不编造原则未作介绍。</description>
+    <itunes:summary>2026-10-01 第 1 组下集：Statistics in Medicine 后 56 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/ep65X8dYiw" length="41999926" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-01-part2</guid>
+    <pubDate>Thu, 01 Oct 2026 12:30:00 +0800</pubDate>
+    <itunes:duration>00:58:20</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
