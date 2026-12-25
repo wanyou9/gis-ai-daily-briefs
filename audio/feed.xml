@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 17:24:09 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 03:37:33 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -128,6 +128,18 @@
     <guid isPermaLink="false">gisai-audio-2026-10-01-part2</guid>
     <pubDate>Thu, 01 Oct 2026 12:30:00 +0800</pubDate>
     <itunes:duration>00:58:20</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-04（上） · 第 4 组 · ISPRS International Journal of Geo-Information（上集 96 篇）</title>
+    <itunes:title>2026-10-04（上） · 第 4 组（96 篇）</itunes:title>
+    <description>本期为 2026-10-04 第 4 组共 192 篇可播报论文的上集，逐篇介绍第 1 至第 96 篇，主要为 ISPRS International Journal of Geo-Information 2026 年正式与指派论文，内容涵盖美丽中国目标评估、街景绿量与心理健康、地形保真水墨风格迁移、城市生态安全格局脆弱性、农村居民点演变、考古遗址预测、城市形态与性能关联、地铁客流预测、触觉地图、行人安全、数字孪生岸线、视觉定位与建图、地理空间问答、应急与能源设施选址、犯罪与出行预测等方向。每篇均先说中文题目，再讲研究问题、方法与结果数值及作者陈述的意义；该组另有 48 条无摘要或暂无可核验摘要的条目未作介绍。下集将覆盖第 97 至第 192 篇。</description>
+    <itunes:summary>第 4 组上集：96 篇带摘要论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/xauH2oRoJW" length="39003159" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-04-part1</guid>
+    <pubDate>Sun, 04 Oct 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:54:10</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
