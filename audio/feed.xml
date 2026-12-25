@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 10:59:02 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 11:04:20 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -116,6 +116,18 @@
     <guid isPermaLink="false">gisai-audio-2026-10-01-part2</guid>
     <pubDate>Thu, 01 Oct 2026 12:30:00 +0800</pubDate>
     <itunes:duration>00:58:20</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-02 · 第 2 组 · Journal of Statistical Software（5 篇）</title>
+    <itunes:title>2026-10-02 · 第 2 组（5 篇）</itunes:title>
+    <description>本期为 2026-10-02 第 2 组日报，逐篇播报 5 篇带摘要的 Journal of Statistical Software 正式期次论文：CausalQueries 用于在二值节点上构建、更新与查询因果模型的 R 包（主分层与因果类型识别、Stan 更新、因果查询）；nonprobsvy 面向非概率抽样的 R 包（基于模型预测、逆概率加权与双重稳健估计，含分析与自助法方差估计）；asgl 面向惩罚分位数、线性与逻辑回归的 Python 包（含多种自适应惩罚权重估计）；BACE 在有界因变量模型中做模型平均的 gretl 包；OGBoost 有序回归梯度提升的 Python 包（在 17 个公开数据集的一致性指数上全部最优）。本期其余条目按既定口径未纳入播报。</description>
+    <itunes:summary>Journal of Statistical Software 5 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/kZI7r0VK4G" length="3415293" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-02</guid>
+    <pubDate>Fri, 02 Oct 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:04:45</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
