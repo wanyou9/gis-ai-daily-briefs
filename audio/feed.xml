@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 16:20:00 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 10:12:08 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -104,6 +104,30 @@
     <guid isPermaLink="false">gisai-audio-2026-12-17</guid>
     <pubDate>Thu, 17 Dec 2026 12:40:00 +0800</pubDate>
     <itunes:duration>00:21:47</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-01（上）· 第 1 组 · Computational Intelligence / Statistics in Medicine（56 篇）</title>
+    <itunes:title>2026-10-01 · 第 1 组（上集，56 篇）</itunes:title>
+    <description>本期为 2026-10-01 第 1 组日报。日报共登记 154 篇带摘要的正式期次论文，其中 42 条（地球信息科学学报专题条目）在源页面的摘要字段重复且与各自题名不符，无法忠实播报，按不编造原则未纳入；其余 112 篇分上下两集播报，本集为上集，覆盖第 1 至第 56 篇，逐篇先报中文题目（附英文原题），再讲研究问题、方法与技术路线、主要结果（保留原文数值与单位）与作者陈述的意义。本期涉及 Computational Intelligence 与 Statistics in Medicine 两个期刊，其中 6 篇在原文中标注为已撤稿，播报时已逐条说明。下集将覆盖第 57 至第 112 篇。</description>
+    <itunes:summary>2026-10-01 第 1 组上集：Computational Intelligence / Statistics in Medicine 前 56 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/Sizfhyk8dB" length="43184527" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-01-part1</guid>
+    <pubDate>Thu, 01 Oct 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:59:58</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-09-30 · 第 30 组 · Artificial Intelligence Review（7 篇）</title>
+    <itunes:title>2026-09-30 · Artificial Intelligence Review（7 篇）</itunes:title>
+    <description>本期为 2026-09-30 第 30 组日报，逐篇播报 7 篇带摘要的 Artificial Intelligence Review 正式期次论文：多智能体任务与运动规划趋势分析综述；面向链路预测的多层网络嵌入学习；人工智能驱动的家庭电力负荷预测挑战、方法与未来方向；以深度学习赋能医疗 5.0 的技术、趋势与未来方向；大语言模型生成人物画像中的偏差与期望；跨多样硬件平台的大语言模型压缩评估；自动驾驶汽车网络攻击的生成式人工智能防御技术综述。本期其余条目按既定口径（网络首发一律不播、无摘要条目不编造）未纳入播报。</description>
+    <itunes:summary>Artificial Intelligence Review 7 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/iAyDpIezV0" length="6341843" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-09-30</guid>
+    <pubDate>Wed, 30 Sep 2026 12:00:00 +0800</pubDate>
+    <itunes:duration>00:08:48</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
