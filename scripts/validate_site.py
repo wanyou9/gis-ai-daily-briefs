@@ -10,6 +10,7 @@ from collections import defaultdict
 from datetime import date
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -27,6 +28,31 @@ class Links(HTMLParser):
 
 def brief_date(brief):
     return brief.get('logical_date', brief.get('date', ''))
+
+
+def heading_texts(path_text):
+    """Return (title texts, h1 texts) of an HTML page."""
+    class Headings(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.titles, self.h1s, self.stack = [], [], []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ('title', 'h1'):
+                self.stack.append([tag, []])
+
+        def handle_data(self, data):
+            if self.stack:
+                self.stack[-1][1].append(data)
+
+        def handle_endtag(self, tag):
+            if self.stack and self.stack[-1][0] == tag:
+                _, parts = self.stack.pop()
+                (self.titles if tag == 'title' else self.h1s).append(''.join(parts).strip())
+
+    parser = Headings()
+    parser.feed(path_text)
+    return parser.titles, parser.h1s
 
 
 def validate(root):
@@ -186,6 +212,17 @@ def validate(root):
         check(f'{y}/index.html' in home_links, f'index.html: missing year {y}')
         year_links = links(f'{y}/index.html')
         check('../index.html' in year_links, f'{y}/index.html: missing home link')
+        # Year page title/h1 must name this year (a copied previous-year template keeps the old year).
+        try:
+            titles, h1s = heading_texts((root / f'{y}/index.html').read_text(encoding='utf-8'))
+        except OSError:
+            titles, h1s = [], []
+        for label, texts in (('title', titles), ('h1', h1s)):
+            check(len(texts) == 1, f'{y}/index.html: expected exactly one {label}, found {len(texts)}')
+            for text in texts:
+                found = set(re.findall(r'(?<!\d)(?:19|20)\d{2}(?!\d)', text))
+                check(y in found, f'{y}/index.html: {label} does not contain year {y}: {text!r}')
+                check(found <= {y}, f'{y}/index.html: {label} names another year {sorted(found - {y})}: {text!r}')
         for p in shards:
             check(f'{Path(p).stem}/index.html' in year_links, f'{y}/index.html: missing month {Path(p).stem}')
     return errors
