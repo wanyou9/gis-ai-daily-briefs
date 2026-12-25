@@ -1,5 +1,5 @@
 {
-  "brief_count": 24,
+  "brief_count": 25,
   "briefs": [
     {
       "brief_id": "DAILY-20261201",
@@ -1014,7 +1014,7 @@
       "release_summary_image": "releases/DAILY-20261224-120232-db9c7e72/2026/12/assets/2026-12-24_GIS-AI期刊每日摘要_第24组.png",
       "report": "2026/12/2026-12-24_GIS-AI期刊每日轮检简报_第24组.html",
       "scheduled_date": "2026-12-24",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 24 组共检查 3 种正式期刊；确认 2 个新完整期次、162 篇正式论文（含归期 161 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 118 条，重复抑制 245 条。新完整期为 IEEE Transactions on Pattern Analysis and Machine Intelligence claim 2026-V48-I12（143 篇，归期 142 篇）；Evolutionary Intelligence claim 2026-V19-I6（19 篇，归期 19 篇）。Remote Sensing of Environment 基线 2026-V340 尚未简报，按不回溯规则保持。其中 1 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-24_GIS-AI期刊每日摘要_第24组.png",
       "summary_image_sha256": "626b788aee9c971be06d251629d230c01c66fbba61b1051fdd315482132a6211",
@@ -1032,6 +1032,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 24 组",
       "updated_at": "2026-12-24T12:05:18.789706+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261225",
+      "commit_id": "DAILY-20261225-115734-feb39c2f",
+      "completed_run_date": "2026-12-25",
+      "counts": {
+        "changed_journals": 3,
+        "complete_issues": 0,
+        "degraded_sources": 3,
+        "formal_articles": 0,
+        "formal_assignments": 0,
+        "journals": 3,
+        "online_first_updates": 83
+      },
+      "format": "HTML",
+      "group_id": 25,
+      "html_sha256": "3c890e2abc8849515c6dd934fe0f389c46e28652a93bad6fc914f3afb390a255",
+      "index_anchor": "brief-DAILY-20261225",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-25",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-25_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC25%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261225-115734-feb39c2f/2026/12/2026-12-25_GIS-AI期刊每日轮检简报_第25组.html",
+      "release_summary_image": "releases/DAILY-20261225-115734-feb39c2f/2026/12/assets/2026-12-25_GIS-AI期刊每日摘要_第25组.png",
+      "report": "2026/12/2026-12-25_GIS-AI期刊每日轮检简报_第25组.html",
+      "scheduled_date": "2026-12-25",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 25 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 83 条，重复抑制 276 条。ISPRS Journal of Photogrammetry and Remote Sensing 基线 2026-V236 尚未简报，按不回溯规则保持；International Journal on Artificial Intelligence Tools 已见表 2026-V35-I5 保持；Journal of Combinatorial Optimization 已见表 2026-V52-I4 保持。其中 3 种期刊因官方源问题降级完成。",
+      "summary_image": "2026/12/assets/2026-12-25_GIS-AI期刊每日摘要_第25组.png",
+      "summary_image_sha256": "e44e1265d631a160aa8d02919af28b1d0000762defb8d8d0ff93511684a11514",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261225-G25",
+          "coverage_month": "2026-12",
+          "group": 25,
+          "scheduled_date": "2026-12-25",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261225-G25",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 25 组",
+      "updated_at": "2026-12-25T12:12:51.621500+08:00"
     }
   ],
   "level": "MONTH",
@@ -1109,6 +1152,9 @@
     ],
     "2026-12-24": [
       "ROUTINE-20261224-G24"
+    ],
+    "2026-12-25": [
+      "ROUTINE-20261225-G25"
     ]
   },
   "schema_version": "2.1",
@@ -1328,9 +1374,18 @@
       "logical_date": "2026-12-24",
       "report": "2026/12/2026-12-24_GIS-AI期刊每日轮检简报_第24组.html",
       "scheduled_date": "2026-12-24"
+    },
+    "ROUTINE-20261225-G25": {
+      "anchor": "brief-DAILY-20261225",
+      "brief_id": "DAILY-20261225",
+      "commit_id": "DAILY-20261225-115734-feb39c2f",
+      "completed_run_date": "2026-12-25",
+      "logical_date": "2026-12-25",
+      "report": "2026/12/2026-12-25_GIS-AI期刊每日轮检简报_第25组.html",
+      "scheduled_date": "2026-12-25"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-24",
+  "updated_date": "2026-12-25",
   "year": 2026
 }

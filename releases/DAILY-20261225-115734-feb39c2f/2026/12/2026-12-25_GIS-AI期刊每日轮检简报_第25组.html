@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-25 · 第 25 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 25 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 25 组</h1>
+<p class="lead">第 25 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 83 条，重复抑制 276 条。ISPRS Journal of Photogrammetry and Remote Sensing 基线 2026-V236 尚未简报，按不回溯规则保持；International Journal on Artificial Intelligence Tools 已见表 2026-V35-I5 保持；Journal of Combinatorial Optimization 已见表 2026-V52-I4 保持。其中 3 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2026-12-25（北京时间）· 实际完成 2026-12-25 12:12 CST · 任务类型 ROUTINE · 第 25 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>83</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-24_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC24%E7%BB%84.html">上一篇：2026-12-24 第 24 组</a> · 下一篇计划：2026-12-26 第 26 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">源阻断</span> <strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong> — ISPRS Journal of Photogrammetry and Remote Sensing：ScienceDirect 官方首页、Issues 与 Articles in Press curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整卷目录，不 claim 任何完整期，降级完成。官方 RSS（91 条， 核查时间 2026-12-25 12:12 CST。 <span class="evidence"><a href="https://www.sciencedirect.com/journal/isprs-journal-of-photogrammetry-and-remote-sensing/issues" rel="noopener noreferrer">官方目录</a><small>www.sciencedirect.com · 2026-12-25 12:12 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>International Journal on Artificial Intelligence Tools</strong> — International Journal on Artificial Intelligence Tools：World Scientific 官方期次目录（current、Vol 35 Issue 06–08、Vol 36 Issue 01 与 Online Ready）curl 与 Playwright（无头及有头）均返回 HTTP 403 / Cloudflare “Just a momen 核查时间 2026-12-25 12:12 CST。 <span class="evidence"><a href="https://www.worldscientific.com/toc/ijait/current" rel="noopener noreferrer">官方目录</a><small>www.worldscientific.com · 2026-12-25 12:12 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Journal of Combinatorial Optimization</strong> — Journal of Combinatorial Optimization：Springer Nature Link 官方 Volumes &amp; Issues、期次目录（52-5、53-1）与 Articles 页面curl、Playwright 及远程抓取均返回 HTTP 503（503 Backend is unhealthy），官方目录当前不可用，不 claim 完整期，降级完成。Crossr 核查时间 2026-12-25 12:12 CST。 <span class="evidence"><a href="https://link.springer.com/journal/10878/volumes-and-issues" rel="noopener noreferrer">官方目录</a><small>link.springer.com · 2026-12-25 12:12 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-025<br><strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong></td><td>ISPRS Journal of Photogrammetry and Remote Sensing：ScienceDirect 官方首页、Issues 与 Articles in Press curl 与 Playwright 均返回 H</td><td>0</td><td>0</td><td>0</td><td>0</td><td>64</td><td><code>OFFICIAL_403</code></td><td>DEGRADED</td></tr><tr><td>REG-055<br><strong>International Journal on Artificial Intelligence Tools</strong></td><td>International Journal on Artificial Intelligence Tools：World Scientific 官方期次目录（current、Vol 35 Issue 06–08、Vol 36 Issue 0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td><code>OFFICIAL_403</code></td><td>DEGRADED</td></tr><tr><td>REG-085<br><strong>Journal of Combinatorial Optimization</strong></td><td>Journal of Combinatorial Optimization：Springer Nature Link 官方 Volumes &amp; Issues、期次目录（52-5、53-1）与 Articles 页面curl、Playwrig</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td><code>OFFICIAL_503</code></td><td>DEGRADED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<p>本批无新 claim 的完整期次。</p>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-025"><h3>ISPRS Journal of Photogrammetry and Remote Sensing · 网络首发 64 条</h3>
+<p>ISPRS JPRS 官方 ScienceDirect 目录返回 403；以下为 Crossref / 官方 RSS 发现源相对账本的新条目（涵盖 Volume 242–244），仅作发现登记，不作为完整期证据。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-025-OF-001">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery</h3>
+<p>Hu Yang; Fengyu Chen; Yizhuo Meng; Xi Wang; Linguang Miao; Zhen Zhang; Wen Zhang; Linyi Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.013</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.013" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.013" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.013</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.013" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-002">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery</h3>
+<p>Jianxing Yang; Jinnan Gong; Shuyi Feng; Songfeng Deng; Hengxiang He; Xuan Wang; Yi Gong; Tianjun Shi</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.048</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.048" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.048" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.048</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.048" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-003">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A vegetation-snow model to map meter-scale snow depth in interior Alaska</h3>
+<p>Caiyun Zhang; Thomas A. Douglas; David Brodylo; Dragos A. Vas; Lauren Bosche</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.005</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.005" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.005" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A vegetation-snow model to map meter-scale snow depth in interior Alaska</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.005</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.005" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-004">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks</h3>
+<p>Xinbo Qiao; Weifeng Wang; Yongqiang Zhao; Nashwa El-Bendary; Mohamed Reda</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.044</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.044" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.044" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.044</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.044" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-005">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning</h3>
+<p>Rongkun Zhao; Shangrong Wu; Xuexiao Wu; Yongli Guo; Qinghua Xie; Hongtao Shi; Jin Chen; Peng Yang; Huajun Tang</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.010</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.010" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.010</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-006">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Building transferable spectral libraries for coral reef benthic habitat mapping: Equipment and geographic considerations</h3>
+<p>Joanna N. Smart; Gillian S.L. Rowan; Mitch Lyons; Stuart Phinn; Chris Roelfsema</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.035</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.035" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.035" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Building transferable spectral libraries for coral reef benthic habitat mapping: Equipment and geographic considerations</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.035</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.035" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-007">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection</h3>
+<p>Mengjun Miao; Heming Huang</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.016</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.016" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.016" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.016</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.016" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-008">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring</h3>
+<p>Haibing Liu; Qingsong Yan; Yulong Chen; Shihan Chen; Wubiao Huang; Huchen Li; Zizhen Chen; Fei Deng</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.033</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.033" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.033" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.033</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.033" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-009">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Incremental motion averaging for structure from motion</h3>
+<p>Xiang Gao; Menghan Li; Hainan Cui; Yangdong Liu; Wantao Huang; Shuhan Shen</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.034</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.034" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.034" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Incremental motion averaging for structure from motion</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.034</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.034" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-010">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands</h3>
+<p>Arnon Karnieli; Jin Chen; Stefanie Herrmann; Fujiang Ji; Eugene Marais; Juan Francisco Martinez-Sanchez; Klil Noy; Natalya Panov; Emilio Rodríguez-Caballero; Micha Silver; Sasha C. Reed; William K. Smith; Miguel Villarreal; Bettina Weber; Eli Zaady</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.014</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.014" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.014" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.014</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.014" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-011">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China</h3>
+<p>Yueqi Wang; Yujue Wang; De Wang; Meng Gao; Dongyan Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.006</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.006" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.006" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.006</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.006" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-012">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments</h3>
+<p>Xingyu Shao; Zhiqiang Yan; Liangzheng Sun; Mengfan He; Chao Chen; Jinhui Zhang; Chunyu Li; Ziyang Meng</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.045</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.045" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.045" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.045</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.045" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-013">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Multi-modal building change detection for large-scale small changes: Benchmark and baseline</h3>
+<p>Ye Wang; Wei Lu; Zhihui You; Keyan Chen; Tongfei Liu; Kaiyu Li; Hongruixuan Chen; Qingling Shu; Feifei Sang; Sibao Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.052</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.052" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.052" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Multi-modal building change detection for large-scale small changes: Benchmark and baseline</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.052</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.052" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-014">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>S2AM-Net: Structure-semantic SAM-guided Network for few-shot segmentation in mining areas</h3>
+<p>Quan Cui; Longzhou Hu; Yan Zhou; Gaodian Zhou; Jianxun Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.021</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.021" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.021" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>S2AM-Net: Structure-semantic SAM-guided Network for few-shot segmentation in mining areas</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.021</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.021" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-015">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>UCI-SfM: Unified camera-IMU spatio-temporal calibration with hierarchical movable marker Structure from Motion</h3>
+<p>Pengwei Zhou; Hongche Yin; Jian Li; Guozheng Xu; Li Li; Jian Yao; Changfeng Liu; Zuoqin Shi</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.001</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.001" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.001" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>UCI-SfM: Unified camera-IMU spatio-temporal calibration with hierarchical movable marker Structure from Motion</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.001</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.001" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-016">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation</h3>
+<p>Xiaowo Xu; Xiaoling Zhang; Shunjun Wei; Jun Shi; Wensi Zhang; Yunqi Wang; Tianwen Zhang; Tianjiao Zeng</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.010</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.010" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.010</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-017">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Conflict-aware modality-reliability fusion with language priors for multimodal remote-sensing semantic segmentation</h3>
+<p>Yongqi Sun; Anzhu Yu; Chenguang Dai; Qi Dong; Yinhe Liu; Danyang Hong; Yanfei Zhong</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.046</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.046" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.046" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Conflict-aware modality-reliability fusion with language priors for multimodal remote-sensing semantic segmentation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.046</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.046" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-018">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>S4ECA: Semantic-driven Scale and Spatial Selection for Efficient Cross-modal Alignment in Referring Remote Sensing Image Segmentation</h3>
+<p>Kun Li; Shengxi Gui; Francesco Nex; Michael Ying Yang</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.018</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.018" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>S4ECA: Semantic-driven Scale and Spatial Selection for Efficient Cross-modal Alignment in Referring Remote Sensing Image Segmentation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.018</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-019">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination</h3>
+<p>Kevin Wells; Vasit Sagan; Felipe A. Lopes; Bishal Roy</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.029</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.029" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.029" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.029</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.029" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-020">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Activation-based examples for explainability in semantic segmentation of SAR imagery</h3>
+<p>Janes Luc Sanne; Ronny Hänsch</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.019</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.019" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.019" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Activation-based examples for explainability in semantic segmentation of SAR imagery</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.019</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.019" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-021">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation</h3>
+<p>Inshu Chauhan; Mohammad Hassan Vali; Olli Seppänen</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.011</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.011" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.011" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.011</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.011" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-022">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping</h3>
+<p>Xinyu Zhang; Qiong Hu; Zhiwen Cai; Juan Carlos Laso Bayas; Jingya Yang; Haodong Wei; Jieyang Tan; Zicheng Liu; Minli Xu; Qian Song; Liangzhi You; Baodong Xu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.012</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.012" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.012" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.012</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.012" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-023">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction</h3>
+<p>Jiazheng Jiang; Daoyuan Zheng; Shunli Wang; Mingyao Ai; Pengcheng Zhao; Zhipeng Chen; Qingwu Hu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.049</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.049" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.049" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.049</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.049" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-024">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling</h3>
+<p>Hui Shao; Linlin Deng; Hui Dai; Yuwei Chen; Cheng Wang; Changhui Jiang; Manman Wang; Tao Hong; Xiao Yu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.050</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.050" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.050" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.050</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.050" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-025">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching</h3>
+<p>Wei Ma; Long Chen; Jianping Pan; Liang Ge; Qingquan Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.007</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.007" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.007" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.007</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.007" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-026">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</h3>
+<p>Jimin Hwang; Hunsoo Song</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.051</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.051" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.051" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.051</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.051" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-027">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement</h3>
+<p>Ao Zheng; Fanyi Meng; Wenyu Jiang; Xinyue Ruan; Di Wu; Song Zhu; Yuansheng Hua; Jiasong Zhu; Yi-Qing Ni</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.028</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.028" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.028" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.028</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.028" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-028">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images</h3>
+<p>Kedi Fang; Yubing Wang; Min Wang; Huaqi Gu; Yuan Zhang; Hai Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.031</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.031" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.031" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.031</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.031" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-029">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning</h3>
+<p>Haochuan Wang; Wei Yang; Hongcheng Zeng; Xiaoyu Song; Bing Sun; YaMin Wang; Guanhe Lin; Yongchen Pan; Jie Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.025</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.025" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.025" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.025</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.025" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-030">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across diverse forest stands</h3>
+<p>Xijian Fan; Zaorui Song; Yu Sheng; Qiaolin Ye; Liyong Fu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.002</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.002" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.002" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across diverse forest stands</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.002</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.002" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-031">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales</h3>
+<p>Xiaodan Wu; Xianglei Du; Jian Zhao; Jianguang Wen; Qicheng Zeng; Yukun Li; Gaofei Yin; Xiaojun Li; Qing Xiao</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.023</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.023" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.023" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.023</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.023" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-032">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>MoIL: Modality-balanced imitation learning for multisource remote sensing image classification</h3>
+<p>Hao Liu; Yongjie Zheng; Yuhan Kang; Mingyang Zhang; Maoguo Gong; Lorenzo Bruzzone</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.026</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.026" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.026" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>MoIL: Modality-balanced imitation learning for multisource remote sensing image classification</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.026</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.026" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-033">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications</h3>
+<p>Felix Rocco Matzke; Anette Eltner</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.020</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.020" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.020" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.020</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.020" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-034">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A topology-aware detection framework for accuracy-anomalous images in satellite image blocks</h3>
+<p>Yan Zhao; Yingdong Pi; Mi Wang; Deren Li; Haiming Zhang; Xin Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.009</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.009" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.009" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A topology-aware detection framework for accuracy-anomalous images in satellite image blocks</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.009</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.009" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-035">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Boundary-aware viewpoint planning for urban 3D reconstruction via min-cost flow</h3>
+<p>Yao Li; Shenhui Hu; Qixiang Nie; Yifeng Pan; Xiang Li; Ming Zhang; Li Yan; Hong Xie</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.038</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.038" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.038" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Boundary-aware viewpoint planning for urban 3D reconstruction via min-cost flow</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.038</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.038" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-036">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies</h3>
+<p>Julia Anna Leonardi; Alberto Vavassori; Valerio Marsocci; Maria Antonia Brovelli</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.015</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.015" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.015" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.015</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.015" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-037">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery</h3>
+<p>Yidan Zhang; Tianqi Wang; Yingchao Feng; Xianghao Zhang; Wenhui Diao; Ning Li; Yu Liu; Chi Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.043</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.043" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.043" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.043</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.043" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-038">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity</h3>
+<p>Jiawei Chen; Italo Moletto-Lobos; Belen Franch; Stefano Mariani; Chiara Corbari</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.041</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.041" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.041" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.041</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.041" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-039">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Spectral–spatial distillation for lightweight SAR object detection</h3>
+<p>Xueyi Wang; Wenjia Xu; Guangzuo Li; Yirong Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.008</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.008" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.008" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Spectral–spatial distillation for lightweight SAR object detection</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.008</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.008" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-040">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>RI-Loc: Cross-view localization via fine-grained matching and robust ray intersection</h3>
+<p>Mingtao Xiong; Yongjun Zhang; Dong Wei; Zhi Zheng; Yongxiang Yao; Mengxin Wang; Qiong Wu; Xuejun Huang; Panwang Xia; Yi Wan</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.035</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.035" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.035" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>RI-Loc: Cross-view localization via fine-grained matching and robust ray intersection</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.035</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.035" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-041">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>High-resolution soil organic matter mapping enabled by temporal–spatial–spectral features and super-resolution fusion</h3>
+<p>Xingnan Liu; Mingchang Wang; Yilin Bao; Shuangbing Liu; Ziwei Liu; Liheng Liang; Hongchao Fan</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.040</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.040" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.040" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>High-resolution soil organic matter mapping enabled by temporal–spatial–spectral features and super-resolution fusion</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.040</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.040" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-042">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting</h3>
+<p>Yuansan Liu; Antoinette Tordesillas; Emanuele Intrieri; Federico Raspini; Stefano Szakolczai; James Bailey; Patrick Bellett; Leonnardo Probst</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.022</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.022" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.022" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.022</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.022" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-043">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting</h3>
+<p>Jiyong Kim; Shuang Song; Rongjun Qin</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.053</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.053" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.053" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.053</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.053" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-044">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field</h3>
+<p>Zhipeng Luo; Jonathan Li; Yiping Chen; Pengxin Chen; Hongxin Yang; Zhehao Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V244 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.12.004</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.004" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.004" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.12.004</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.12.004" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-045">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Frequency-decoupled invertible deep unfolding hyperspectral reconstruction with snapshot short-wave infrared metasurface</h3>
+<p>Xiaoyang Wu; Ziqin Zhang; Pan Liu; Yongqiang Zhao; Mohamed Reda; Nashwa El-Bendary</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.031</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.031" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.031" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Frequency-decoupled invertible deep unfolding hyperspectral reconstruction with snapshot short-wave infrared metasurface</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.031</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.031" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-046">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>The first assessment of PhiSat-2 imagery for monocular building height estimation</h3>
+<p>Yanjiao Song; Bowen Cai; Timo Balz; Zhenfeng Shao; Neema Simon Sumari; James Magidi; Walter Musakwa</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.023</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.023" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.023" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>The first assessment of PhiSat-2 imagery for monocular building height estimation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.023</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.023" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-047">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Editorial Board</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/s0924-2716(26)00618-0</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00618-0" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00618-0" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Editorial Board</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/s0924-2716(26)00618-0</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00618-0" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-048">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>BranchTrace: a biologically informed deep learning framework for main-branch instance segmentation of coniferous trees from TLS point clouds</h3>
+<p>Yuyue Liu; Mei Yang; Yinghui Zhao; Yuanshuo Hao</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.039</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.039" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.039" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>BranchTrace: a biologically informed deep learning framework for main-branch instance segmentation of coniferous trees from TLS point clouds</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.039</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.039" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-049">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Structural TLS point cloud registration via weighted Hough transform and maximal congruent subgraph pairs</h3>
+<p>Kuo-Liang Chung; Ting-Hsu Chuang</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.033</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.033" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.033" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Structural TLS point cloud registration via weighted Hough transform and maximal congruent subgraph pairs</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.033</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.033" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-050">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Mask2Subs: a diffusion-model-based method for generating InSAR wrapped interferograms in mining areas</h3>
+<p>Haipeng Yu; Wu Zhu; Ruixuan Zhang; Baodi Fan; Doudou Ren; Junjie Xu; Yue Wang; Tong Yang; Haixing Shang; Jiewei Zhan</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.047</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.047" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.047" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Mask2Subs: a diffusion-model-based method for generating InSAR wrapped interferograms in mining areas</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.047</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.047" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-051">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation</h3>
+<p>Peng Sun; Haili Sun; Hui Li; Yuhang Dong; Ruofei Zhong; Bojun Li; Mingquan Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.018</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.018" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.018</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-052">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Enhancing training-time geometric supervision for self-supervised monocular depth estimation from UAV imagery</h3>
+<p>Xiaotian Yang; Tomohiro Fukuda</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.036</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.036" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.036" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Enhancing training-time geometric supervision for self-supervised monocular depth estimation from UAV imagery</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.036</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.036" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-053">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition</h3>
+<p>Jiakai Lu; Jun Liu; Lan Qin; Min Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.032</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.032" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.032" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.032</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.032" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-054">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>TSR-Net: multispectral reconstruction of optical satellite imagery affected by wildfire thin smoke</h3>
+<p>Ying Zheng; Shiliang Peng; Huashun Xiao; Yongke Yang; Lanbo Feng; Juan Zhang; Gui Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.042</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.042" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.042" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>TSR-Net: multispectral reconstruction of optical satellite imagery affected by wildfire thin smoke</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.042</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.042" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-055">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction</h3>
+<p>Yuan Yuan; Ming Zhang; Juncheng Ji; Zeng-Guang Zhou; Ying Yu; Qingshan Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.029</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.029" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.029" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.029</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.029" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-056">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Text-mediated optimal transport network for remote sensing semantic change detection</h3>
+<p>Xu Tang; Weihao Jiang; Jingjing Ma; Xiangrong Zhang; Fang Liu; Licheng Jiao</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.026</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.026" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.026" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Text-mediated optimal transport network for remote sensing semantic change detection</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.026</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.026" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-057">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A multi-snapshot inversion technique for interferometric Earth observation in the L-band</h3>
+<p>Max Dunitz; Bernard Rougé; Éric Anterrieu; Nemesio Rodríguez-Fernández; Yann Kerr; Jean-Michel Morel; Miguel Colom</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.013</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.013" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.013" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A multi-snapshot inversion technique for interferometric Earth observation in the L-band</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.013</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.013" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-058">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model</h3>
+<p>Liaoran Gao; Erqi Xu; Lorenzo Bruzzone</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.040</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.040" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.040" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.040</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.040" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-059">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>MSDiff: Time-adaptive diffusion framework with texture-semantic condition for multispectral image semantic segmentation</h3>
+<p>Gengque Fan; Han Xu; Chen Lu; Chengli Peng; Guangcan Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.015</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.015" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.015" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>MSDiff: Time-adaptive diffusion framework with texture-semantic condition for multispectral image semantic segmentation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.015</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.015" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-060">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>A physically-based evaluation method for fine-scale ECOSTRESS land surface temperature over 3D urban surfaces</h3>
+<p>Aixia Yang; Zunjian Bian; Dacheng Wang; Tengyuan Fan; Jean-Louis Roujean; Juan Cheng; Yongming Du; Hua Li; Qing Xiao</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.020</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.020" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.020" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A physically-based evaluation method for fine-scale ECOSTRESS land surface temperature over 3D urban surfaces</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.020</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.020" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-061">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>DSDF: A disentangled spatiotemporal data fusion model with Scale-Specific representation</h3>
+<p>Chen Xu; Xiaoping Du; Hongdeng Jian; Xiangtao Fan</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.027</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.027" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.027" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>DSDF: A disentangled spatiotemporal data fusion model with Scale-Specific representation</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.027</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.027" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-062">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Editorial Board</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/s0924-2716(26)00624-6</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00624-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00624-6" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Editorial Board</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/s0924-2716(26)00624-6</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00624-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-063">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Mapping global 10 m annual land-cover dynamics from 2017 to 2024 using AlphaEarth foundation embeddings</h3>
+<p>Xiao Zhang; Liangyun Liu; Tingting Zhao</p>
+<dl>
+<div><dt>卷期</dt><dd>V243 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.isprsjprs.2026.11.030</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.030" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.030" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Mapping global 10 m annual land-cover dynamics from 2017 to 2024 using AlphaEarth foundation embeddings</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/j.isprsjprs.2026.11.030</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.isprsjprs.2026.11.030" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-025-OF-064">
+<p class="kicker">ISPRS Journal of Photogrammetry and Remote Sensing · ONLINE_FIRST</p>
+<h3>Editorial Board</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V242 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/s0924-2716(26)00544-7</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00544-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00544-7" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Editorial Board</strong></p><p class="abstract-meta">期刊：ISPRS Journal of Photogrammetry and Remote Sensing · DOI：10.1016/s0924-2716(26)00544-7</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/s0924-2716(26)00544-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-055"><h3>International Journal on Artificial Intelligence Tools · 网络首发 3 条</h3>
+<p>International Journal on Artificial Intelligence Tools 官方目录返回 403；以下为 Crossref / 官方 eTOC RSS 发现源相对账本的新条目，仅作发现登记。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-055-OF-001">
+<p class="kicker">International Journal on Artificial Intelligence Tools · ONLINE_FIRST</p>
+<h3>Advancing Retrieval-Augmented Generation for Large Language Models: A Structured Technical Survey of Design Trade-offs, Reliability, and Evaluation</h3>
+<p>Budi Warsito; Hasbi Yasin; Alan Prahutama; Husni Fadhilah</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218213026300024</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218213026300024" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218213026300024" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Advancing Retrieval-Augmented Generation for Large Language Models: A Structured Technical Survey of Design Trade-offs, Reliability, and Evaluation</strong></p><p class="abstract-meta">期刊：International Journal on Artificial Intelligence Tools · DOI：10.1142/s0218213026300024 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Retrieval-augmented generation (RAG) connects language models to external information, yet retrieving a relevant passage does not establish that the resulting answer is correct or supported. This structured technical survey examines lexical, dense, hybrid, graph-based, and iterative retrieval alongside evidence selection, generator integration, memory, multimodality, and evaluation. Seven separable design dimensions organize the comparison and make it possible to locate failures at the interfaces between retrieval, context construction, generation, and verification. The synthesis distinguishes lexical coverage from semantic matching, retrieval scores from evidential support, rank fusion from reliability, graph connectivity from path validity, and expanded context from computational efficiency. Comparative examples identify how these trade-offs depend on corpus characteristics, query complexity, system configuration, and evaluation criteria. The resulting framework links design choices to measurable failure mechanisms and outlines research priorities for citation fidelity, adversarial robustness, efficiency, temporal validity, and privacy.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218213026300024" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-055-OF-002">
+<p class="kicker">International Journal on Artificial Intelligence Tools · ONLINE_FIRST</p>
+<h3>Generative Adversarial Networks for Synthetic Data Augmentation in Rare Event Simulation</h3>
+<p>D. J. Ashpin Pabi; Narender Singh; K. P. Swaraj; S. Revathi; Sultan Aldossary; Arvind Panwa; Umesh Kumar Lilhore; Ehab Seif Ghith; Abdelaziz A. Abdelhamid; Hanaa A. Abdallah; Sarita Simaiya</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s021821302650034x</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s021821302650034x" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s021821302650034x" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Generative Adversarial Networks for Synthetic Data Augmentation in Rare Event Simulation</strong></p><p class="abstract-meta">期刊：International Journal on Artificial Intelligence Tools · DOI：10.1142/s021821302650034x · 摘要来源：Crossref 元数据</p><p class="abstract-body">Rare event simulation has become increasingly important in financial analysis due to the growth of digital transactions and rising credit card fraud cases. Credit card fraud detection is a highly imbalanced classification problem because fraudulent transactions represent a small proportion of total transactions. This study proposes a GAN-based rare event simulation framework for credit card fraud detection using the Credit Card Fraud 2025 dataset. The proposed methodology integrates behavioral feature representation, optimal feature selection, feature fusion, and GAN-based synthetic sample generation to improve minority class representation. A LightGBM classifier is employed for fraud detection, while metaheuristic optimization is used for parameter tuning and decision boundary optimization. The generated synthetic fraud samples are combined with real transaction records to create a balanced dataset. Experimental results demonstrate an accuracy of 0.975, precision of 0.995, recall of 0.956, [Formula: see text]1-score of 0.975, and ROC-AUC of 0.999, indicating improved fraud detection performance. The framework provides an effective solution for rare event simulation in financial fraud analytics. The framework addresses severe class imbalance in credit card fraud detection by generating additional minority-class fraud transactions using GAN-based synthetic data augmentation.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s021821302650034x" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-055-OF-003">
+<p class="kicker">International Journal on Artificial Intelligence Tools · ONLINE_FIRST</p>
+<h3>Author Index Volume 35 (2026)</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V35 · I08</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218213026990010</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218213026990010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218213026990010" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Author Index Volume 35 (2026)</strong></p><p class="abstract-meta">期刊：International Journal on Artificial Intelligence Tools · DOI：10.1142/s0218213026990010</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218213026990010" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-085"><h3>Journal of Combinatorial Optimization · 网络首发 16 条</h3>
+<p>Journal of Combinatorial Optimization 官方 Springer Nature Link 返回 HTTP 503；以下为 Crossref 发现源相对账本的新条目（Volume 53 Issue 1），仅作发现登记。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-085-OF-001">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Isolation numbers of middle graphs</h3>
+<p>Shumin Zhang; Minhui Li; Fengming Dong</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01510-8</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01510-8" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01510-8" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Isolation numbers of middle graphs</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01510-8</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01510-8" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-002">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Approximation algorithms for distributionally robust non-monotone inframodular maximization</h3>
+<p>Xingrui Dong; Min Li; Qian Liu; Yang Zhou</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01506-4</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01506-4" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01506-4" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Approximation algorithms for distributionally robust non-monotone inframodular maximization</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01506-4</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01506-4" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-003">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Contract-based mechanism design for computing resource repurchasing</h3>
+<p>Zhengyan Deng; Yukun Cheng; Yusen Zheng; Chenliang Sheng; Shaowen Qin</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01514-4</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01514-4" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01514-4" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Contract-based mechanism design for computing resource repurchasing</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01514-4</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01514-4" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-004">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Online parallel-batch scheduling with deterioration effect for minimizing makespan or maximum batch-processing load in the semiconductor diffusion process</h3>
+<p>Jiahe Wang; Xiaoyu Shao; Zhenning Zhang; Ran Ma; Yuzhong Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01520-6</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01520-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01520-6" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Online parallel-batch scheduling with deterioration effect for minimizing makespan or maximum batch-processing load in the semiconductor diffusion process</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01520-6</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01520-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-005">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>A customized perfect hashing scheme for MDPs with structured set-based state representations: achieving O(1) query complexity with zero memory waste</h3>
+<p>Yu Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01512-6</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01512-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01512-6" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A customized perfect hashing scheme for MDPs with structured set-based state representations: achieving O(1) query complexity with zero memory waste</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01512-6</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01512-6" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-006">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>On the occurrence of optimally colored K_t,t in canonical 1-factorizations of complete graphs</h3>
+<p>Sebastián Urrutia; Dominique de Werra</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01505-5</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01505-5" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01505-5" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>On the occurrence of optimally colored K_t,t in canonical 1-factorizations of complete graphs</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01505-5</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01505-5" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-007">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Randomized strategyproof mechanisms for two-facility heterogeneous location games</h3>
+<p>Meng Xu; Min Li; Qian Liu; Yang Zhou</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01507-3</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01507-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01507-3" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Randomized strategyproof mechanisms for two-facility heterogeneous location games</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01507-3</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01507-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-008">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>An approximation algorithm for the minimum k-prize-collecting hitting set problem with submodular penalties</h3>
+<p>Mengmeng He; Ralf Klasing; Yaping Mao; Xiaoyan Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01518-0</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01518-0" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01518-0" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An approximation algorithm for the minimum k-prize-collecting hitting set problem with submodular penalties</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01518-0</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01518-0" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-009">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Minimizing blocking agents for stable matching with partial approval information</h3>
+<p>Yitian Gao; Jiaxue Li; Junjie Luo; Yiheng Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01515-3</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01515-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01515-3" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Minimizing blocking agents for stable matching with partial approval information</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01515-3</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01515-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-010">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>The regularized Chebyshev-Halley method with global convergence</h3>
+<p>Huan Gao; Haibin Zhang; Jianyu Xiao; Zhibao Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01516-2</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01516-2" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01516-2" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>The regularized Chebyshev-Halley method with global convergence</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01516-2</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01516-2" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-011">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>An enhanced exact approach to find the worst scenario of the interval immune transportation problem</h3>
+<p>F. Carrabs; R. Cerulli; C. D’Ambrosio; F. Della Croce</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01509-1</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01509-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01509-1" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An enhanced exact approach to find the worst scenario of the interval immune transportation problem</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01509-1</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01509-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-012">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Exact algorithms for minimum-weight partially node- and link-disjoint paths</h3>
+<p>Fengjuan Wang; Longkun Guo; Donglei Du; Ruiqi Yang; Xiaoyan Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01513-5</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01513-5" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01513-5" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Exact algorithms for minimum-weight partially node- and link-disjoint paths</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01513-5</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01513-5" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-013">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>An optimal online algorithm for scheduling with an unexpected machine unavailability interval</h3>
+<p>Ran Ma; Sainan Guo; Juannian Xu; Xiaoyan Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01517-1</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01517-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01517-1" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An optimal online algorithm for scheduling with an unexpected machine unavailability interval</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01517-1</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01517-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-014">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Approximation algorithms for the parallel-machine customer order scheduling with weighted and general penalties</h3>
+<p>Wencheng Wang; Tianjin Lu; Xiaofei Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01511-7</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01511-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01511-7" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Approximation algorithms for the parallel-machine customer order scheduling with weighted and general penalties</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01511-7</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01511-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-015">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Exact approaches for the minimum partial dominating set problem</h3>
+<p>Sergiy Butenko; Betsie Montano Flores; Marco P. De Sousa; Efstratios N. Pistikopoulos</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01501-9</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01501-9" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01501-9" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Exact approaches for the minimum partial dominating set problem</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01501-9</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01501-9" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-085-OF-016">
+<p class="kicker">Journal of Combinatorial Optimization · ONLINE_FIRST</p>
+<h3>Parity-constrained knapsack center problem</h3>
+<p>Xinlan Xia; Lu Han; Lili Mei</p>
+<dl>
+<div><dt>卷期</dt><dd>V53 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s10878-026-01473-w</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01473-w" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-25 12:12 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01473-w" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-25 12:12 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Parity-constrained knapsack center problem</strong></p><p class="abstract-meta">期刊：Journal of Combinatorial Optimization · DOI：10.1007/s10878-026-01473-w</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s10878-026-01473-w" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记或差异复核条目中题名或类型含勘误/撤稿字样的条目 <strong>0</strong> 篇；另列勘误登记 <strong>1</strong> 条。</p>
+<ul>
+<li><strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong>：Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363] · Article S0924271626005940 · 2027-01 · <a href="https://doi.org/10.1016/j.isprsjprs.2026.11.037" rel="noopener noreferrer">官方论文页面</a> · <a href="https://doi.org/10.1016/j.isprsjprs.2026.11.037" rel="noopener noreferrer">DOI</a>。按勘误登记入账（CORRECTION），不计入网络首发卡片与正式论文。</li>
+</ul>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>ISPRS Journal of Photogrammetry and Remote Sensing</strong>：官方目录页未取得，基线/已见表 2026-V236 保持；官方 RSS 发现源新登记网络首发/在编 64 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>International Journal on Artificial Intelligence Tools</strong>：官方目录页未取得，基线/已见表 2026-V35-I5 保持；官方 RSS 发现源新登记网络首发/在编 3 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>Journal of Combinatorial Optimization</strong>：官方目录页未取得，基线/已见表 2026-V52-I4 保持；官方 RSS 发现源新登记网络首发/在编 16 条，题名见网络首发卡片，不作为完整期证据。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>ISPRS Journal of Photogrammetry and Remote Sensing（REG-025）：ISPRS Journal of Photogrammetry and Remote Sensing：ScienceDirect 官方首页、Issues 与 Articles in Press curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整卷目录，不 claim 任何完整期，降级完成。官方 RSS（91 条，Volume 244，February 2027）与 Crossref（200 条去重 DOI，涵盖 Volume 242–244）作为发现源：对照账本新登记网络首发/发现条目 64 条（另勘误登记  源健康 <code>OFFICIAL_403</code>，结果 DEGRADED。</li><li>International Journal on Artificial Intelligence Tools（REG-055）：International Journal on Artificial Intelligence Tools：World Scientific 官方期次目录（current、Vol 35 Issue 06–08、Vol 36 Issue 01 与 Online Ready）curl 与 Playwright（无头及有头）均返回 HTTP 403 / Cloudflare “Just a moment”，无法取得官方完整期目录，不 claim 完整期，降级完成。官方 eTOC RSS（10 条，Volume 35 Issue 08，December 2026）与 Crossref（80 条去重  源健康 <code>OFFICIAL_403</code>，结果 DEGRADED。</li><li>Journal of Combinatorial Optimization（REG-085）：Journal of Combinatorial Optimization：Springer Nature Link 官方 Volumes &amp; Issues、期次目录（52-5、53-1）与 Articles 页面curl、Playwright 及远程抓取均返回 HTTP 503（503 Backend is unhealthy），官方目录当前不可用，不 claim 完整期，降级完成。Crossref 发现源返回 80 条去重 DOI（涵盖 Volume 52 Issue 5 与 Volume 53 Issue 1），对照账本新登记 16 条（均属 Volume 53 Issue 1，2026 源健康 <code>OFFICIAL_503</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-045 job 71（PENDING，due_on=2026-08-15）、REG-076 job 86（PENDING，due_on=2026-08-16）、REG-077 job 87（PENDING，due_on=2026-08-17）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 25 组任务。有界对账 4 项：job 71 REG-045（PENDING）；job 86 REG-076（PENDING）；job 87 REG-077（PENDING）；job 58 REG-017（FAILED_RETRYABLE）。四项均非本组期刊，保持原队列状态待对应组或专项巡检收口。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-24，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 25 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=26，并将 schedule_reconciled_through 推进到 2026-12-25。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>feb39c2f-9d97-4e4b-8ff8-8f125f9eb399</code></li>
+<li>Commit ID：<code>DAILY-20261225-115734-feb39c2f</code></li>
+<li>Brief ID：<code>DAILY-20261225</code></li>
+<li>去重抑制：276 · 增量复核：0 · 对账任务：4 · 官方源失败计数：3 · 降级期刊：3 · 勘误撤稿：1</li>
+<li>正式期刊：REG-025、REG-055、REG-085 · 本批 claim 无</li>
+<li>下一次计划扫描日：2026-12-26（第 26 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 26</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 0/0 · 网络首发摘要 2/83</li>
+</ul></details>
+<p><img src="assets/2026-12-25_GIS-AI期刊每日摘要_第25组.png" width="1600" height="900" alt="第25组每日摘要图：3刊，有更新3，新完整期0，正式论文0，归期0，网络首发83，降级3，重复抑制276"></p>
+</section>
+</main>
+</body>
+</html>
