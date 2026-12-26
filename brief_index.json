@@ -1316,7 +1316,7 @@
       "release_summary_image": "releases/DAILY-20261226-120830-a5aaa3a4/2026/12/assets/2026-12-26_GIS-AI期刊每日摘要_第26组.png",
       "report": "2026/12/2026-12-26_GIS-AI期刊每日轮检简报_第26组.html",
       "scheduled_date": "2026-12-26",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 26 组共检查 3 种正式期刊；确认 1 个新完整期次、2733 篇正式论文（含归期 2697 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 266 条，重复抑制 261 条。新完整期为 IEEE Transactions on Geoscience and Remote Sensing claim 2026-V64（2733 篇，归期 2697 篇）。International Journal of Intelligent Systems 基线 2025-V2025-I1 尚未简报，按不回溯规则保持；Journal of the Royal Statistical Society Series A: Statistics in Society 基线 2026-V189-I3 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-26_GIS-AI期刊每日摘要_第26组.png",
       "summary_image_sha256": "e13c531e15390317d6c6a5509069e262e6cd00aabd838c3444dc1e9860019bfb",
