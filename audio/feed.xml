@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Sat, 26 Dec 2026 13:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 06:00:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -140,6 +140,16 @@
     <itunes:duration>00:58:20</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-04（下） · 第 4 组 · ISPRS IJGI 88 篇 · CG 网络首发 14 篇 · ACM TIST 网络首发 12 篇（下集 96 篇）</title>
+    <itunes:title>2026-10-04（下） · 第 4 组（96 篇）</itunes:title>
+    <description>本期为 2026-10-04 第 4 组 192 篇可播报论文的下集，逐篇介绍第 97 至第 192 篇，覆盖 ISPRS International Journal of Geo-Information 2026 年 88 篇正式与指派论文，以及 Computational Geosciences 14 篇、ACM Transactions on Intelligent Systems and Technology 12 篇网络首发论文，内容包括空间自相关、犯罪时空预测、城市洪涝风险连通、图书馆与学校可达性、洪水与地震决策支持、救灾集结区、油藏与地热数值模拟、雷达惯性里程计、轨迹与犯罪预测、城市基础模型与差分隐私综述等。每篇均先说中文题目，再讲研究问题、方法与结果数值及作者陈述的意义；该组另有 48 条无摘要或暂无可核验摘要的条目未作介绍。</description>
+    <itunes:summary>第 4 组下集：第 97-192 篇，共 96 篇。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/9H9UCvM14s" length="50933490" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-04-part2</guid>
+    <pubDate>Sun, 04 Oct 2026 12:59:00 +0800</pubDate>
+    <itunes:duration>01:10:44</itunes:duration>
   </item>
   <item>
     <title>2026-10-04（上） · 第 4 组 · ISPRS International Journal of Geo-Information（上集 96 篇）</title>
