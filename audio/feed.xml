@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Sat, 26 Dec 2026 03:37:33 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:30:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,16 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-26 · 第 26 组 · IJIS 6 篇 · JRSS-A 8 篇（14 篇）</title>
+    <itunes:title>2026-12-26 · 第 26 组（14 篇）</itunes:title>
+    <description>本期为 2026-12-26 第 26 组日报。本期新完整期次 IEEE Transactions on Geoscience and Remote Sensing 以整卷批量登记 2981 条，摘要被截断为约 400 字符，判定为来源异常，暂不纳入播报；本期播报两刊网络首发带完整摘要的 14 篇论文：International Journal of Intelligent Systems 6 篇（恶意软件传播模型与混合入侵检测、GLMKNet 少样本故障诊断、四足壁面攀爬机器人曲面管道控制、双头网络石榴病害诊断、多源时序学业预警基准、深度学习可解释性综述），Journal of the Royal Statistical Society Series A 8 篇（空间混杂因果推断、核平滑 ROC/AUC 估计、设想后验判断的先验引出、大规模插补的选择偏差调整、疫情期消费空间动态因子模型、带信息性删失的学业结果联合模型、双重抽样聚类网络多层建模、NHL Reddit 社区情感框架）。另有 4 条无摘要条目（一则纪念条目与三则著作评介/专著介绍）未作介绍；期刊统计、降级说明、审计勘误等非学术内容跳过。</description>
+    <itunes:summary>IJIS 6 篇 · JRSS-A 8 篇，共 14 篇网络首发论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/do6ORKBDUW" length="13635022" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>00:18:56</itunes:duration>
+  </item>
   <item>
     <title>2026-12-25 · 第 25 组 · 网络首发专辑（83 条登记，含摘要 2 篇）</title>
     <itunes:title>2026-12-25 · 第 25 组（2 篇）</itunes:title>
