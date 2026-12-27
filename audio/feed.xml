@@ -150,18 +150,6 @@
     <itunes:duration>00:30:39</itunes:duration>
   </item>
   <item>
-    <title>2026-10-01（下）· 第 1 组 · Statistics in Medicine（56 篇）</title>
-    <itunes:title>2026-10-01 · 第 1 组（下集，56 篇）</itunes:title>
-    <description>本期为 2026-10-01 第 1 组日报音频概览的下集，覆盖第 57 至第 112 篇，共 56 篇带摘要正式期次论文，全部出自 Statistics in Medicine，逐篇先报中文题目（附英文原题），再讲研究问题、方法与技术路线、主要结果（保留原文数值与单位）与作者陈述的意义。内容覆盖因果推断中的协变量平衡方法比较、低秩矩阵迁移学习、多层与联合模型、贝叶斯自适应试验设计、中介分析与孟德尔随机化、时变 ROC 曲线与动态预测等主题。本期日报另有 42 条摘要缺失或重复的地球信息科学学报条目，按不编造原则未作介绍。</description>
-    <itunes:summary>2026-10-01 第 1 组下集：Statistics in Medicine 后 56 篇带摘要正式论文逐篇介绍。</itunes:summary>
-    <enclosure url="https://aka.doubaocdn.com/s/ep65X8dYiw" length="41999926" type="audio/mpeg"/>
-    <guid isPermaLink="false">gisai-audio-2026-10-01-part2</guid>
-    <pubDate>Thu, 01 Oct 2026 12:30:00 +0800</pubDate>
-    <itunes:duration>00:58:20</itunes:duration>
-    <itunes:author>GIS-AI 日报</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
     <title>2026-10-04（下） · 第 4 组 · ISPRS IJGI 88 篇 · CG 网络首发 14 篇 · ACM TIST 网络首发 12 篇（下集 96 篇）</title>
     <itunes:title>2026-10-04（下） · 第 4 组（96 篇）</itunes:title>
     <description>本期为 2026-10-04 第 4 组 192 篇可播报论文的下集，逐篇介绍第 97 至第 192 篇，覆盖 ISPRS International Journal of Geo-Information 2026 年 88 篇正式与指派论文，以及 Computational Geosciences 14 篇、ACM Transactions on Intelligent Systems and Technology 12 篇网络首发论文，内容包括空间自相关、犯罪时空预测、城市洪涝风险连通、图书馆与学校可达性、洪水与地震决策支持、救灾集结区、油藏与地热数值模拟、雷达惯性里程计、轨迹与犯罪预测、城市基础模型与差分隐私综述等。每篇均先说中文题目，再讲研究问题、方法与结果数值及作者陈述的意义；该组另有 48 条无摘要或暂无可核验摘要的条目未作介绍。</description>
@@ -192,6 +180,18 @@
     <guid isPermaLink="false">gisai-audio-2026-10-02</guid>
     <pubDate>Fri, 02 Oct 2026 12:00:00 +0800</pubDate>
     <itunes:duration>00:04:45</itunes:duration>
+    <itunes:author>GIS-AI 日报</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-01（下）· 第 1 组 · Statistics in Medicine（56 篇）</title>
+    <itunes:title>2026-10-01 · 第 1 组（下集，56 篇）</itunes:title>
+    <description>本期为 2026-10-01 第 1 组日报音频概览的下集，覆盖第 57 至第 112 篇，共 56 篇带摘要正式期次论文，全部出自 Statistics in Medicine，逐篇先报中文题目（附英文原题），再讲研究问题、方法与技术路线、主要结果（保留原文数值与单位）与作者陈述的意义。内容覆盖因果推断中的协变量平衡方法比较、低秩矩阵迁移学习、多层与联合模型、贝叶斯自适应试验设计、中介分析与孟德尔随机化、时变 ROC 曲线与动态预测等主题。本期日报另有 42 条摘要缺失或重复的地球信息科学学报条目，按不编造原则未作介绍。</description>
+    <itunes:summary>2026-10-01 第 1 组下集：Statistics in Medicine 后 56 篇带摘要正式论文逐篇介绍。</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/ep65X8dYiw" length="41999926" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-01-part2</guid>
+    <pubDate>Thu, 01 Oct 2026 12:30:00 +0800</pubDate>
+    <itunes:duration>00:58:20</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
   </item>
