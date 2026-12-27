@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-27 · 第 27 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 27 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 27 组</h1>
+<p class="lead">第 27 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 73 条，重复抑制 526 条。International Journal of Applied Earth Observation and Geoinformation 已见表 2026-V152 保持；International Journal of Pattern Recognition and Artificial Intelligence 已见表 2026-V40-I10 保持；Journal of the Royal Statistical Society Series B: Statistical Methodology 已见表 2026-V88-I3 保持。其中 3 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2026-12-27（北京时间）· 实际完成 2026-12-27 12:07 CST · 任务类型 ROUTINE · 第 27 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>73</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-26_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC26%E7%BB%84.html">上一篇：2026-12-26 第 26 组</a> · 下一篇计划：2026-12-28 第 28 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">源阻断</span> <strong>International Journal of Applied Earth Observation and Geoinformation</strong> — International Journal of Applied Earth Observation and Geoinformation：ScienceDirect 官方目录（home/issues/V152–V156/Articles in Press）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整卷目录 核查时间 2026-12-27 12:07 CST。 <span class="evidence"><a href="https://www.sciencedirect.com/journal/international-journal-of-applied-earth-observation-and-geoinformation/issues" rel="noopener noreferrer">官方目录</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>International Journal of Pattern Recognition and Artificial Intelligence</strong> — International Journal of Pattern Recognition and Artificial Intelligence：World Scientific 官方目录（home/LOI/V40 I10–I16/V41 I01/Online Ready）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核 核查时间 2026-12-27 12:07 CST。 <span class="evidence"><a href="https://www.worldscientific.com/loi/ijprai" rel="noopener noreferrer">官方目录</a><small>www.worldscientific.com · 2026-12-27 12:07 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Journal of the Royal Statistical Society Series B: Statistical Methodology</strong> — Journal of the Royal Statistical Society Series B: Statistical Methodology：Oxford Academic 官方目录（home/issue/V88 I3–I5/V89 I1/Advance Articles）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment” 核查时间 2026-12-27 12:07 CST。 <span class="evidence"><a href="https://academic.oup.com/jrsssb/issue" rel="noopener noreferrer">官方目录</a><small>academic.oup.com · 2026-12-27 12:07 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-027<br><strong>International Journal of Applied Earth Observation and Geoinformation</strong></td><td>International Journal of Applied Earth Observation and Geoinformation：ScienceDirect 官方目录（home/issues/V152–V156/Articles </td><td>0</td><td>0</td><td>0</td><td>0</td><td>52</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-057<br><strong>International Journal of Pattern Recognition and Artificial Intelligence</strong></td><td>International Journal of Pattern Recognition and Artificial Intelligence：World Scientific 官方目录（home/LOI/V40 I10–I16/V41 </td><td>0</td><td>0</td><td>0</td><td>0</td><td>13</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-087<br><strong>Journal of the Royal Statistical Society Series B: Statistical Methodology</strong></td><td>Journal of the Royal Statistical Society Series B: Statistical Methodology：Oxford Academic 官方目录（home/issue/V88 I3–I5/V89</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<p>本批无新 claim 的完整期次。</p>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-027"><h3>International Journal of Applied Earth Observation and Geoinformation · 网络首发 52 条</h3>
+<p>RSS/Crossref 发现源新登记 52 条 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-027-OF-001">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis</h3>
+<p>Yelong Zhao; Hongzhong Li; Chunying Ren; Deepakrishna Somasundaram; Zongming Wang; Mingming Jia; Linan Guo; Wenjie Yin; Longlong Zhao; Xiaoli Li; Hongkun Zhu; Ruiyang Gao</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105744</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006606" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105744" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105744</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006606" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-002">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation</h3>
+<p>Xinquan Liu; Zhengbao Sun; Ronghua Zhong; Qi Yi; Qi Song; Shuai Wang; Qigeng Luo</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105743</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600659X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105743" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105743</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600659X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-003">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Satellite remote sensing of phytoplankton bloom phenology: From seasonal timing to a sentinel of ocean change</h3>
+<p>Zhenhua Zhang; Siqi Zhang; Peng Chen; Yunzhou Li; Delu Pan</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105742</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006588" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105742" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Satellite remote sensing of phytoplankton bloom phenology: From seasonal timing to a sentinel of ocean change</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105742</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006588" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-004">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>ARC-Net: Adaptive multi-reference change learning for flood inundation mapping from SWOT observations</h3>
+<p>Yixuan Li; Yunhua Zhang; Dong Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105726</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006424" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105726" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>ARC-Net: Adaptive multi-reference change learning for flood inundation mapping from SWOT observations</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105726</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006424" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-005">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Predicting urban tree carbon storage by coupling tree canopy change with active/passive remote sensing</h3>
+<p>Yiduo He; Qingwei Zhuang; Jinlong Chen; Zhenfeng Shao; Deren Li; Jiahui Chang</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105741</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006576" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105741" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Predicting urban tree carbon storage by coupling tree canopy change with active/passive remote sensing</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105741</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006576" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-006">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Asymmetric visual perception and image-conditioned semantic prompting for tiny object detection in low-altitude aerial imagery</h3>
+<p>Jing Ling; Tuo Li; Changhai Qu; Zhaowu Wang; Guanyang Chen; Xiaojun Yang; Hongsheng Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105733</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006497" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105733" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Asymmetric visual perception and image-conditioned semantic prompting for tiny object detection in low-altitude aerial imagery</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105733</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006497" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-007">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh</h3>
+<p>Md. Sabbir Islam; Md Rahedul Islam</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105736</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006527" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105736" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105736</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006527" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-008">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering</h3>
+<p>Abdalraheem Ijjeh; José Ramiro Martínez-de Dios; Anibal Ollero</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105727</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006436" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105727" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105727</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006436" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-009">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support</h3>
+<p>Jose Tupayachi; Haowen Xu; Xiao-Ying Yu</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105721</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006370" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105721" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105721</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006370" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-010">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations</h3>
+<p>Xintai Yuan; Shengping He; Andreas Brack; Benjamin Männel; Kristine M. Larson; Zohreh Adavi; Jens Wickert</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105739</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006552" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105739" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105739</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006552" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-011">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A novel square-expansion labeling method for arctic sea fog detection from satellite imagery</h3>
+<p>Ruyun Niu; Jörg Bendix; Yuqin Fu; Xiaoyu Wang; Ge Liu; Li Yi</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105738</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006540" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105738" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A novel square-expansion labeling method for arctic sea fog detection from satellite imagery</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105738</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006540" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-012">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data</h3>
+<p>Vadym Belenok; Tamara Dudar; Liliia Hebryn-Baidy</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105737</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006539" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105737" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105737</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006539" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-013">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Comparison of hydraulic water flow modelling in floodplains using LiDAR data and GNSS-NRTK locally accuracy-improved data: A case study</h3>
+<p>Ondřej Vystavěl; Ladislav Bárta; Aleš Dráb; Jiří Skokan</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105735</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006515" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105735" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Comparison of hydraulic water flow modelling in floodplains using LiDAR data and GNSS-NRTK locally accuracy-improved data: A case study</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105735</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006515" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-014">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a Vistula River case study</h3>
+<p>Dariusz Popielarczyk; Marian Marschalko; Tomasz Templin; Jan Kubáč; Tomasz Kozakiewicz</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105723</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006394" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105723" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a Vistula River case study</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105723</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006394" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-015">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages</h3>
+<p>Mamta Kumari; Abhishek Chakraborty; Rajyasri Adhikari; Karun Kumar Choudhary; Ramkrushna Gandhiji Idapuganti; Ashutosh Panda; Gowtham S; Parichay S. Raju; V.M. Chowdary; Prakash Chauhan</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105724</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006400" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105724" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105724</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006400" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-016">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis</h3>
+<p>Bruno K. Cardenas Morales; Saríah Fanny Oré Gálvez; Walter V. Castro Aponte; Rubén Ñaupari Molina; Solón Dante Carhuallanqui Ibarra; Crispin H.W. Barnes; Juan Carlos Terres León; Diego Fernando Ducart; Henry Sanchez Cornejo; Luis De Los Santos Valladares</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105719</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006357" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105719" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105719</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006357" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-017">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types</h3>
+<p>Bruno Rech; Cláudio Clemente Faria Barbosa; Astrid Bracher; Júlio César Pimenta dos Santos; Áurea Maria Ciotti</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105730</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006461" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105730" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105730</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006461" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-018">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor</h3>
+<p>Chen Gong; Youhua Ran; Lin Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105728</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006448" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105728" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105728</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006448" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-019">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence</h3>
+<p>Mohammed Hajaldaw; Dainius Masiliūnas; Na Wang; Carlos Camino; Lammert Kooistra</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105699</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006151" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105699" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105699</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006151" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-020">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer</h3>
+<p>Liwei Deng; Lu Wang; Zhufang Kuang</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105729</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600645X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105729" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105729</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600645X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-021">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Natural helium prediction and regional exploration screening across the conterminous United States using public geoscience data</h3>
+<p>Sungil Kim</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105722</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006382" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105722" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Natural helium prediction and regional exploration screening across the conterminous United States using public geoscience data</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105722</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006382" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-022">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Clear-sky longwave radiation reveals pre-seismic thermal anomalies associated with the 2026 Venezuela earthquake doublet</h3>
+<p>Feng Jing; Da Li; Ramesh P Singh</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105725</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006412" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105725" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Clear-sky longwave radiation reveals pre-seismic thermal anomalies associated with the 2026 Venezuela earthquake doublet</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105725</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006412" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-023">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning</h3>
+<p>Wei Lu; Yunfeng Hu; Batu Nacun</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105694</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006102" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105694" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105694</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006102" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-024">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery</h3>
+<p>Huaigang Huang; Ruisheng Wang; Kun Zhou; Jinpeng Lei; Zhentao Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105711</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006278" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105711" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105711</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006278" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-025">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI</h3>
+<p>Yongheng Feng; Peng Luo; Chuan Chen; Qingyu Wang; Yeming Lao; Lingbo Liu; Tengfei Huang; Jiaying Xue; Liqiu Meng</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105720</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006369" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105720" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105720</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006369" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-026">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>MG-CTFNet: A multi-granularity coarse-to-fine network for remote sensing ship visual grounding</h3>
+<p>Yang Liu; Yaxiong Chen; Liwen Zhan; Yuansheng Hua; Pan Gao; Zichun Dai</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105718</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006345" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105718" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>MG-CTFNet: A multi-granularity coarse-to-fine network for remote sensing ship visual grounding</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105718</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006345" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-027">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A diffusion-contrastive graph neural network with virtual nodes for wind nowcasting in unmonitored locations</h3>
+<p>Jie Shi; Siamak Mehrkanoon</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105708</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006242" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105708" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A diffusion-contrastive graph neural network with virtual nodes for wind nowcasting in unmonitored locations</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105708</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006242" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-028">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation</h3>
+<p>Chenyang Zhu; Mingjie Li; Jierui Wang; Weina Zhang; Xiangli Nie</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105715</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600631X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105715" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>SOLAR: Shared low-rank adaptation of SAM2 for optical–SAR semantic segmentation</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105715</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600631X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-029">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Bridging accuracy and robustness in land surface temperature retrieval: An uncertainty-aware calibration framework for split-window algorithms</h3>
+<p>Yuanliang Cheng; Zhao-Liang Li; Li Ni; José A. Sobrino; Xiujuan Li; Xingxing Zhang; Qiancheng Wei; Huanyu Zhang; Hua Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105707</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006230" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105707" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Bridging accuracy and robustness in land surface temperature retrieval: An uncertainty-aware calibration framework for split-window algorithms</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105707</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006230" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-030">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes</h3>
+<p>Yifan Sun; Chenguang Dai; Yongsheng Zhang; Song Ji; Min Xie; Bing Liu; Xin Wang; Bing Wang; Hanyun Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105702</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006187" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105702" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>SAM2-assisted multi-modality learning for large-scale MLS point cloud semantic segmentation in street-level scenes</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105702</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006187" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-031">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>From classification to quantification: Mapping the extent, percent cover and biomass of intertidal seagrass meadows in the Wadden Sea with Sentinel-2</h3>
+<p>Eike M. Schütt; Marcel König; Tobias Dolch; Seyieleno C. Seleyi; Kerstin Stelzer; Natascha Oppelt</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105698</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600614X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105698" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>From classification to quantification: Mapping the extent, percent cover and biomass of intertidal seagrass meadows in the Wadden Sea with Sentinel-2</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105698</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600614X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-032">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing</h3>
+<p>Haipeng Chen; Shidong Wang; Zhiyu Li; Na Wang; Jun Yang; Jingfan Wang; Hebing Zhang; Haoyang Du</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105713</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006291" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105713" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>WDD-DETR: Wavelet-driven and distribution-aware transformer for object detection in remote sensing</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105713</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006291" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-033">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing</h3>
+<p>Xiuguang Yao; Chaoqian Xu; Wenjie Peng; Hong Wang; Bao Zhang; Xiongwei Ma; Qi Zhang; Yuqing Liu; Yibin Yao; Yunzheng Huang</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105714</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006308" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105714" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Deep learning-based progressive attention fusion for global land precipitable water vapor mapping from multi-source remote sensing</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105714</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006308" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-034">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem</h3>
+<p>Bruno Kadafi Cardenas Morales; Yirme Yohu Gómez Ccochachi; Solón Dante Carhuallanqui Ibarra; Rubén Ñaupari Molina; Juan Carlos Terres León; Olga Karina Durand De La O; Cecilia Choque Pomasunco; Freddy Grover Rivera Garmendi; Crispin H.W. Barnes; L. De Los Santos Valladares</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105717</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006333" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105717" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Fire recurrence and precipitation variability are associated with persistent post-fire spectral alteration in a non-fire-adapted Andean ecosystem</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105717</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006333" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-035">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>MSTAS: a multi-pattern spatiotemporal adaptive sampling method for environmental sensor placement</h3>
+<p>Junfeng Gu; Xue Yang; Yuanyuan Li; Xinmeng Zhou; Qingfeng Guan</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105704</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006205" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105704" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>MSTAS: a multi-pattern spatiotemporal adaptive sampling method for environmental sensor placement</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105704</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006205" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-036">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A hybrid spatiotemporal model for estimating daily NO2 concentrations across Israel</h3>
+<p>Mike Z. He; Junchen Xiong; Ellen Ren; Michael Dorman; Tamar Wainstock; Anat Heilper; Itai Kloog; Maayan Yitshak-Sade</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105710</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006266" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105710" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A hybrid spatiotemporal model for estimating daily NO2 concentrations across Israel</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105710</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006266" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-037">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Revealing the spatio-temporal pattern of the aging population using the Spatial-Leslie model</h3>
+<p>Anqi Chen; Kai Cao; Xuying Bai; Xia Li; Qiushi Feng; Ruijun Wu</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105695</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006114" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105695" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Revealing the spatio-temporal pattern of the aging population using the Spatial-Leslie model</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105695</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006114" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-038">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites</h3>
+<p>Zheng Xu; Yuqi Lei; Guang Zheng; Wen Xiao; Lunche Wang; Shaoqiang Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105700</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006163" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105700" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Disentangling the coupled explanatory roles of forest structural complexity and spectral variables in satellite-based GPP across forest sites</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105700</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006163" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-039">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A LandTrendr-Prophet method for seamless urban land surface temperature reconstruction considering land cover change</h3>
+<p>Long Li; Peiqi Yang; Wenfeng Zhan; Lu Jiang; Qin Ma; Jing Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105716</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006321" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105716" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A LandTrendr-Prophet method for seamless urban land surface temperature reconstruction considering land cover change</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105716</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006321" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-040">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Global annual mapping of terrestrial ecosystem local climate regulation services at 1-km resolution using multi-source remote sensing and climate data (2001–2024)</h3>
+<p>Yuhang Tian; Yanmin Shuai; Kun Xiao; Yanqing Zhou; Xuewen Zhou; Jingfeng Xiong; Yu Cao; Artur Pedro Madal; Qinchuan Xin</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105712</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600628X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105712" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Global annual mapping of terrestrial ecosystem local climate regulation services at 1-km resolution using multi-source remote sensing and climate data (2001–2024)</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105712</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600628X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-041">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A novel partition-based JONSWAP refraction correction method for airborne photon-counting LiDAR (GeologyObserver-1) bathymetry</h3>
+<p>Yifu Chen; Xingyu Zhu; Yuan Le; Bin Xu; Lin Wu; Rongke Liu; Lizhe Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105705</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006217" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105705" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A novel partition-based JONSWAP refraction correction method for airborne photon-counting LiDAR (GeologyObserver-1) bathymetry</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105705</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006217" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-042">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A three-component decomposition method adapted to rice growth monitoring for Sentinel-1 dual-pol data</h3>
+<p>Chuang Liu; Lingli Zhao; Weidong Sun; Hongtao Shi; Jie Yang; Lei Shi; Qi Dou; Jiaxin Qian; Xinyi Zhang; Juan M. Lopez-Sanchez</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105703</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006199" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105703" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A three-component decomposition method adapted to rice growth monitoring for Sentinel-1 dual-pol data</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105703</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006199" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-043">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Evaluating MODIS and Sentinel-3 burned area products for detecting spatial attributes of New Zealand wildfires</h3>
+<p>Shasha Wu; Laura Kiely; Shana Gross</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105696</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006126" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105696" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Evaluating MODIS and Sentinel-3 burned area products for detecting spatial attributes of New Zealand wildfires</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105696</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006126" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-044">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions</h3>
+<p>Zihao Zuo; Ji Zhou; Wenbin Tang; Jikai Duan; Frank-Michael Göttsche; Roland Vogt</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105688</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006047" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105688" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105688</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006047" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-045">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>An operational framework for remote sensing-based mapping of Canadian fire behaviour prediction system fuel types across Alberta, Canada</h3>
+<p>Gonzalo Gavilán-Acuña; Joseph Rakofsky; Joanna Wand</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105697</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006138" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105697" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An operational framework for remote sensing-based mapping of Canadian fire behaviour prediction system fuel types across Alberta, Canada</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105697</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006138" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-046">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Sample-wise dynamic weighting for daily precipitation merging over mainland China</h3>
+<p>Hao Chen; Jianzhi Dong; Chi Xu; Carsten Montzka; Huiran Gao; Harry Vereecken</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105709</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006254" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105709" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Sample-wise dynamic weighting for daily precipitation merging over mainland China</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105709</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006254" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-047">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation</h3>
+<p>Haibin Ye; Chaoyu Yang; Shilin Tang; Chuqun Chen; Yupeng Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105701</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006175" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105701" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105701</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006175" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-048">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>A multi-stage remote-sensing hybrid framework for field-scale winter-wheat phenology across the U.S. Hard Red Winter belt</h3>
+<p>Vlasios Mangidis; German Mandrini; Ignacio A. Ciampitti</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105666</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226005820" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105666" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>A multi-stage remote-sensing hybrid framework for field-scale winter-wheat phenology across the U.S. Hard Red Winter belt</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105666</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226005820" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-049">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction</h3>
+<p>Jiajia Yuan; Jianli Chen; Dongju Peng; Yufeng Nie</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105706</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006229" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105706" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105706</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006229" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-050">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Detecting levees as continuous features in digital elevation models</h3>
+<p>Maarten Pronk; Matthijs Gawehn; Marieke A. Eleveld; Hugo Ledoux</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105684</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600600X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105684" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Detecting levees as continuous features in digital elevation models</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105684</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S156984322600600X" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-051">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>Editorial Board</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V155 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105731</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006473" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105731" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Editorial Board</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105731</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.sciencedirect.com/science/article/pii/S1569843226006473" rel="noopener noreferrer">官方论文页面</a><small>www.sciencedirect.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-027-OF-052">
+<p class="kicker">International Journal of Applied Earth Observation and Geoinformation · ONLINE_FIRST</p>
+<h3>An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds</h3>
+<p>Lanying Wang; Wentao Sun; Linlin Xu; Haiyan Guan; Jonathan Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V156 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.jag.2026.105746</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105746" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105746" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds</strong></p><p class="abstract-meta">期刊：International Journal of Applied Earth Observation and Geoinformation · DOI：10.1016/j.jag.2026.105746</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.jag.2026.105746" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-057"><h3>International Journal of Pattern Recognition and Artificial Intelligence · 网络首发 13 条</h3>
+<p>RSS/Crossref 发现源新登记 13 条 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-057-OF-001">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Knowledge-Augmented Multimodal Generative Framework for Maintenance Scheme Optimization</h3>
+<p>Peng Gao; Xiya Li; Zhuyi Rao</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426400835</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426400835" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400835" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Knowledge-Augmented Multimodal Generative Framework for Maintenance Scheme Optimization</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426400835 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Intelligent maintenance planning is essential for improving equipment reliability, operational safety, and cost efficiency in modern industrial systems. However, existing maintenance decision methods often rely on single-modal observations or limited knowledge utilization, while most multimodal maintenance frameworks mainly focus on condition perception, diagnosis, or health estimation rather than executable maintenance scheme generation. To address this limitation, this paper proposes KAMG, a knowledge-augmented multimodal generative framework for maintenance scheme optimization. Different from conventional multimodal maintenance approaches, KAMG establishes a knowledge-grounded generation and feasibility-aware decision optimization paradigm that connects multimodal equipment perception with executable maintenance decision-making. Specifically, visual observations, operational signals, fault texts, and historical maintenance records are jointly modeled to construct a comprehensive maintenance context. Relevant domain knowledge, including fault–action relations, repair procedures, expert rules, and safety constraints, is then retrieved and incorporated into the latent representation to guide sequential maintenance scheme generation. Rather than directly selecting the most probable generated sequence, KAMG further filters infeasible candidates and performs multi-objective optimization according to utility, cost, execution time, operational risk, and knowledge consistency. Experiments on a MetroPT-3-based real-world maintenance benchmark demonstrate that KAMG consistently outperforms representative benchmark methods in both generation quality and engineering feasibility, producing more accurate, knowledge-consistent, and practically executable maintenance schemes.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426400835" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-002">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>M² oEFusion: Multi-Granularity Mixture of Experts Fusion for Multi-Modal 3D Object Detection</h3>
+<p>Wenjiao He; Wanxin Zhou; Yuzhuo Zeng; Chenggang Wang; Yantong Sui; Yongdong Xu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426550244</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426550244" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426550244" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>M² oEFusion: Multi-Granularity Mixture of Experts Fusion for Multi-Modal 3D Object Detection</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426550244 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Multi-modal sensor fusion has demonstrated strong potential for 3D object detection in autonomous driving, particularly in complex real-world environments. However, effectively exploiting the complementarity of different modalities remains challenging due to discrepancies in spatial structure, semantic density, and noise characteristics. Moreover, most existing fusion methods lack adaptability to modality degradation, regional variation, and dynamic scenes, leading to significant performance degradation under degraded modality conditions such as low light, rain, and snow. To address these challenges, this paper proposes M 2 oEFusion, a multi-granularity mixture-of-experts (MoE) framework for multi-modal 3D object detection. The proposed framework performs hierarchical fusion at both the modality and region levels. Specifically, at the modality level, three functionally differentiated modality experts are designed, and a learnable gating network dynamically assigns expert weights based on the distribution of bird’s-eye view (BEV) features, enabling adaptive fusion to varying modality quality. At the region level, dual-region experts are designed to model both local details and global structures, enhancing multi-scale feature representation. To further improve training stability, an expert warm-up strategy and a gating annealing mechanism are proposed, effectively mitigating the expert collapse problem. Extensive experiments on the nuScenes dataset demonstrate that M 2 oEFusion achieves competitive performance, reaching 70.7% mAP and 72.6% nuScenes detection score (NDS), while maintaining strong robustness under degraded conditions such as rain, snow, and nighttime, validating the effectiveness and generality of the multi-granularity expert structure.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426550244" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-003">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>A Lightweight Multimodal Public Risk Recognition and Edge Early-Warning Model for Urban Grassroots Governance</h3>
+<p>Guo Yu; Changlinzi Wang; Zhaojie Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426400823</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426400823" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400823" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Lightweight Multimodal Public Risk Recognition and Edge Early-Warning Model for Urban Grassroots Governance</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426400823 · 摘要来源：Crossref 元数据</p><p class="abstract-body">LMPR-Edge organizes heterogeneous public-risk evidence into event records and connects reliability-aware fusion with human-reviewed response. The study presents an end-to-end architectural design and evaluates its reliability-aware fusion principle using a reproducible synthetic feature benchmark. Five generated datasets each contain 8400 independent events, seven operational labels including a normal class, and four 16-dimensional modality features. Logistic branch classifiers and an availability-masked quality gate are fitted under declared splits and random seeds. The gate obtains a seven-class macro-F1 of [Formula: see text]%, compared with [Formula: see text]% for early concatenation and [Formula: see text]% for a feature-only gate. Shuffling quality information lowers gate F1 to 76.69%, indicating dependence on informative quality estimates. In a paired workflow simulation, the edge-gate policy has a restricted mean discovery delay of 5.82 min under the declared arrival, review, and service rules.</p><p class="abstract-meta"><span class="evidence"><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218001426400823" rel="noopener noreferrer">官方论文页面</a><small>www.worldscientific.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-004">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Artificial Intelligence Technology for Enhancing Rural Industry Efficiency Precision Agriculture Management based on BP Neural Network</h3>
+<p>Nan Chen; Yan Chen; Lin Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426400860</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400860" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400860" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Artificial Intelligence Technology for Enhancing Rural Industry Efficiency Precision Agriculture Management based on BP Neural Network</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426400860 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Precision fertilization is critical for improving rural industrial efficiency and sustainable agricultural development. This study proposes an optimized Genetic Algorithm-Back Propagation Neural Network (GA-BP) model for olive fertilization prediction, addressing limitations of traditional BP neural networks such as their sensitivity to initial weights, tendency to converge to poor local solutions, and insufficient prediction accuracy. Using field data from major olive-growing regions, the model is trained and validated across pre-flowering, fruit-setting, and fruit-expansion stages. Results show that the GA-BP model achieves an average Mean Absolute Percentage Error (MAPE) of 5.21%, Root Mean Squared Error (RMSE) of 12.93, and R 2 of 0.65, outperforming standard BP and PSO-BP models. Taking the fruit expansion period as an example, the field experiment shows that the recommended scheme based on GA-BP reduced the fertilizer input by 20.4%, increased the yield by 5.32%, and the input-output ratio of fertilization is lower. The proposed AI-driven framework provides a reliable tool for precision agricultural management and rural industry enhancement.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426400860" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-005">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>A New Multiattribute Decision-Making Method Based on the Score Function and the Distance Measure for Interval-Valued Intuitionistic Fuzzy Values</h3>
+<p>Shyi-Ming Chen; Yu-Chieh Chen; Jeng-Shyang Pan; Kamal Kumar; Xin-Yao Zou</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426400859</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400859" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400859" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A New Multiattribute Decision-Making Method Based on the Score Function and the Distance Measure for Interval-Valued Intuitionistic Fuzzy Values</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426400859 · 摘要来源：Crossref 元数据</p><p class="abstract-body">In this paper, we propose a new multiattribute decision-making (MADM) approach for interval-valued intuitionistic fuzzy (IVIF) environments by utilizing the proposed score function and the proposed distance measure for interval-valued intuitionistic fuzzy values (IVIFVs). Our proposed distance measure overcomes the shortcomings of existing distance measures, under which different pairs of IVIFVs may be assigned the same distance in some situations. Furthermore, our proposed MADM approach overcomes the shortcoming of existing MADM approaches, which may fail to distinguish the preference orders of alternatives in some situations. Therefore, the proposed MADM approach provides an effective means of addressing MADM problems in IVIF environments.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426400859" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-006">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Deep Learning-Driven Sentiment Pattern Recognition for Financial Texts and Its Application in Multi-Factor Quantitative Modeling</h3>
+<p>Xuan Zhang; Yuling Zhang; Anzhong Huang; Luote Dai</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426400847</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400847" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426400847" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Deep Learning-Driven Sentiment Pattern Recognition for Financial Texts and Its Application in Multi-Factor Quantitative Modeling</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426400847 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Mining sentiment patterns from large-scale unstructured financial texts remains a challenging task in AI-driven financial analysis. This study proposes a hybrid deep learning framework that integrates Bidirectional Encoder Representations from Transformers (BERT) with Long Short-Term Memory (LSTM) networks to identify investor sentiment patterns in financial texts. BERT captures bidirectional contextual information, while LSTM models temporal variations in sentiment. The resulting representations are used to construct numerical sentiment factors, which are then combined with technical and fundamental indicators to develop multi-factor quantitative investment models. Empirical evaluation using a Chinese A-share financial dataset shows that the proposed model outperforms several baseline approaches, including Text Convolutional Neural Network (TextCNN), Bidirectional LSTM (BiLSTM), Word2Vec+LSTM, and standalone BERT, achieving an accuracy of 91.82% and a macro-averaged F1 score of 90.91%. Strategy backtesting further shows that incorporating the learned sentiment factor improves both annualized return and information ratio while keeping maximum drawdown under control. Comparisons with general-purpose and domain-specific models also indicate that the proposed method captures financial-domain semantics and sentiment dynamics more effectively. These findings suggest that the framework offers a feasible approach to incorporating insights from investor psychology into quantitative investment modeling.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426400847" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-007">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>IGhost- SqueezeNet Architecture for GAN based Multi-Modal Deep Fake Detection with Face and Audio feature Set</h3>
+<p>Trupti Arun Dhumal; Saiprasad Potharaju</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426590512</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426590512" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426590512" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>IGhost- SqueezeNet Architecture for GAN based Multi-Modal Deep Fake Detection with Face and Audio feature Set</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426590512 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The fast evolution of deepfake technology presents a serious threat to the dependability of digital media. Using AI, deepfakes can alter audio as well as video so convincingly that they produce a false awareness of reality. As a result, this leads to the spread of false information, fraud and critical threats to individual secrecy and safety. This research paper proposes an IGhost-SqueezeNet (IGhost-SN) architecture for GAN-based multimodal deepfake detection with explainable AI that addresses the critical problem faced in deepfake detection models. Initially, the input video is converted into frames, and associated audio signals are preprocessed using Gaussian filtering and band-pass filtering techniques. Then, the filtered image frames and signals are enlarged using a data generation technique like a GAN. Here, the GAN helps in generating synthetic image and audio signals to aid in accurate deepfake detection. Then, significant features are extracted from the synthetic image and audio signals, such as EAR attributes, EYE attributes, Improved Hierarchy of Skeleton-based features (ImpHOS), and ASM (Active Shape Module) features, as well as MFCC-based audio features. All the features are combined to form a single comprehensive feature set, which is fed into the hybrid deep learning (IGhost-SN) model incorporated improved GhostNet (IGhost) and SqueezeNet (SN) model for deepfake detection. The output features from both models are combined using soft voting to determine the final output as real or fake. Moreover, SHAP-based explainable AI is used to detect the highly impactful features. Experimental outcomes of the proposed model IGhost-SN superior as other multimodal deepfake detection approaches. The IGhost-SN classifier approach has met the maximal ranges over the training phases to yield the specificity and precision of 97% in 90% of the training set.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426590512" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-008">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>A Geometrically Invariant and Generative Classification Framework Based on Data Distribution Theory</h3>
+<p>Aozhuo Gou; Jishi Zheng; Chih-Yu Hsu; Siri Chen; ZhiGang Ding</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s021800142650059x</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s021800142650059x" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s021800142650059x" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A Geometrically Invariant and Generative Classification Framework Based on Data Distribution Theory</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s021800142650059x · 摘要来源：Crossref 元数据</p><p class="abstract-body">Individual log identification from end-face images faces challenges arising from rotation and scale variations, irregular contours, and limited labeled samples. This paper presents a geometrically invariant and generative classification framework (GIGCF) that combines geometric analysis of class distributions with a joint contour representation for identification with limited samples. Under explicit coverage assumptions in a fixed feature space, class-covering regions and their separation gaps establish sufficient conditions for class separability and the correctness of a reference classification rule under bounded feature perturbations. For log end-face identification, covariancebased geometric descriptors are fused with radially normalized and angularly aligned polar contour features to capture complementary information about overall size, shape proportions, and local boundary variations. Classification uses an RBF-kernel support vector machine with a one-vs-rest strategy. A variational autoencoder generates ellipse training samples, and SMOTE augments training features for log identification. Controlled ellipse experiments examine the effects of contour perturbations and generative model configurations on classification performance. Real-log evaluation uses 1,000 endface images of 100 individual logs. Under the same original-image split, the proposed method achieves a test accuracy of 91.50% and a macro-averaged F1 score of 91.12%, compared with accuracies of 87.50% for ResNet-18 and 94.50% for Swin Transformer V2. Under the same CPU evaluation conditions, its mean identification latency is 32.602 ms per image, approximately 93.25% lower than that of Swin Transformer V2. These results show that combining global geometric statistics with radial boundary variations provides a balance between identification accuracy and processing efficiency under the evaluated conditions, supporting log end-face identification and traceability applications that prioritize response speed.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s021800142650059x" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-009">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Multi-scale Action Recognition of Athletes Based on Fusion of Large Language Models and Graph Convolutional Neural Networks</h3>
+<p>Yuan Liu; Hao Liu; Gautam Srivastava</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426500618</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426500618" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426500618" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Multi-scale Action Recognition of Athletes Based on Fusion of Large Language Models and Graph Convolutional Neural Networks</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426500618 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Aiming at the problems of single utilization of skeletal information, insufficient fusion of prior knowledge, and weak feature aggregation mechanism in existing skeleton-based action recognition methods, this paper proposes a language model knowledge-assisted multi-scale action recognition method (LA-GCN). This method deeply fuses the semantic understanding capability of the lightweight large language model ALBERT with graph convolutional networks for the first time, and achieves innovations from three aspects: 1. Construct a multi-scale skeleton graph structure to realize the complementary fusion of joint information with different granularities; 2. Utilize the semantic knowledge extracted by ALBERT to build a temporal relation graph and a hierarchical category relation graph, injecting prior knowledge from the spatio-temporal and semantic dimensions, respectively; 3. Design an encoder composed of multi-hop attention graph convolution and multi-scale temporal convolution modules to enhance the feature aggregation capability and dynamic topology modelling performance. Experiments on the public dataset NTU RGB+D and the self-constructed action dataset AS show that LAGCN is significantly superior to the latest mainstream methods in multiple evaluation metrics. Compared with the baseline model, the proposed method achieves an accuracy of 95.9% and 98.4% on NTU RGB+D under the X-Sub and X-View settings, and 94.3% on the self-constructed AS dataset, all obtaining the optimal performance. The number of model parameters is only 1.32M, enabling real-time processing capability on edge devices. This study provides a new paradigm of “semantic-driven, multi-scale collaboration” for action recognition and improves the model’s ability to understand and discriminate in complex sports scenarios.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426500618" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-010">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Hierarchical Time–Frequency Transformer for Cross-Subject Wearable Inertial Sensor Human Activity Recognition</h3>
+<p>Hailong Rong; Junru Zhang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426300018</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426300018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426300018" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Hierarchical Time–Frequency Transformer for Cross-Subject Wearable Inertial Sensor Human Activity Recognition</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426300018 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Wearable inertial-sensor-based human activity recognition (HAR) remains challenging because motion signals are non-stationary and exhibit substantial inter-subject variability. This work presents a hierarchical Transformer framework for cross-subject HAR and systematically investigates three design elements: Short-Time Fourier Transform (STFT)-based time–frequency representation, four-stage PVT-style hierarchical encoding with top–down multi-scale fusion, and optional ArcFace supervision. Experiments are conducted using the official subject-independent test split of UCI HAR and five-fold subject-grouped cross-validation on WISDM and UniMiB-SHAR. The WISDM raw stream contains 1,098,207 records and is segmented into 10,377 finite windows from all 36 subjects, while UniMiB-SHAR is decoded according to its axisblock storage layout. Five-seed experiments show that the ArcFace variant achieves 94.71% ± 0.22% accuracy on UCI HAR and 90.51% ± 0.61% on WISDM, whereas the Core variant achieves 69.53% ± 0.57% on UniMiB-SHAR. Relative to a compact 1DCNN, the proposed framework improves mean accuracy by 2.36 percentage points on WISDM and 7.40 percentage points on UniMiB-SHAR, with a 15.84-point macro-F1 improvement on UniMiB-SHAR. Strong 2D CNNs nevertheless retain higher absolute accuracy in some settings. Component ablations reveal that the contribution of STFT is dataset-dependent: it is nearly neutral on UCI HAR but improves mean accuracy by 5.36 and 8.27 percentage points on WISDM and UniMiB-SHAR, respectively. Feature-pyramid fusion provides a comparatively modest additional contribution, while ArcFace improves UCI HAR and WISDM but not UniMiB-SHAR. The proposed network requires approximately 381–420 million supported neural-network FLOPs, which is 9–24 times lower than those of the evaluated strong 2D backbones. Reducing the input resolution from 224 × 224 to 128 × 128 decreases the FLOP count by approximately 64% with only a 0.64-point accuracy reduction on UCI HAR. These results demonstrate a practical performance–complexity trade-off under cross-subject evaluation.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426300018" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-011">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Embedded Real Time Object&#x27;s Hardness Classification Using Digital Twin Wasserstein Generative Adversarial Network for Robotic Grippers</h3>
+<p>V. Bharathi; F. H. Shajin; Narendrasinh B. Gohil; K. N. Baluprithviraj</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426500606</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426500606" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426500606" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Embedded Real Time Object&#x27;s Hardness Classification Using Digital Twin Wasserstein Generative Adversarial Network for Robotic Grippers</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426500606 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The field of robotics known as embedded robotics is concerned with building and developing robotic systems that are embedded within specialized hardware and software platforms. Robotic grippers is to obtain information from a manipulated object, robotic grippers able tobe outfitted through tactile sensing devices. Only a few researches in existing concentrated on hardness classification for robotic applications without solving computational cost issue. To overcome this issue, embedded real time objects hardness classification using digital twin Wasserstein generative adversarial network for robotic grippers (ERT-OHC-DTWGAN-RG). Initially, Tactile sensing array is a placed on Baxter robot for object hardness classification, then the data is gathered grasping objects with two-fingered robotic gripper fitted through tactile sensing device which contains cubes and merged data. Afterwards the data provides preprocessing using Adaptive Kernel Kalman Filter (AKKF) for noise reduction and signal smoothing. Then preprocessed data were passed through feature extraction stage, were Four Grayscale statistical features likes Mean, Standard deviation, Skewness, Kurtosis are extracted based on Adaptive Synchro extracting transform (ASET). Finally, the extracted features are fed to Digital Twin Wasserstein Generative Adversarial Network (DTWGAN) used for effectively classify the objects hardness classification such as cubes and merged. In general, Digital Twin Wasserstein Generative Adversarial Network classifier cannot be express adapting optimization policies to determine optimal parameters to ensure accurate Objects hardness classification. Therefore, Red Piranha Optimization (RPO) proposed to optimize Digital Twin Wasserstein Generative Adversarial Network, which accurately classifies objects hardness. Then, embedded implementation proposed real-time tactile sensing system for hardness categorization the edge depend on Digital Twin Wasserstein Generative Adversarial Network. It developed and implemented a collection of functions in plain C which deliver essential layer functionalities of linear DTWGAN model. The proposed method&#x27;s performance is examined using performance metrics including such as Accuracy, mean error, latency, energy consumption and inference time. The proposed ERT-OHC-DTWGAN-RG method achieves an overall classification accuracy of 99.55%, demonstrating highly reliable object hardness classification. Compared to existing methods the proposed model attains 20.54%, 21.76%, and 23.89% higher accuracy, 20.12%, 20.34%, and 21.43% lower energy consumption, and 15.34%, 17.68%, and 12.34% lower inference time, respectively.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426500606" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-012">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Advanced Cancer Diagnosis using miRNA Biomarkers with Dual Interactive Wasserstein Generative Adversarial Network and Bear Smell Search Algorithm</h3>
+<p>R. Sankara Narayanan; M. Senthil Kumar; B. Chidhambararajan; S. K. Susee</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426590500</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426590500" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426590500" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Advanced Cancer Diagnosis using miRNA Biomarkers with Dual Interactive Wasserstein Generative Adversarial Network and Bear Smell Search Algorithm</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426590500 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Cancer diagnosis relies on molecular biomarkers like microRNA (miRNA), which play a vital role in gene regulation and disease progression. However, existing classification models face challenges with inaccurate feature selection and suboptimal performance, leading to lower diagnostic accuracy and higher error rates. In this paper, Advanced Cancer Diagnosis using miRNA Biomarkers with Dual Interactive Wasserstein Generative Adversarial Network and Bear Smell Search Algorithm (CCMB-DIWGAN-BSSA) is proposed. Here, the input data is collected from cancer genome atlas dataset. Afterwards, data are given into feature selection phase; Circle Search Algorithm (CSA) to Selecting significant features from dataset. Finally selected features are fed to DIWGAN for cancer classification, categorizing miRNA biomarkers into diagnostic, therapeutic, and prognostic classes. Finally, Bear Smell Search Algorithm (BSSA) is proposed to enhance the weight parameter of DIWGAN for classifying Cancer miRNA Biomarker. The CCMB-DIWGAN-BSSA method is implemented in Python, evaluated utilizing performance metrics likes accuracy, specificity, sensitivity, precision, error rate, FI-score, computation time, RoC. Results show that proposed CCMBDIWGAN- BSSA attains 17.58%, 23.18% and 13.92% higher accuracy; 19.43%, 12.84% and 21.63% lower error rate; and 15.37%, 14.83% and 18.34% lower computation time when analyzed with existing techniques: exploration of relevance of MicroRNA signatures for cancer finding with multiclass cancer classification (RMSCD-MCC), diagnostic plasma small extracellular vesicles miRNA signatures for pancreatic cancer utilizing ML techniques (DPSEV-PC-ML) and integrated investigation of cancer types reveals breast cancer-specific serum miRNA biomarker through relative expression orderings analysis (DCTR-BCSMB) respectively.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426590500" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-057-OF-013">
+<p class="kicker">International Journal of Pattern Recognition and Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Multi-view Identity-aware Collaborative Constraints via Mamba Interaction for Visual Intention Perception</h3>
+<p>Penglei Li; Guomao Xin; Lifang Wang; Tongzhen Si</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1142/s0218001426550256</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426550256" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1142/s0218001426550256" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Multi-view Identity-aware Collaborative Constraints via Mamba Interaction for Visual Intention Perception</strong></p><p class="abstract-meta">期刊：International Journal of Pattern Recognition and Artificial Intelligence · DOI：10.1142/s0218001426550256 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Visual intention perception could understand hidden human intentions from visual images on social media. Since each image may contain multiple intentions and different images may also belong to the same intention, the intention confusion phenomenon significantly increases the challenge. In this study, we propose a novel Multi-view Identityaware Collaborative Constraint via Mamba Integration (MICCMI) to correlate visual features for distinguishing different intentions from multiple views for visual intention perception. Specifically, a Mamba Integration (MI) module is constructed to correlate visual and corresponding text features. In the process, the module absorbs the complementary features between visual and text tokens and then implements the bidirectional selective scanning mechanism to build the internal relationship. Meanwhile, we design the Multi-view Identity-aware Collaborative Constraint (MICC) strategy to constrain the feature distribution from different aspects. In the process, the asymmetric loss is employed to judge whether each image feature belongs to each intention category by implementing a binary classification task. In addition, the probability decomposition consistency constraint is developed to focus on the identification effect of each intention for avoiding the multiple label conflict. Furthermore, we extend the center loss to decrease the intra-class variation. With collaborative constraints from multiple views, the deep model has the ability to distinguish different intentions and identify confusing information. Abundant experiments are implemented to demonstrate that the proposed method is effective and surpasses other state-of-the-art methods.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1142/s0218001426550256" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-087"><h3>Journal of the Royal Statistical Society Series B: Statistical Methodology · 网络首发 8 条</h3>
+<p>RSS/Crossref 发现源新登记 8 条 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-087-OF-001">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>Correction to: A new method for multinomial inference using Dempster–Shafer theory</h3>
+<p>作者未在官方目录完整给出</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag163</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag163/9285758" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag163" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Correction to: A new method for multinomial inference using Dempster–Shafer theory</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag163</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag163/9285758" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-002">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>Goodness-of-fit testing of the distribution of posterior classification probabilities for validating model-based clustering</h3>
+<p>Salima El Kolei; Matthieu Marbac</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag157</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag157/9273838" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag157" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Goodness-of-fit testing of the distribution of posterior classification probabilities for validating model-based clustering</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag157 · 摘要来源：Crossref 元数据</p><p class="abstract-body">We present a method for assessing the relevance of a model-based clustering result. Standard criteria like the adjusted-Rand index require external labels, which are unavailable in real problems. Our method instead provides an internal goodness-of-fit diagnostic: it tests the specification of the posterior probabilities of classification, and thereby evaluates the clustering mechanism. These probabilities lie on a simplex whose dimension is fixed by the number of clusters, so the procedure circumvents the curse of dimensionality and applies to high-dimensional data, where density-based tests fail. It requires only a consistent estimator of the parameters and the associated posterior probabilities, with no additional model fitting. Under the null hypothesis, any functional transformation of these probabilities has the same expectation under the fitted model and under the true data-generating process. The test is built from an empirical likelihood approach with a growing number of moment conditions, which broadens the class of detectable alternatives as the sample size increases. A block-splitting strategy accounts for parameter estimation and yields blockwise statistics that are approximated by independent chi-square variables. Under regularity conditions, we establish the asymptotic level of global tests based on their sum, maximum, and empirical distribution through Kolmogorov–Smirnov and Cramér–von Mises statistics.</p><p class="abstract-meta"><span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag157/9273838" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-003">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>Local effects of continuous instruments without positivity</h3>
+<p>Prabrisha Rakshit; Alexander W Levis; Luke Keele</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag156</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag156/9273837" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag156" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Local effects of continuous instruments without positivity</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag156 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Instrumental variables are a popular study design for the estimation of treatment effects in the presence of unobserved confounders. In the canonical instrumental variables design, the instrument is a binary variable. In many settings, however, the instrument is continuous. Standard estimation methods can be applied with continuous instruments, but they require strong assumptions. While recent work has introduced more flexible estimation approaches, these methods require a positivity assumption that is implausible in many applications. We describe a class of causal effects for continuous instruments and binary treatments that utilize a range of intervention distributions that are absolutely continuous with respect to the observed distribution of the instrument. This allows us to define estimands without needing a positivity assumption. Next, we develop doubly robust estimators for these estimands that allow for estimation of the nuisance functions via nonparametric estimators. In addition, we derive methods for profiling the principal strata as well as a method of sensitivity analysis. We evaluate our methods via simulation and demonstrate their feasibility using an application on the effectiveness of surgery for specific emergency conditions.</p><p class="abstract-meta"><span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag156/9273837" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-004">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>A semi-supervised framework for diverse multiple hypothesis testing scenarios</h3>
+<p>Jack Freestone; William Stafford Noble; Uri Keich</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag154</dd></div>
+<div><dt>证据层级</dt><dd>RSS_DISCOVERY</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag154/9267860" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag154" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A semi-supervised framework for diverse multiple hypothesis testing scenarios</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag154 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Standard multiple testing procedures are designed to report a list of discoveries, or suspected false null hypotheses, given the hypotheses’ p-values or test scores. Recently, there has been a growing interest in enhancing such procedures by combining additional information with the primary p-value or score. In line with this idea, we develop RESET, short for REScoring via Estimating and Training, which splits the data into a training part and an estimating part so that any semi-supervised learning approach can factor in the available side information while maintaining finite-sample error-rate control. Our practical implementation, RESET Ensemble, selects from an ensemble of classification algorithms so that it is compatible with a range of multiple testing scenarios without the need for the user to select the appropriate one. We apply RESET to both p-value- and competition-based multiple testing problems and show that RESET is (i) power-wise competitive, (ii) fast compared to most tools, and (iii) able to uniquely achieve finite-sample false discovery rate or false discovery exceedance control, depending on the user’s preference.</p><p class="abstract-meta"><span class="evidence"><a href="https://academic.oup.com/jrsssb/advance-article/doi/10.1093/jrsssb/qkag154/9267860" rel="noopener noreferrer">官方论文页面</a><small>academic.oup.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-005">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>Targeted learning of heterogeneous sources by informative feature sharing</h3>
+<p>Jie Hu; Yudong Wang; Tingyin Wang; Yumou Qiu; Yang Ning; Yong Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag152</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag152" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag152" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Targeted learning of heterogeneous sources by informative feature sharing</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag152 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Transfer learning has been proven useful for leveraging information from multiple similar source datasets to enhance the performance of the target model. A fundamental challenge in transfer learning is avoiding negative transfer when there is heterogeneity among the sources and between the source and target datasets. Traditional methods are typically based on identifying informative sources. This creates a binary all-in or all-out decision, potentially resulting in the loss of useful information. In this paper, we introduce targeted learning with informative feature sharing (Targeted-IFS), a new transfer learning framework for high-dimensional generalized linear models under heterogeneous sources. To avoid negative transfer and ensure effective transfer of useful information from sources, Targeted-IFS employs a pretransfer debiasing step to correct estimates of selected informative features across all sources, rather than selecting the informative sources. We theoretically show that the Targeted-IFS method avoids negative transfer, achieving a convergence rate no worse than the classical LASSO using only target data, regardless of source heterogeneity. Simulations confirm its robustness to complex source heterogeneity and improved prediction performance. Finally, we illustrate its effectiveness by predicting allergic reactions following SARS-CoV-2 infection based on a multi-site synthetic dataset that mimics real-world electronic health record data for the paediatric population.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag152" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-006">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>A new method for multinomial inference using Dempster–Shafer theory</h3>
+<p>Earl C Lawrence; Alexander C Murph; Scott A Vander Wiel; Chuanhai Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag151</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag151" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag151" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A new method for multinomial inference using Dempster–Shafer theory</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag151 · 摘要来源：Crossref 元数据</p><p class="abstract-body">A new method for multinomial inference is proposed by representing the cell probabilities as unordered segments on the unit interval and following Dempster–Shafer (DS) theory. The resulting DS posterior improves symmetry and learning properties with the final posterior model being characterized by a Dirichlet distribution. In addition to computational simplicity, the new model has desirable invariance properties related to category permutations, refinements, and coarsenings. Furthermore, posterior inference on relative probabilities among certain cells depends only on data for the cells in question. Finally, the model is quite flexible with regard to parameterization and the range of testable assertions.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag151" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-007">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>Rotated mean-field variational inference and iterative Gaussianization</h3>
+<p>Yifan Chen; Sifan Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag150</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag150" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag150" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Rotated mean-field variational inference and iterative Gaussianization</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag150 · 摘要来源：Crossref 元数据</p><p class="abstract-body">We propose an iterative Gaussianization method for sampling from unnormalized densities by repeatedly applying mean-field variational inference (MFVI) in rotated coordinate systems. At each iteration, the method selects a rotation, solves an MFVI subproblem in the rotated coordinates, and applies the inverse coordinatewise map to transform the current target closer to the standard Gaussian. The resulting algorithm provides a computationally efficient way to construct flow-like transport maps: it requires only MFVI subproblems, avoids large-scale optimization, and produces transformations that are easy to invert and evaluate. The effectiveness of the procedure depends on selecting informative rotations. We develop an efficient principal component analysis (PCA)-type method that chooses rotations from the leading eigenvectors of a cross-covariance matrix involving the target’s score function. Experiments on Bayesian posterior sampling tasks show that performing MFVI in the proposed PCA-rotated coordinate systems substantially improves over standard MFVI, and that the resulting iterative Gaussianization procedure provides accurate flow-like approximations at lower computational cost than conventional normalizing-flow variational approximations.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag150" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-087-OF-008">
+<p class="kicker">Journal of the Royal Statistical Society Series B: Statistical Methodology · ONLINE_FIRST</p>
+<h3>A latent semiparametric mixture model for robust heterogeneity learning in high dimensions</h3>
+<p>Lyuou Zhang; Boxiang Wang; Lulu Wang; Wen Zhou; Hui Zou</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1093/jrsssb/qkag149</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag149" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-27 12:07 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag149" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-27 12:07 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>A latent semiparametric mixture model for robust heterogeneity learning in high dimensions</strong></p><p class="abstract-meta">期刊：Journal of the Royal Statistical Society Series B: Statistical Methodology · DOI：10.1093/jrsssb/qkag149 · 摘要来源：Crossref 元数据</p><p class="abstract-body">Learning heterogeneity from high-dimensional data has become a fundamental task across many data-driven fields. Cluster analysis is a widely used unsupervised tool for this purpose, and many existing methods have been adapted to high-dimensional settings through sparsity constraints. In contrast to algorithmic approaches, model-based clustering offers clean theoretical guaranties and computational simplicity but can be restrictive in practice due to its reliance on specific parametric distributions. We propose a novel latent semiparametric mixture model for clustering, in which the observed data follow a Gaussian mixture after latent coordinate-wise monotone transformations. Furthermore, assuming a sparse optimal clustering rule in the latent space, we develop a new method, CESME, tailored for high-dimensional clustering. By allowing unspecified transformations, our framework becomes substantially more flexible and robust than traditional model-based approaches. The clustering error of CESME is shown to approach the optimal clustering error at a rate matching that obtained when the true transformations are known. Extensive simulations and real data analysis confirm that CESME outperforms a broad range of existing high-dimensional clustering methods, including those designed for single-cell RNA sequencing data. The online supplementary material contains technical proofs, additional discussions, and more numerical results.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1093/jrsssb/qkag149" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记或差异复核条目中题名或类型含勘误/撤稿字样的条目 <strong>1</strong> 篇；另列勘误登记 <strong>0</strong> 条。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>International Journal of Applied Earth Observation and Geoinformation</strong>：官方目录页未取得，基线/已见表 2026-V152 保持；官方 RSS 发现源新登记网络首发/在编 52 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>International Journal of Pattern Recognition and Artificial Intelligence</strong>：官方目录页未取得，基线/已见表 2026-V40-I10 保持；官方 RSS 发现源新登记网络首发/在编 13 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>Journal of the Royal Statistical Society Series B: Statistical Methodology</strong>：官方目录页未取得，基线/已见表 2026-V88-I3 保持；官方 RSS 发现源新登记网络首发/在编 8 条，题名见网络首发卡片，不作为完整期证据。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>International Journal of Applied Earth Observation and Geoinformation（REG-027）：International Journal of Applied Earth Observation and Geoinformation：ScienceDirect 官方目录（home/issues/V152–V156/Articles in Press）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整卷目录，不 claim，降级完成。发现源（ScienceDirect RSS + Crossref）2026 年及以后卷分布 {&#x27;156&#x27;: 26, &#x27;155&#x27;: 46, &#x27;154&#x27;: 88, &#x27;153&#x27;: 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>International Journal of Pattern Recognition and Artificial Intelligence（REG-057）：International Journal of Pattern Recognition and Artificial Intelligence：World Scientific 官方目录（home/LOI/V40 I10–I16/V41 I01/Online Ready）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整期目录，不 claim，降级完成。发现源（World Scientific RSS + Crossref）期分布 {&#x27;V?-I?&#x27;: 104, &#x27;V40-I15&#x27;: 1, &#x27;V40-I16&#x27; 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>Journal of the Royal Statistical Society Series B: Statistical Methodology（REG-087）：Journal of the Royal Statistical Society Series B: Statistical Methodology：Oxford Academic 官方目录（home/issue/V88 I3–I5/V89 I1/Advance Articles）curl 与 Playwright 均返回 HTTP 403 / Cloudflare “Just a moment”，无法核验官方完整期目录，不 claim，降级完成。发现源（OUP 当前期与 Advance Articles RSS + Crossref）期分布 {&#x27;V?-I?&#x27;: 80}；对照账本新登记网络首发 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-045 job 71（PENDING，due_on=2026-08-15）、REG-076 job 86（PENDING，due_on=2026-08-16）、REG-077 job 87（PENDING，due_on=2026-08-17）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 27 组任务。有界对账 4 项：job 71 REG-045（PENDING）；job 86 REG-076（PENDING）；job 87 REG-077（PENDING）；job 58 REG-017（FAILED_RETRYABLE）。四项均非本组期刊，保持原队列状态待对应组或专项巡检收口。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-26，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 27 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=28，并将 schedule_reconciled_through 推进到 2026-12-27。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>45db525c-b0ac-480c-903a-ffea6e08c7bb</code></li>
+<li>Commit ID：<code>DAILY-20261227-120730-45db525c</code></li>
+<li>Brief ID：<code>DAILY-20261227</code></li>
+<li>去重抑制：526 · 增量复核：0 · 对账任务：4 · 官方源失败计数：3 · 降级期刊：3 · 勘误撤稿：1</li>
+<li>正式期刊：REG-027、REG-057、REG-087 · 本批 claim 无</li>
+<li>下一次计划扫描日：2026-12-28（第 28 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 28</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 0/0 · 网络首发摘要 20/73</li>
+</ul></details>
+<p><img src="assets/2026-12-27_GIS-AI期刊每日摘要_第27组.png" width="1600" height="900" alt="第27组每日摘要图：3刊，有更新3，新完整期0，正式论文0，归期0，网络首发73，降级3，重复抑制526"></p>
+</section>
+</main>
+</body>
+</html>
