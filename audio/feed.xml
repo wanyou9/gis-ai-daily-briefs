@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Mon, 28 Dec 2026 13:45:00 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 14:05:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -148,6 +148,16 @@
     <itunes:duration>00:21:47</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-06 · 第 6 组 · 遥感学报 22 篇 · JIIS 26 篇 · JGSA 7 篇 · Nature Geoscience 7 篇（62 篇）</title>
+    <itunes:title>2026-10-06 · 第 6 组（62 篇）</itunes:title>
+    <description>本期为 2026-10-06 第 6 组日报补做（历史补做批次）。全组登记 64 条，62 篇带完整摘要并逐篇播报：遥感学报 22 篇（高分辨率植被覆盖度产品进展、作物模型与遥感同化进展、嫦娥六号微型激光角反射器、SSA-UNet 沙尘检测 99.46% 与 93.57%、风云三号降水星微波成像仪定位 −0.21±4.71 km 与 0.15±1.42 km、风云四号微波星仿真资料云检测、城市植被物候生长季提前 1.26 至 1.49 天、云南森林扰动 85.41% 与 Kappa 0.85、新疆棉花有限样本制图、FSC-Mask2Former 全景质量 57.0%、有序 SAR 海况划分、艾比湖透明度、ICESat-2 浅水地形、双原型状态空间少样本高光谱、多重注意力小目标检测、Mamba-CSNet 38.024 分贝、配准与变化检测轻量网络、TGS-Net、建筑语义道路提取、δ-M 加矢量辐射传输、全球农田水分利用效率、突发地表异常探测），Journal of Intelligent Information Systems 26 篇（评论增强序列推荐 RETSRec、犹豫模糊聚类可持续推荐、可持续性评价指标、实时情绪感知驾驶推荐、流行度偏差动态去偏、公平感知推荐基准、数字工作流推荐、动态反馈回路公平性、AlignGenRec、作物与肥料推荐、MAML 出行方式预测、中医知识图谱扩散推荐、地理标记媒体行程推荐、中医可解释推荐、共情问题生成、隐含情感分析、KG-Tune、OilRAGSQL、多样性推荐、强过滤器、数据集综述、多视图超图解耦、混合上下文查询扩展、GradeSQL、配置知识库直接诊断、检索支撑语言模型评估），Journal of Geovisualization and Spatial Analysis 7 篇（上海昼夜安全感知、iPhone 激光雷达精度、任务对齐混合专家起讫流预测、应急避难空间公平、建筑综合指令扩散、众包街景三维重建 CSRF、专题地图设计演进），Nature Geoscience 7 篇（海洋酸化与浮游植物磷代谢、超高压榴辉岩地热梯度、南极冰盖既定质量损失、北极气溶胶云反馈、胞外残留物与土壤碳、季风对流输送生物源气溶胶、卵石雨水形成实验）。另有 2 条无摘要条目未作介绍。</description>
+    <itunes:summary>遥感学报 22 · JIIS 26 · JGSA 7 · Nature Geoscience 7，共 62 篇</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/SNw3Z5DcE1" length="55390711" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-06</guid>
+    <pubDate>Tue, 06 Oct 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>01:16:55</itunes:duration>
   </item>
   <item>
     <title>2026-10-05 · 第 5 组 · JGS 16 篇 · Geosciences Journal 16 篇（32 篇）</title>
