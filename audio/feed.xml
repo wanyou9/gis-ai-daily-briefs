@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Sun, 27 Dec 2026 13:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 13:45:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,16 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-28 · 第 28 组 · PE&amp;RS 正式期次 13 篇 · 网络首发 6 篇（19 篇）</title>
+    <itunes:title>2026-12-28 · 第 28 组（19 篇）</itunes:title>
+    <description>本期为 2026-12-28 第 28 组日报。全组共登记 46 条，19 篇带完整摘要，全部来自 Photogrammetric Engineering &amp; Remote Sensing：正式期次 13 篇（空地影像透视不变匹配、跨模态场景坐标回归重定位、摄影测量网格几何纹理一致性无参考评价、无人机概率风险场动态避障、铁路点云语义分割、视觉激光雷达三维高斯泼溅 SLAM、水下影像检索正交卷积聚合、SatSplat 卫星影像二维高斯泼溅、多模态遥感配准综述、HLS 2.0 地表反射率 RadCalNet 验证、SuperGlue 结合局部优化的亚像素匹配、无人机热红外温控参照板辐射偏差校正、圆形标志无监督椭圆检测），网络首发 6 篇（旋转激光雷达惯导场景自适应位姿估计、沙漠次地表 X 与 L 波段 InSAR 制图、鄂州花湖机场 SBAS-InSAR 形变、江西双极化 SAR 洪涝监测、SCF-Net 遥感语义分割、EATNet 仿装目标检测）。另有 27 条 Journal of Computational and Graphical Statistics 网络首发登记条目未附摘要，未作介绍；统计汇总、发布说明、审计勘误等非学术内容跳过。</description>
+    <itunes:summary>PE&amp;RS 正式期次 13 篇 · 网络首发 6 篇，共 19 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/tM3wVsFIf2" length="19850493" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>00:27:34</itunes:duration>
+  </item>
   <item>
     <title>2026-12-27 · 第 27 组 · IJPR&amp;AI 13 篇 · JRSS-B 7 篇（20 篇）</title>
     <itunes:title>2026-12-27 · 第 27 组（20 篇）</itunes:title>
