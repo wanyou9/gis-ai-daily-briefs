@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2026-12-29 · 第 29 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}</style>
+</head>
+<body>
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2026/index.html">2026</a> / <a href="../../../../2026/12/index.html">12 月</a> / 第 29 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 29 组</h1>
+<p class="lead">第 29 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 25 条，重复抑制 432 条。Health &amp; Place 基线 2026-V99 尚未简报，按不回溯规则保持；Applied Artificial Intelligence 已见表 2025-V39-I1 保持；Computational Statistics 已见表 2026-V41-I6 保持。其中 3 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2026-12-29（北京时间）· 实际完成 2026-12-29 12:01 CST · 任务类型 ROUTINE · 第 29 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>3</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>0</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>25</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>3</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-28_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC28%E7%BB%84.html">上一篇：2026-12-28 第 28 组</a> · 下一篇计划：2026-12-30 第 30 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">源阻断</span> <strong>Health &amp; Place</strong> — 官方 ScienceDirect 目录（home/issues/vol 100-105）直连与 Playwright 均返回 Cloudflare 403，无法核验完整期。保持旧基线 2026-V99，候选期更新为 2026-V100;2026-V101;2026-V102;2027-V103；Crossref/RSS 发现源新登记网络首发/在编条目 16 条，重复抑制 180 条，不 claim 核查时间 2026-12-29 12:01 CST。 <span class="evidence"><a href="https://rss.sciencedirect.com/publication/science/13538292" rel="noopener noreferrer">官方目录</a><small>rss.sciencedirect.com · 2026-12-29 12:01 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Applied Artificial Intelligence</strong> — 官方 Current Issue（Playwright 200 OK）已切换为 Volume 41, Issue 1 (2027) 且仍标记 Issue In Progress（官方目录 4 篇）；但 2026-V40-I1 存档目录（/toc/uaai20/40/1）直连与 Playwright 多次尝试均遇 Cloudflare 403，无法取得官方完整期目录，故不得仅凭 Crossref（8 核查时间 2026-12-29 12:01 CST。 <span class="evidence"><a href="https://www.tandfonline.com/toc/uaai20/current" rel="noopener noreferrer">官方目录</a><small>www.tandfonline.com · 2026-12-29 12:01 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Computational Statistics</strong> — 官方 Springer Nature 页面（home/volumes-and-issues/41-6/41-7/41-8/42-1/articles 及官方 RSS）直连与两次 Playwright 均返回 HTTP 503 Backend is unhealthy，无法核验 2026-V41-I7 官方完整目录。保持已简报基线 2026-V41-I6，候选期保持 2026-V41-I7；Cros 核查时间 2026-12-29 12:01 CST。 <span class="evidence"><a href="https://api.crossref.org/journals/0943-4062/works?rows=100&amp;sort=published&amp;order=desc" rel="noopener noreferrer">官方目录</a><small>api.crossref.org · 2026-12-29 12:01 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>期刊</th><th>本期结论</th><th>新完整期</th><th>正式论文</th><th>归期</th><th>差异</th><th>网络首发</th><th>源健康</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>REG-029<br><strong>Health &amp; Place</strong></td><td>官方 ScienceDirect 目录（home/issues/vol 100-105）直连与 Playwright 均返回 Cloudflare 403，无法核验完整期。保持旧基线 2026-V99，候选期更新为 2026-V100;20</td><td>0</td><td>0</td><td>0</td><td>0</td><td>16</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-059<br><strong>Applied Artificial Intelligence</strong></td><td>官方 Current Issue（Playwright 200 OK）已切换为 Volume 41, Issue 1 (2027) 且仍标记 Issue In Progress（官方目录 4 篇）；但 2026-V40-I1 存档目录（/t</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td><code>OFFICIAL_403_CLOUDFLARE_ARCHIVE_TOC</code></td><td>DEGRADED</td></tr><tr><td>REG-089<br><strong>Computational Statistics</strong></td><td>官方 Springer Nature 页面（home/volumes-and-issues/41-6/41-7/41-8/42-1/articles 及官方 RSS）直连与两次 Playwright 均返回 HTTP 503 Backend</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td><td><code>OFFICIAL_503_SERVICE_UNAVAILABLE</code></td><td>DEGRADED</td></tr>
+</tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<p>本批无新 claim 的完整期次。</p>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-029"><h3>Health &amp; Place · 网络首发 16 条</h3>
+<p>Crossref/RSS 发现源新登记 16 条（官方目录 403 降级） 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-029-OF-001">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Social environment and neighbourhood characteristics as predictors for changes in leisure-time physical activity during retirement transition and beyond</h3>
+<p>Giacomo Pietro Vigezzi; Miika Tuominen; Tuija Leskinen; Jaana Pentti; Jussi Vahtera; Anna Odone; Sari Stenholm</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103778</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103778" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103778" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Social environment and neighbourhood characteristics as predictors for changes in leisure-time physical activity during retirement transition and beyond</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103778</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103778" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-002">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Community check-in: Co-designing nature-based social interventions with asylum seekers, refugees and local partners</h3>
+<p>Nerkez Opacin; Nicholas Hill; Sarah Bekessy; Ian Seal; Laura Coll-Planas; Meg Mundell; Jill Litt; Gabriela Elizabeth Garcia Velez; Katherine Johnson</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103780</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103780" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103780" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Community check-in: Co-designing nature-based social interventions with asylum seekers, refugees and local partners</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103780</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103780" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-003">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Uncovering the state of knowledge about healthcare gentrification: a scoping review</h3>
+<p>Christine Loignon; Justine Pineault; Sophie Dupéré; Nataly R. Espinoza Suarez; Isabelle Dufour; Martine Shareck; Philippe Apparicio; Julie Ouellet; Simone Amagnamoua; Marie-Claude Laferrière; Lara Maillet; Mathieu Bujold; Andrée-Anne Paré-Plante; Magaly Brodeur; David-Martin Milot; Elisabeth Martin; Helen Cole; Isabelle Wilson</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103787</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103787" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103787" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Uncovering the state of knowledge about healthcare gentrification: a scoping review</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103787</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103787" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-004">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Third places as public health resources for age-friendly and disability-inclusive communities</h3>
+<p>Janine Wiles; Karen Witten; Julie Spray; Anneka Anderson; Whaea Dolly Paul; Mythily Meher; Malakai Ofanoa; Bridget Doran; Shanthi Ameratunga</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103772</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103772" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103772" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Third places as public health resources for age-friendly and disability-inclusive communities</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103772</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103772" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-005">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Place and the making of mobile hepatitis C care</h3>
+<p>Tristan Duncan; Sophia Elvira Schroeder; Rebecca Winter; Mark Stoové; Kari Lancaster</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103782</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103782" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103782" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Place and the making of mobile hepatitis C care</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103782</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103782" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-006">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>How lived experiences within the food environment shapes fruit and vegetable access and choices in Nueva Ecija, the Philippines</h3>
+<p>Ilana Cliffer; Apple Espino; Arnan Araza; Diana Jean Umali; Ma Shiela Anunciado; Abigail Pabro; Emilita Monville-Oro; Imelda Angeles-Agdeppa; Danny Hunter; Jeline Marie Corpuz; Mitsui Chin Sen Yu; Aldrin Fandialan; Julia de Bruyn</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103768</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103768" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103768" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>How lived experiences within the food environment shapes fruit and vegetable access and choices in Nueva Ecija, the Philippines</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103768</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103768" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-007">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Kaumātua perspectives on ageing well in place: Healthcare accessibility and residential mobility in Waitaha Canterbury</h3>
+<p>Els Russell; Juanita Kane; Christina McKerchar; Angela Curl</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103786</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103786" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103786" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Kaumātua perspectives on ageing well in place: Healthcare accessibility and residential mobility in Waitaha Canterbury</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103786</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103786" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-008">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Are area-level social determinants of health equity linked with implementation at scale? An exploratory coincidence analysis of the INFANT program</h3>
+<p>Elly Ganakas; Penelope Love; Rachel Laws; Kylie D. Hesketh; Jiani Ma; Jo Salmon; Harriet Koorts</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103784</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103784" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103784" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Are area-level social determinants of health equity linked with implementation at scale? An exploratory coincidence analysis of the INFANT program</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103784</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103784" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-009">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Investigating the role of greenspace in cognitive aging: A 20-year U.S. cohort study</h3>
+<p>Jaime Madrigano; Sarah Edgington; Regina A. Shih; Scott R. Stephenson; Carlos Calvo Hernandez; Aisha S. Dickerson; Charlie H. Nguyễn; Beth Ann Griffin</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103781</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103781" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103781" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Investigating the role of greenspace in cognitive aging: A 20-year U.S. cohort study</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103781</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103781" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-010">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Cumulative perceived indoor environmental risk and health symptom burden: Flourishing as a psychosocial pathway</h3>
+<p>Nuo Han; Gabriel Bekö; Jingting Huang; Feng Huang; Pawel Wargocki; Linyan Li</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103765</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103765" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103765" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Cumulative perceived indoor environmental risk and health symptom burden: Flourishing as a psychosocial pathway</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103765</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103765" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-011">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Relational accessibility: Reconceptualizing ableist landscapes of care and spatial triage for people with physical disabilities</h3>
+<p>Heng-Chang Chi</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103783</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103783" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103783" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Relational accessibility: Reconceptualizing ableist landscapes of care and spatial triage for people with physical disabilities</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103783</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103783" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-012">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Co-exposure regimes at children&#x27;s everyday places: A spatial-analytical framework for multi-domain environmental assessment</h3>
+<p>Onur Tümtürk; Neşe Aydın; Eftade O. Gaga; Özlem Özden Üzmez; Gönenç Ozarlı; Aybüke Balahun Çoban; Göksun Yıldırım; Yücel Can Severcan</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103776</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103776" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103776" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Co-exposure regimes at children&#x27;s everyday places: A spatial-analytical framework for multi-domain environmental assessment</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103776</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103776" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-013">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Creating healthy food environments in English local government: what happens after a ‘window of opportunity’ opens? A qualitative study</h3>
+<p>Chiara Rinaldi; Elizabeth McGill; Cécile Knai; Mark Petticrew; Matt Egan</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103779</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103779" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103779" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Creating healthy food environments in English local government: what happens after a ‘window of opportunity’ opens? A qualitative study</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103779</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103779" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-014">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>Agent-based modelling of spatial co-occurrence and cholera exposure under urban decentralisation</h3>
+<p>Parna Mandal; Ed Manley</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103771</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103771" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103771" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Agent-based modelling of spatial co-occurrence and cholera exposure under urban decentralisation</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103771</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103771" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-015">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>“It made a world of difference”: Cultural navigation of relational accessibility</h3>
+<p>Karen Soldatic; Danielle Landry; Flavia L.M. Novais; Lexi Nahwegiizhic; Diane Rudakenga; John T. Ward; Line Melbøe</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103755</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103755" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103755" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>“It made a world of difference”: Cultural navigation of relational accessibility</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103755</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103755" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-029-OF-016">
+<p class="kicker">Health &amp; Place · ONLINE_FIRST</p>
+<h3>South Africa&#x27;s “darkest hour”: A qualitative ecological analysis of the psychosocial impact of loadshedding</h3>
+<p>Maria Marchetti-Mercer; Jennifer Watermeyer; Sumaya Laher; Tasneem Hassem</p>
+<dl>
+<div><dt>卷期</dt><dd>V103 · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1016/j.healthplace.2026.103775</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103775" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103775" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>South Africa&#x27;s “darkest hour”: A qualitative ecological analysis of the psychosocial impact of loadshedding</strong></p><p class="abstract-meta">期刊：Health &amp; Place · DOI：10.1016/j.healthplace.2026.103775</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1016/j.healthplace.2026.103775" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-059"><h3>Applied Artificial Intelligence · 网络首发 6 条</h3>
+<p>官方 V41-I1 在编目录及 Crossref 新登记 6 条 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-059-OF-001">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Performance and Resource Considerations in Automated Systematic Literature Review Using Natural Language Processing and Large Language Models</h3>
+<p>Ivan Terzić; Bjanka Vrljić; Danijel Mlinarić; Ana Meštrović; Ivica Botički</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2026.2773854</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY_IN_PROGRESS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773854" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2773854" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Performance and Resource Considerations in Automated Systematic Literature Review Using Natural Language Processing and Large Language Models</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2026.2773854</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773854" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-059-OF-002">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data</h3>
+<p>Gyuejeong Lee; Donghyun You; Daeyoung Choi</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2026.2773287</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY_IN_PROGRESS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773287" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2773287" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Machine Learning-Based Artillery Muzzle Velocity Prediction Using Live-Fire Data</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2026.2773287</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773287" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-059-OF-003">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>LLM4ASI: Large Language Models for Automated System Identification and Interpretable Machine Learning</h3>
+<p>Yuanlin Gu; Hua-Liang Wei</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2026.2773812</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY_IN_PROGRESS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773812" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2773812" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>LLM4ASI: Large Language Models for Automated System Identification and Interpretable Machine Learning</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2026.2773812</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2026.2773812" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-059-OF-004">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Tennis Player’s Action Recognition for Recurrent Perceptron Neural Network Optimized with Starling Murmuration Optimizer Algorithm</h3>
+<p>Fengming Wan</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2024.2434303</dd></div>
+<div><dt>证据层级</dt><dd>OFFICIAL_DIRECTORY_IN_PROGRESS</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2024.2434303" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2024.2434303" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Tennis Player’s Action Recognition for Recurrent Perceptron Neural Network Optimized with Starling Murmuration Optimizer Algorithm</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2024.2434303</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/08839514.2024.2434303" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-059-OF-005">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>Discovering Latent Preference-Related Review Communities using Transformer-Enhanced Topic–Network Models</h3>
+<p>Paul H. Atandoh; Peter Atandoh; Kevin H. Lee; Abdullah Alfarwan; Fengli Zhang; Enock Adu Bonsu</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2026.2770380</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770380" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770380" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Discovering Latent Preference-Related Review Communities using Transformer-Enhanced Topic–Network Models</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2026.2770380</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770380" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-059-OF-006">
+<p class="kicker">Applied Artificial Intelligence · ONLINE_FIRST</p>
+<h3>OptiDeepSORT: Motion-Aware Framework for Large-Scale Crowd Tracking Under Severe Occlusions</h3>
+<p>Tianyu Zhu; Cheng-Jie Jin</p>
+<dl>
+<div><dt>卷期</dt><dd>V40 · I1</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/08839514.2026.2770367</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770367" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770367" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>OptiDeepSORT: Motion-Aware Framework for Large-Scale Crowd Tracking Under Severe Occlusions</strong></p><p class="abstract-meta">期刊：Applied Artificial Intelligence · DOI：10.1080/08839514.2026.2770367</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1080/08839514.2026.2770367" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-089"><h3>Computational Statistics · 网络首发 3 条</h3>
+<p>Crossref 发现源新登记 3 条（官方 503 降级） 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-089-OF-001">
+<p class="kicker">Computational Statistics · ONLINE_FIRST</p>
+<h3>Wasserstein-Semivariogram clustering: integrating optimal transport with spatial dependence for distributional data</h3>
+<p>Mohammed Sabri; Antonio Balzanella; Rosanna Verde</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s00180-026-01828-1</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01828-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01828-1" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Wasserstein-Semivariogram clustering: integrating optimal transport with spatial dependence for distributional data</strong></p><p class="abstract-meta">期刊：Computational Statistics · DOI：10.1007/s00180-026-01828-1</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01828-1" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-089-OF-002">
+<p class="kicker">Computational Statistics · ONLINE_FIRST</p>
+<h3>Group regularization and variable selection for proportional odds logistic regression</h3>
+<p>Nathaniel E. Helwig</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s00180-026-01826-3</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01826-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01826-3" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Group regularization and variable selection for proportional odds logistic regression</strong></p><p class="abstract-meta">期刊：Computational Statistics · DOI：10.1007/s00180-026-01826-3 · 摘要来源：Crossref 元数据</p><p class="abstract-body">The proportional odds logistic regression model extends the generalized linear model to ordinal response variables, which are frequently encountered in the health and social sciences. Many applications of ordinal response regression require selecting the variables to include as predictors in the model, which can be a challenge when many potential predictors exist. Regularization methods have been shown to be effective for selecting coefficients in proportional odds logistic regression; however, in many practical applications, model terms are represented by more than one coefficient. In this paper, we propose using a group elastic net penalty for group regularization and variable selection of terms in proportional odds logistic regression. We develop a scalable algorithm for fitting the model with high-dimensional predictors and/or a large number of ordered response levels. Simulation studies are conducted to explore the computational efficiency and selection consistency properties of the proposed group elastic net penalized estimator for proportional odds logistic regression. Finally, four real data examples from the educational sciences are used to demonstrate the potential of the proposed method for building sparse and robust prediction rules.</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01826-3" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-089-OF-003">
+<p class="kicker">Computational Statistics · ONLINE_FIRST</p>
+<h3>Statistical inference and application of two-dimensional autoregressive dynamic conditional Generalized Pareto Model</h3>
+<p>Yaxuan Liu; Xu Zhao; Haiqing Chen; Fengying Zhang; Weihu Cheng</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I7</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1007/s00180-026-01822-7</dd></div>
+<div><dt>证据层级</dt><dd>CROSSREF_METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01822-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 2026-12-29 12:01 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01822-7" rel="noopener noreferrer">DOI</a><small>doi.org · 2026-12-29 12:01 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Statistical inference and application of two-dimensional autoregressive dynamic conditional Generalized Pareto Model</strong></p><p class="abstract-meta">期刊：Computational Statistics · DOI：10.1007/s00180-026-01822-7</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://doi.org/10.1007/s00180-026-01822-7" rel="noopener noreferrer">官方论文页面</a><small>doi.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>Health &amp; Place</strong>：官方目录页未取得，基线/已见表 2026-V99 保持；官方 RSS 发现源新登记网络首发/在编 16 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>Applied Artificial Intelligence</strong>：官方目录页未取得，基线/已见表 2025-V39-I1 保持；官方 RSS 发现源新登记网络首发/在编 6 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>Computational Statistics</strong>：官方目录页未取得，基线/已见表 2026-V41-I6 保持；官方 RSS 发现源新登记网络首发/在编 3 条，题名见网络首发卡片，不作为完整期证据。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>Health &amp; Place（REG-029）：官方 ScienceDirect 目录（home/issues/vol 100-105）直连与 Playwright 均返回 Cloudflare 403，无法核验完整期。保持旧基线 2026-V99，候选期更新为 2026-V100;2026-V101;2026-V102;2027-V103；Crossref/RSS 发现源新登记网络首发/在编条目 16 条，重复抑制 180 条，不 claim 完整期。 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>Applied Artificial Intelligence（REG-059）：官方 Current Issue（Playwright 200 OK）已切换为 Volume 41, Issue 1 (2027) 且仍标记 Issue In Progress（官方目录 4 篇）；但 2026-V40-I1 存档目录（/toc/uaai20/40/1）直连与 Playwright 多次尝试均遇 Cloudflare 403，无法取得官方完整期目录，故不得仅凭 Crossref（89 篇）claim 2026-V40-I1。保持已简报基线 2025-V39-I1，候选期 2026-V40-I1;2027-V41-I1；新登记网络首发/在编条目 6 条，重复抑制 155 条。 源健康 <code>OFFICIAL_403_CLOUDFLARE_ARCHIVE_TOC</code>，结果 DEGRADED。</li><li>Computational Statistics（REG-089）：官方 Springer Nature 页面（home/volumes-and-issues/41-6/41-7/41-8/42-1/articles 及官方 RSS）直连与两次 Playwright 均返回 HTTP 503 Backend is unhealthy，无法核验 2026-V41-I7 官方完整目录。保持已简报基线 2026-V41-I6，候选期保持 2026-V41-I7；Crossref 发现源（V41-I7 现见 20 篇）新登记条目 3 条，重复抑制 97 条，不 claim 完整期。 源健康 <code>OFFICIAL_503_SERVICE_UNAVAILABLE</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-045 job 71（PENDING，due_on=2026-08-15）、REG-076 job 86（PENDING，due_on=2026-08-16）、REG-077 job 87（PENDING，due_on=2026-08-17）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 29 组任务。本轮 due-reconciliation --limit 4 返回 4 个非第 29 组历史到期任务（job_id=[71, 86, 87, 58]），保持 PENDING 等待对应组复核；本组 3 刊均降级，不推进 next_reconcile_on。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-28，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 29 组例行扫描；本地提交成功后 active_month 保持 2026-12、current_cycle 保持 8，next_group=30，并将 schedule_reconciled_through 推进到 2026-12-29。</li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>eadadf5e-8e90-4271-9f0f-0c864852a88c</code></li>
+<li>Commit ID：<code>DAILY-20261229-115042-eadadf5e</code></li>
+<li>Brief ID：<code>DAILY-20261229</code></li>
+<li>去重抑制：432 · 增量复核：0 · 对账任务：4 · 官方源失败计数：3 · 降级期刊：3 · 勘误撤稿：0</li>
+<li>正式期刊：REG-029、REG-059、REG-089 · 本批 claim 无</li>
+<li>下一次计划扫描日：2026-12-30（第 30 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 30</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 0/0 · 网络首发摘要 1/25</li>
+</ul></details>
+<p><img src="assets/2026-12-29_GIS-AI期刊每日摘要_第29组.png" width="1600" height="900" alt="第29组每日摘要图：3刊，有更新3，新完整期0，正式论文0，归期0，网络首发25，降级3，重复抑制432"></p>
+</section>
+</main>
+</body>
+</html>

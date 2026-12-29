@@ -1,50 +1,7 @@
 {
-  "brief_count": 139,
+  "brief_count": 140,
   "level": "ROOT",
   "recent_briefs": [
-    {
-      "brief_id": "DAILY-20261128",
-      "commit_id": "DAILY-20261128-120332-c2ae1f53",
-      "completed_run_date": "2026-11-28",
-      "counts": {
-        "changed_journals": 3,
-        "complete_issues": 2,
-        "degraded_sources": 0,
-        "formal_articles": 131,
-        "formal_assignments": 93,
-        "journals": 3,
-        "online_first_updates": 27
-      },
-      "format": "HTML",
-      "group_id": 28,
-      "html_sha256": "e9f38f4bf0eaa40dcbc0ffddfd04238461e11e6d2668288cfecf53e69ee5c7ff",
-      "index_anchor": "brief-DAILY-20261128",
-      "kind": "DAILY_ROTATION",
-      "logical_date": "2026-11-28",
-      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/11/2026-11-28_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC28%E7%BB%84.html",
-      "release_report": "releases/DAILY-20261128-120332-c2ae1f53/2026/11/2026-11-28_GIS-AI期刊每日轮检简报_第28组.html",
-      "release_summary_image": "releases/DAILY-20261128-120332-c2ae1f53/2026/11/assets/2026-11-28_GIS-AI期刊每日摘要_第28组.png",
-      "report": "2026/11/2026-11-28_GIS-AI期刊每日轮检简报_第28组.html",
-      "scheduled_date": "2026-11-28",
-      "status": "PUBLISHED",
-      "summary": "第 28 组共检查 3 种正式期刊；确认 2 个新完整期次、131 篇正式论文（含归期 93 篇），已见表期次差异复核 18 篇；登记网络首发/在编/未来期 27 条，重复抑制 156 条；新完整期为 Applied Intelligence 2026-V56-I16（官方目录 69 篇，且已有后续官方期 I17）与 JCGS 2026-V35-I4（官方 Current Issue，44 篇）；Applied Intelligence 已见表 2026-V56-I15 官方目录由 50 篇增至 68 篇，仅列 18 篇归期差异（含 1 篇勘误），不重印整期；I17 官方目录仅 8 篇且无后续官方期，只登记不 claim；PE&RS 官方 Ingenta 目录最新为 2026-V92-I11（6 篇研究论文与已简报集合一致，不重印），I12 官方页 404，保持候选不 claim。",
-      "summary_image": "2026/11/assets/2026-11-28_GIS-AI期刊每日摘要_第28组.png",
-      "summary_image_sha256": "d39db0652db2b538fdbe213bf8e13f4f395075ffbc4de93df5b750288da50408",
-      "task_type": "ROUTINE",
-      "tasks": [
-        {
-          "anchor": "task-ROUTINE-20261128-G28",
-          "coverage_month": "2026-11",
-          "group": 28,
-          "scheduled_date": "2026-11-28",
-          "status": "COMPLETED",
-          "task_id": "ROUTINE-20261128-G28",
-          "task_type": "ROUTINE"
-        }
-      ],
-      "title": "GIS-AI 期刊每日轮检简报 · 第 28 组",
-      "updated_at": "2026-11-28T12:31:18.133706+08:00"
-    },
     {
       "brief_id": "DAILY-20261129",
       "commit_id": "DAILY-20261129-121312-bbd009d3",
@@ -1316,7 +1273,7 @@
       "release_summary_image": "releases/DAILY-20261228-120525-aa6af00a/2026/12/assets/2026-12-28_GIS-AI期刊每日摘要_第28组.png",
       "report": "2026/12/2026-12-28_GIS-AI期刊每日轮检简报_第28组.html",
       "scheduled_date": "2026-12-28",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 28 组共检查 3 种正式期刊；确认 2 个新完整期次、13 篇正式论文（含归期 13 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 33 条，重复抑制 315 条。新完整期为 Photogrammetric Engineering & Remote Sensing claim 2026-V92-I12（6 篇，归期 6 篇）；Photogrammetric Engineering & Remote Sensing claim 2026-V93-I1（7 篇，归期 7 篇）。Applied Intelligence 已见表 2026-V56-I16 保持；Journal of Computational and Graphical Statistics 已见表 2026-V35-I4 保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-28_GIS-AI期刊每日摘要_第28组.png",
       "summary_image_sha256": "c59eb032279eb36a858e682c4bf94575f7960571c833cacb1278900b6cce7482",
@@ -1334,6 +1291,49 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 28 组",
       "updated_at": "2026-12-28T12:08:27.237932+08:00"
+    },
+    {
+      "brief_id": "DAILY-20261229",
+      "commit_id": "DAILY-20261229-115042-eadadf5e",
+      "completed_run_date": "2026-12-29",
+      "counts": {
+        "changed_journals": 3,
+        "complete_issues": 0,
+        "degraded_sources": 3,
+        "formal_articles": 0,
+        "formal_assignments": 0,
+        "journals": 3,
+        "online_first_updates": 25
+      },
+      "format": "HTML",
+      "group_id": 29,
+      "html_sha256": "e12936bb3ef542a7fd90543c4fd31fe6baa93bd038152b1f0592faa43eac9f21",
+      "index_anchor": "brief-DAILY-20261229",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2026-12-29",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-29_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC29%E7%BB%84.html",
+      "release_report": "releases/DAILY-20261229-115042-eadadf5e/2026/12/2026-12-29_GIS-AI期刊每日轮检简报_第29组.html",
+      "release_summary_image": "releases/DAILY-20261229-115042-eadadf5e/2026/12/assets/2026-12-29_GIS-AI期刊每日摘要_第29组.png",
+      "report": "2026/12/2026-12-29_GIS-AI期刊每日轮检简报_第29组.html",
+      "scheduled_date": "2026-12-29",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 29 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 25 条，重复抑制 432 条。Health & Place 基线 2026-V99 尚未简报，按不回溯规则保持；Applied Artificial Intelligence 已见表 2025-V39-I1 保持；Computational Statistics 已见表 2026-V41-I6 保持。其中 3 种期刊因官方源问题降级完成。",
+      "summary_image": "2026/12/assets/2026-12-29_GIS-AI期刊每日摘要_第29组.png",
+      "summary_image_sha256": "6a6fc2f90816b059f8e233e269e6fb52cfc6477c77bf6d6a569db1d848934845",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20261229-G29",
+          "coverage_month": "2026-12",
+          "group": 29,
+          "scheduled_date": "2026-12-29",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20261229-G29",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 29 组",
+      "updated_at": "2026-12-29T12:02:38.706227+08:00"
     }
   ],
   "retention": {
@@ -1352,10 +1352,10 @@
     "title": "GIS-AI 期刊每日轮检简报"
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-28",
+  "updated_date": "2026-12-29",
   "years": [
     {
-      "brief_count": 139,
+      "brief_count": 140,
       "index": "2026/index.html",
       "manifest": "index/2026.json",
       "month_count": 6,
