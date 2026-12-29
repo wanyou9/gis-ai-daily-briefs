@@ -1316,7 +1316,7 @@
       "release_summary_image": "releases/DAILY-20261229-115042-eadadf5e/2026/12/assets/2026-12-29_GIS-AI期刊每日摘要_第29组.png",
       "report": "2026/12/2026-12-29_GIS-AI期刊每日轮检简报_第29组.html",
       "scheduled_date": "2026-12-29",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 29 组共检查 3 种正式期刊；确认 0 个新完整期次、0 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 25 条，重复抑制 432 条。Health & Place 基线 2026-V99 尚未简报，按不回溯规则保持；Applied Artificial Intelligence 已见表 2025-V39-I1 保持；Computational Statistics 已见表 2026-V41-I6 保持。其中 3 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-29_GIS-AI期刊每日摘要_第29组.png",
       "summary_image_sha256": "6a6fc2f90816b059f8e233e269e6fb52cfc6477c77bf6d6a569db1d848934845",
