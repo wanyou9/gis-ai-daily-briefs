@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Mon, 28 Dec 2026 14:05:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 13:45:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,16 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-29 · 第 29 组 · Computational Statistics 网络首发 1 篇（1 篇）</title>
+    <itunes:title>2026-12-29 · 第 29 组（1 篇）</itunes:title>
+    <description>本期为 2026-12-29 第 29 组日报。全组共登记 25 条网络首发条目，分属 Health &amp; Place（16 条）、Applied Artificial Intelligence（6 条）与 Computational Statistics（3 条）；其中仅 1 条附有可核验摘要，即 Computational Statistics 网络首发的《比例优势逻辑回归的分组正则化与变量选择》（Group regularization and variable selection for proportional odds logistic regression），已逐段忠实播报。其余 24 条仅有题名与元数据、摘要尚未入库，未作介绍；统计汇总、发布说明、审计勘误等非学术内容跳过。</description>
+    <itunes:summary>Computational Statistics 网络首发 1 篇，共 1 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/Q5OPKlFriZ" length="1570525" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>00:02:10</itunes:duration>
+  </item>
   <item>
     <title>2026-12-28 · 第 28 组 · PE&amp;RS 正式期次 13 篇 · 网络首发 6 篇（19 篇）</title>
     <itunes:title>2026-12-28 · 第 28 组（19 篇）</itunes:title>
