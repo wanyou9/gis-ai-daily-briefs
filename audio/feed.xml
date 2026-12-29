@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Tue, 29 Dec 2026 13:45:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 02:45:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -158,6 +158,16 @@
     <itunes:duration>00:21:47</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-07 · 第 7 组 · 地理学报 21 篇 · Science China Information Sciences 32 篇（53 篇）</title>
+    <itunes:title>2026-10-07 · 第 7 组（53 篇）</itunes:title>
+    <description>本期为 2026-10-07 第 7 组日报。全组共登记 107 条，53 篇带完整摘要并逐篇播报：地理学报正式期次 21 篇（综合地理学学科定位、地理学拟人化概念模型、乡村地域系统NATURE六维测度、农业气候韧性框架、边境地理学、空气动力学粗糙度长度反演、三极微塑料、城市碳氮水循环、蒙古高原戈壁演变、新疆耕地流转与劳动力转移、关中平原生态网络韧性、武夷山国家公园地方性知识、江苏省国土空间博弈、植被GPP干旱阈值、山西聚落遗址、辽河流域生态系统服务、中国碳中和路径、耕地碳储量远程流动、东天山树轮气温重建、全球隐含可再生能源、中国历史地图集修订）；Science China Information Sciences 正式期次 29 篇（具身智能与自然演化、社会信息物理系统、量子计量与单光子损耗、量子攻击检测、参考系无关量子密钥分发、辅助能级条件操作、声表面波多维力传感器、氟金云母介质、64位闪存存算一体、ODE-带容错控制、多终端姿态规划、RV-LIO、马尔可夫跳变系统、二维系统融合滤波、自预测Mamba、隐私保护一致性、多空间图索引、格上多重签名、脉冲网络调度、工业异常检测大模型、光栅化引擎、多尺度扩散预测、二维磁体磁隧道结、SmartFEC、共享GPU推理调度、多基站与RIS部署、意图驱动组网、室内跟踪锚点调度、应急群组通信），网络首发 3 篇（相位编码侧信道安全量子密钥分发、三维IGZO异构存算一体架构、忆阻器事件触发视觉神经元）。另有 54 条无摘要或仅有题名的登记条目未作介绍；统计汇总、发布说明、审计勘误等非学术内容跳过。</description>
+    <itunes:summary>地理学报 21 篇 · Science China Information Sciences 32 篇，共 53 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/R2i5H5Sigj" length="35897931" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-07</guid>
+    <pubDate>Wed, 07 Oct 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>00:49:51</itunes:duration>
   </item>
   <item>
     <title>2026-10-06 · 第 6 组 · 遥感学报 22 篇 · JIIS 26 篇 · JGSA 7 篇 · Nature Geoscience 7 篇（62 篇）</title>
