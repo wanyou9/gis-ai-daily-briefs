@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Tue, 29 Dec 2026 02:45:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:50:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,16 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2026-12-30 · 第 30 组 · Artificial Intelligence Review 正式 39 篇与网络首发 21 篇（60 篇）</title>
+    <itunes:title>2026-12-30 · 第 30 组（60 篇）</itunes:title>
+    <description>本期为 2026-12-30 第 30 组日报。全组共 79 条登记，其中 Artificial Intelligence Review 正式期次 39 篇与网络首发 21 篇共 60 篇附有可核验摘要，已逐篇起承转合地忠实播报，网络首发条目在刊物名后注明网络首发；Spatial and Spatio-temporal Epidemiology 的网络首发 8 条与 Computational Statistics &amp; Data Analysis 的 11 条（含 Editorial Board）摘要尚未入库，未作介绍。统计汇总、发布与降级说明、期刊总览、审计勘误等非学术内容均已跳过。</description>
+    <itunes:summary>Artificial Intelligence Review 正式期次 39 篇与网络首发 21 篇，共 60 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/z7qUVG7n71" length="49391848" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>01:08:35</itunes:duration>
+  </item>
   <item>
     <title>2026-12-29 · 第 29 组 · Computational Statistics 网络首发 1 篇（1 篇）</title>
     <itunes:title>2026-12-29 · 第 29 组（1 篇）</itunes:title>
