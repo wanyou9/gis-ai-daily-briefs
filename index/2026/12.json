@@ -1272,7 +1272,7 @@
       "release_summary_image": "releases/DAILY-20261230-115004-553b7089/2026/12/assets/2026-12-30_GIS-AI期刊每日摘要_第30组.png",
       "report": "2026/12/2026-12-30_GIS-AI期刊每日轮检简报_第30组.html",
       "scheduled_date": "2026-12-30",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 30 组共检查 3 种正式期刊；确认 1 个新完整期次、39 篇正式论文（含归期 39 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 40 条，重复抑制 524 条。新完整期为 Artificial Intelligence Review claim 2026-V59-I12（39 篇，归期 39 篇）。Spatial and Spatio-temporal Epidemiology 基线 2026-V57 尚未简报，按不回溯规则保持；Computational Statistics & Data Analysis 基线 2026-V217 尚未简报，按不回溯规则保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2026/12/assets/2026-12-30_GIS-AI期刊每日摘要_第30组.png",
       "summary_image_sha256": "43cdba42877eba031336519ced83ed6241f6cca403849f629d2f6439a67ec956",
