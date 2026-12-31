@@ -1322,7 +1322,7 @@
       "release_summary_image": "releases/AUDIT-20261231-120907-3472365c/2026/12/assets/2026-12-31_GIS-AI期刊月末全刊更新审计摘要.png",
       "report": "2026/12/2026-12-31_GIS-AI期刊月末全刊更新审计简报.html",
       "scheduled_date": "2026-12-31",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "北京时间 2026-12-31 MONTH_END_31_AUDIT：冻结 98 刊两遍审计；52 刊官方页面可达，46 刊有证据降级；未越界确认新完整期次/正式论文/网络首发（均为 0）；重复抑制 2 项；指纹变化 44 刊，未 claim 候选 31 个；失败 0。",
       "summary_image": "2026/12/assets/2026-12-31_GIS-AI期刊月末全刊更新审计摘要.png",
       "summary_image_sha256": "e3e67429526b971fae21b261443390e281e95490d09e5fb1a3430cfa5a35870d",
