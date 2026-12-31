@@ -1,5 +1,5 @@
 {
-  "brief_count": 141,
+  "brief_count": 142,
   "level": "YEAR",
   "months": [
     {
@@ -43,7 +43,7 @@
       "status": "READY"
     },
     {
-      "brief_count": 30,
+      "brief_count": 31,
       "index": "2026/12/index.html",
       "manifest": "index/2026/12.json",
       "month": "12",

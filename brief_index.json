@@ -1,50 +1,7 @@
 {
-  "brief_count": 141,
+  "brief_count": 142,
   "level": "ROOT",
   "recent_briefs": [
-    {
-      "brief_id": "DAILY-20261130",
-      "commit_id": "DAILY-20261130-120017-b0af0689",
-      "completed_run_date": "2026-11-30",
-      "counts": {
-        "changed_journals": 3,
-        "complete_issues": 1,
-        "degraded_sources": 2,
-        "formal_articles": 26,
-        "formal_assignments": 26,
-        "journals": 3,
-        "online_first_updates": 51
-      },
-      "format": "HTML",
-      "group_id": 30,
-      "html_sha256": "15abc6cdeb8d239cc5379bc3ac12135e56335e065cdaa2ddd9084fccc5f316d7",
-      "index_anchor": "brief-DAILY-20261130",
-      "kind": "DAILY_ROTATION",
-      "logical_date": "2026-11-30",
-      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/11/2026-11-30_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC30%E7%BB%84.html",
-      "release_report": "releases/DAILY-20261130-120017-b0af0689/2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
-      "release_summary_image": "releases/DAILY-20261130-120017-b0af0689/2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
-      "report": "2026/11/2026-11-30_GIS-AI期刊每日轮检简报_第30组.html",
-      "scheduled_date": "2026-11-30",
-      "status": "PUBLISHED",
-      "summary": "第 30 组共检查 3 种正式期刊；确认 1 个新完整期次、26 篇正式论文（含归期 26 篇），已见表期次差异复核 0 篇（Artificial Intelligence Review 2026-V59-I10 官方 25 篇题名集合与已简报完全一致，不重印）；登记网络首发/在编/未来期 51 条，重复抑制 252 条；新完整期为 Artificial Intelligence Review 2026-V59-I11（官方封面 November 2026，目录 26 篇且已有后续官方期 I12，全部为账本已有网络首发归期）；I12 官方封面 December 2026，今日未到正式月份，只登记不 claim；Spatial and Spatio-temporal Epidemiology 与 Computational Statistics & Data Analysis 官方目录直连与 Playwright 均为 Cloudflare 403，保持旧基线 2026-V57 / 2026-V217，Crossref/RSS 仅作发现，不 claim。",
-      "summary_image": "2026/11/assets/2026-11-30_GIS-AI期刊每日摘要_第30组.png",
-      "summary_image_sha256": "158ebea0b9f7bd38df40d0054f11bc44517bf984ce82e56d040850c50e84b8f3",
-      "task_type": "ROUTINE",
-      "tasks": [
-        {
-          "anchor": "task-ROUTINE-20261130-G30",
-          "coverage_month": "2026-11",
-          "group": 30,
-          "scheduled_date": "2026-11-30",
-          "status": "COMPLETED",
-          "task_id": "ROUTINE-20261130-G30",
-          "task_type": "ROUTINE"
-        }
-      ],
-      "title": "GIS-AI 期刊每日轮检简报 · 第 30 组",
-      "updated_at": "2026-11-30T12:14:11.895829+08:00"
-    },
     {
       "brief_id": "DAILY-20261201",
       "commit_id": "DAILY-20261201-120011-8f9bc2e4",
@@ -1334,6 +1291,56 @@
       ],
       "title": "GIS-AI 期刊每日轮检简报 · 第 30 组",
       "updated_at": "2026-12-30T11:56:25.414013+08:00"
+    },
+    {
+      "brief_id": "AUDIT-20261231",
+      "commit_id": "AUDIT-20261231-120907-3472365c",
+      "completed_run_date": "2026-12-31",
+      "counts": {
+        "changed_journals": 0,
+        "complete_issues": 0,
+        "completed_journals": 52,
+        "degraded_journals": 46,
+        "degraded_sources": 46,
+        "delta_review": 0,
+        "duplicate_suppressed": 2,
+        "failed_journals": 0,
+        "formal_articles": 0,
+        "formal_assignments": 0,
+        "journals": 98,
+        "online_first_updates": 0,
+        "tasks": 1
+      },
+      "format": "HTML",
+      "group_id": null,
+      "html_sha256": "262c3c4f2d71d4ffdf1a39adf83e51c940cc9be1a99188293e9b3d838c0f7dc7",
+      "index_anchor": "brief-AUDIT-20261231",
+      "kind": "MONTH_END_31_AUDIT",
+      "logical_date": "2026-12-31",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-31_GIS-AI%E6%9C%9F%E5%88%8A%E6%9C%88%E6%9C%AB%E5%85%A8%E5%88%8A%E6%9B%B4%E6%96%B0%E5%AE%A1%E8%AE%A1%E7%AE%80%E6%8A%A5.html",
+      "release_report": "releases/AUDIT-20261231-120907-3472365c/2026/12/2026-12-31_GIS-AI期刊月末全刊更新审计简报.html",
+      "release_summary_image": "releases/AUDIT-20261231-120907-3472365c/2026/12/assets/2026-12-31_GIS-AI期刊月末全刊更新审计摘要.png",
+      "report": "2026/12/2026-12-31_GIS-AI期刊月末全刊更新审计简报.html",
+      "scheduled_date": "2026-12-31",
+      "status": "LOCAL_COMMITTED",
+      "summary": "北京时间 2026-12-31 MONTH_END_31_AUDIT：冻结 98 刊两遍审计；52 刊官方页面可达，46 刊有证据降级；未越界确认新完整期次/正式论文/网络首发（均为 0）；重复抑制 2 项；指纹变化 44 刊，未 claim 候选 31 个；失败 0。",
+      "summary_image": "2026/12/assets/2026-12-31_GIS-AI期刊月末全刊更新审计摘要.png",
+      "summary_image_sha256": "e3e67429526b971fae21b261443390e281e95490d09e5fb1a3430cfa5a35870d",
+      "task_type": "MONTH_END_31_AUDIT",
+      "tasks": [
+        {
+          "anchor": "task-AUDIT-20261231-ALL",
+          "coverage_month": "2026-12",
+          "group": null,
+          "group_id": null,
+          "scheduled_date": "2026-12-31",
+          "status": "COMPLETED",
+          "task_id": "AUDIT-20261231-ALL",
+          "task_type": "MONTH_END_31_AUDIT"
+        }
+      ],
+      "title": "GIS-AI 期刊月末全刊更新审计简报",
+      "updated_at": "2026-12-31T12:13:30.570056+08:00"
     }
   ],
   "retention": {
@@ -1355,7 +1362,7 @@
   "updated_date": "2026-12-30",
   "years": [
     {
-      "brief_count": 141,
+      "brief_count": 142,
       "index": "2026/index.html",
       "manifest": "index/2026.json",
       "month_count": 6,
