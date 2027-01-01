@@ -1442,6 +1442,15 @@
   },
   "schema_version": "2.1",
   "task_index": {
+    "AUDIT-20261231-ALL": {
+      "anchor": "brief-AUDIT-20261231",
+      "brief_id": "AUDIT-20261231",
+      "commit_id": "AUDIT-20261231-120907-3472365c",
+      "completed_run_date": "2026-12-31",
+      "logical_date": "2026-12-31",
+      "report": "2026/12/2026-12-31_GIS-AI期刊月末全刊更新审计简报.html",
+      "scheduled_date": "2026-12-31"
+    },
     "ROUTINE-20261201-G01": {
       "anchor": "brief-DAILY-20261201",
       "brief_id": "DAILY-20261201",
@@ -1711,18 +1720,9 @@
       "logical_date": "2026-12-30",
       "report": "2026/12/2026-12-30_GIS-AI期刊每日轮检简报_第30组.html",
       "scheduled_date": "2026-12-30"
-    },
-    "AUDIT-20261231-ALL": {
-      "anchor": "brief-AUDIT-20261231",
-      "brief_id": "AUDIT-20261231",
-      "commit_id": "AUDIT-20261231-120907-3472365c",
-      "completed_run_date": "2026-12-31",
-      "logical_date": "2026-12-31",
-      "report": "2026/12/2026-12-31_GIS-AI期刊月末全刊更新审计简报.html",
-      "scheduled_date": "2026-12-31"
     }
   },
   "timezone": "Asia/Shanghai",
-  "updated_date": "2026-12-30",
+  "updated_date": "2027-01-01",
   "year": 2026
 }

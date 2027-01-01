@@ -1,0 +1,71 @@
+{
+  "brief_count": 1,
+  "briefs": [
+    {
+      "brief_id": "DAILY-20270101",
+      "commit_id": "DAILY-20270101-120627-e84f3a7a",
+      "completed_run_date": "2027-01-01",
+      "counts": {
+        "changed_journals": 2,
+        "complete_issues": 1,
+        "degraded_sources": 2,
+        "formal_articles": 21,
+        "formal_assignments": 0,
+        "journals": 4,
+        "online_first_updates": 6
+      },
+      "format": "HTML",
+      "group_id": 1,
+      "html_sha256": "feb594a18a56e1ff414dd80e5553affeb80b20a767d28865ed4ede1d624fcbca",
+      "index_anchor": "brief-DAILY-20270101",
+      "kind": "DAILY_ROTATION",
+      "logical_date": "2027-01-01",
+      "public_url": "https://wanyou9.github.io/gis-ai-daily-briefs/2027/01/2027-01-01_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC1%E7%BB%84.html",
+      "release_report": "releases/DAILY-20270101-120627-e84f3a7a/2027/01/2027-01-01_GIS-AI期刊每日轮检简报_第1组.html",
+      "release_summary_image": "releases/DAILY-20270101-120627-e84f3a7a/2027/01/assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png",
+      "report": "2027/01/2027-01-01_GIS-AI期刊每日轮检简报_第1组.html",
+      "scheduled_date": "2027-01-01",
+      "status": "LOCAL_COMMITTED",
+      "summary": "第 1 组共检查 4 种正式期刊；确认 1 个新完整期次、21 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 6 条，重复抑制 121 条。新完整期为 地球信息科学学报 claim 2026-V28-I12（21 篇，归期 0 篇）。International Journal of Health Geographics 基线 2025-V24-I1 尚未简报，按不回溯规则保持；Computational Intelligence 已见表 2026-V42-I6 保持；Statistics in Medicine 已见表 2026-V45-I25-27 保持。其中 2 种期刊因官方源问题降级完成。",
+      "summary_image": "2027/01/assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png",
+      "summary_image_sha256": "e7146d48050a69be346f3138a9853fdb4281f2c7f3aaec78f87a34e7450afcd2",
+      "task_type": "ROUTINE",
+      "tasks": [
+        {
+          "anchor": "task-ROUTINE-20270101-G01",
+          "coverage_month": "2027-01",
+          "group": 1,
+          "scheduled_date": "2027-01-01",
+          "status": "COMPLETED",
+          "task_id": "ROUTINE-20270101-G01",
+          "task_type": "ROUTINE"
+        }
+      ],
+      "title": "GIS-AI 期刊每日轮检简报 · 第 1 组",
+      "updated_at": "2027-01-01T12:16:46.293663+08:00"
+    }
+  ],
+  "level": "MONTH",
+  "month": "01",
+  "month_key": "2027-01",
+  "scheduled_date_index": {
+    "2027-01-01": [
+      "ROUTINE-20270101-G01"
+    ]
+  },
+  "schema_version": "2.1",
+  "task_index": {
+    "ROUTINE-20270101-G01": {
+      "anchor": "brief-DAILY-20270101",
+      "brief_id": "DAILY-20270101",
+      "commit_id": "DAILY-20270101-120627-e84f3a7a",
+      "completed_run_date": "2027-01-01",
+      "logical_date": "2027-01-01",
+      "report": "2027/01/2027-01-01_GIS-AI期刊每日轮检简报_第1组.html",
+      "scheduled_date": "2027-01-01"
+    }
+  },
+  "timezone": "Asia/Shanghai",
+  "updated_date": "2027-01-01",
+  "year": 2027
+}

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2027-01-01 · 第 1 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}
+/* Current brief: readable header navigation and responsive tables */
+.hero a, .hero a:visited { color: #fff; }
+.metric span, .evidence small, .paper dd, .paper dt { font-size: 14px; }
+.paper .kicker, .abstract-drawer .abstract-meta, .abstract-drawer > summary::after { font-size: 14px; }
+#formal .paper h4 { margin-top: 0; }
+@media(max-width:620px) {
+  .table-wrap { display: block; max-width: 100%; overflow-x: auto; }
+  #daily-summary table { min-width: 0; }
+}
+.toc ol { display: flex; flex-wrap: wrap; gap: 0 28px; padding-left: 24px; }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2027/index.html">2027</a> / <a href="../../../../2027/01/index.html">1 月</a> / 第 1 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 1 组</h1>
+<p class="lead">第 1 组共检查 4 种正式期刊；确认 1 个新完整期次、21 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 6 条，重复抑制 121 条。新完整期为 地球信息科学学报 claim 2026-V28-I12（21 篇，归期 0 篇）。International Journal of Health Geographics 基线 2025-V24-I1 尚未简报，按不回溯规则保持；Computational Intelligence 已见表 2026-V42-I6 保持；Statistics in Medicine 已见表 2026-V45-I25-27 保持。其中 2 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2027-01-01（北京时间）· 实际完成 2027-01-01 12:16 CST · 任务类型 ROUTINE · 第 1 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>4</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>1</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>21</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>6</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2026/12/2026-12-31_GIS-AI%E6%9C%9F%E5%88%8A%E6%9C%88%E6%9C%AB%E5%85%A8%E5%88%8A%E6%9B%B4%E6%96%B0%E5%AE%A1%E8%AE%A1%E7%AE%80%E6%8A%A5.html">上一篇：2026-12-31 月末全刊更新审计</a> · 下一篇计划：2027-01-02 第 2 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#task-ROUTINE-20270101-G01">扫描任务</a></li>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次与逐篇卡片</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">新期次</span> <strong>地球信息科学学报</strong> — claim 2026-V28-I12，正式论文 21 篇（归期 0）。官方当期已更新至 2026-V28-I12（出版日期 2026-12-25），确认 21 篇正式学术论文（官方目录另列 2 条会议/编委会通知未计入论文）；21/21 篇均取得官方中文摘要。2027-V29-I1 尚未上线；官方 just_accepted 页面为前端壳未返回可解析目录，不以 Crossref 冒充。 核查时间 2027-01-01 12:16 CST。 <span class="evidence"><a href="https://www.dqxxkx.cn/CN/Y2026/V28/I12" rel="noopener noreferrer">官方期次目录</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 一级证据</small></span> <span class="evidence"><a href="https://www.dqxxkx.cn/CN/Y2026/V28/I12" rel="noopener noreferrer">官方期次目录</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 一级证据</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Computational Intelligence</strong> — OFFICIAL_403_CLOUDFLARE 核查时间 2027-01-01 12:16 CST。 <span class="evidence"><a href="https://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1467-8640" rel="noopener noreferrer">官方期次目录（本次不可访问）</a><small>onlinelibrary.wiley.com · 2027-01-01 12:16 CST · 链接核验失败</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Statistics in Medicine</strong> — OFFICIAL_403_CLOUDFLARE 核查时间 2027-01-01 12:16 CST。 <span class="evidence"><a href="https://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1097-0258" rel="noopener noreferrer">官方期次目录（本次不可访问）</a><small>onlinelibrary.wiley.com · 2027-01-01 12:16 CST · 链接核验失败</small></span></li>
+</ul>
+</section>
+<section id="task-ROUTINE-20270101-G01"><h2>扫描任务</h2><div class="table-wrap"><table><caption>本次扫描任务</caption><thead><tr><th scope="col">Task_ID</th><th scope="col">Task_Type</th><th scope="col">Coverage_Month</th><th scope="col">Scheduled_Date</th><th scope="col">组号</th><th scope="col">执行顺序</th><th scope="col">Run_Mode</th><th scope="col">实际执行时间</th><th scope="col">状态</th><th scope="col">失败原因</th></tr></thead><tbody><tr><td>ROUTINE-20270101-G01</td><td>ROUTINE</td><td>2027-01</td><td>2027-01-01</td><td>1</td><td>1</td><td>CURRENT</td><td>2027-01-01T12:06:27+08:00</td><td>已扫描</td><td>无</td></tr></tbody></table></div></section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">期刊</th><th scope="col">本期结论</th><th scope="col">新完整期</th><th scope="col">正式论文</th><th scope="col">归期</th><th scope="col">差异</th><th scope="col">网络首发</th><th scope="col">源健康</th><th scope="col">结果</th></tr></thead>
+<tbody>
+<tr><td>REG-061<br><strong>Computational Intelligence</strong></td><td>Wiley 官方目录（curl 与 Playwright 均返回 HTTP 403 Cloudflare 验证页）降级，失败闭锁不确认新期次或差异。RSS（HTTP 200，14 条）与 Crossref（HTTP 200）仅作发现信号：提</td><td>N/A</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-091<br><strong>Statistics in Medicine</strong></td><td>Wiley 官方目录（curl 与 Playwright 均返回 HTTP 403 Cloudflare 验证页）降级，失败闭锁不确认新期次。RSS（HTTP 200，8 条，含 V46-I1-2 及 1 条勘误发现信号）与 Crossre</td><td>N/A</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-001<br><strong>地球信息科学学报</strong></td><td>claim 2026-V28-I12（21 篇，归期 0）</td><td>1</td><td>21</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK</code></td><td>COMPLETED</td></tr><tr><td>REG-031<br><strong>International Journal of Health Geographics</strong></td><td>保持已见表 —；网络首发新登记 6 条</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td><td><code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code></td><td>COMPLETED</td></tr>
+</tbody></table></div></section>
+<section id="daily-summary"><h2>每日摘要图</h2><img src="assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png" width="1600" height="900" alt="第1组每日摘要图：4种正式期刊，有更新2，新完整期1，正式论文21，网络首发6，降级2"><div class="table-wrap"><table><caption>每日摘要图对应计数</caption><thead><tr><th scope="col">已检查正式期刊</th><th scope="col">有更新期刊</th><th scope="col">已确认新完整期</th><th scope="col">正式论文</th><th scope="col">网络首发</th><th scope="col">降级期刊</th><th scope="col">重复抑制</th></tr></thead><tbody><tr><td>4</td><td>2</td><td>1</td><td>21</td><td>6</td><td>2</td><td>121</td></tr></tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="issue-REG-001-7692c9ae702c"><h3>地球信息科学学报 · 2026-V28-I12 · 正式 21 篇</h3>
+<p>官网 /CN/current 与 /CN/Y2026/V28/I12 字节完全一致，出版日期 2026-12-25（不晚于扫描日 2027-01-01），2027 年第 1 期尚未上线；共解析 21 篇具 DOI 正式学术论文（另含 2 条会议/编委会新闻通知不计入论文卡片）。 <span class="evidence"><a href="https://www.dqxxkx.cn/CN/Y2026/V28/I12" rel="noopener noreferrer">官方期次目录</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 一级证据</small></span></p>
+<article class="paper" id="REG-001-V28-I12-001">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于SD-PLUS复合模型的中国耕地保护空间格局多情景模拟</h3>
+<p>陈义勇; 张朝霞; 杜今朝; 郭仁忠</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.250509</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250509" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.250509" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于SD-PLUS复合模型的中国耕地保护空间格局多情景模拟</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.250509 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】精准识别未来耕地安全底线、优化耕地保护空间格局，是保障国家粮食安全、推进国土空间格局优化和乡村振兴的核心任务。现有研究多聚焦于耕地历史格局解析与现状评估，对未来不同发展路径下耕地需求的动态响应及其空间配置的模拟仍显不足。【方法】研究构建了宏观数量结构预测与微观空间格局模拟相结合的SD-PLUS复合模型，基于SD模型模拟未来社会经济变化和土地利用需求，结合PLUS模型模拟土地利用变化格局，可较好模拟不同社会经济情景下土地利用动态。采用2000—2020年全国土地利用、社会经济发展及基础地理信息数据，模拟了惯性发展、生态优先、农业优先和经济优先4种发展情景下2035年与2050年中国耕地需求与空间格局，识别了不同粮食自给率目标下耕地保护分级格局。【结果】 ① 未来不同情景下耕地总量变化差异明显，2050年总量相较于2020年，农业优先情景下面积基本稳定（+0.06%），经济优先情景下流失最严重（-1.52%）；② 受人口变化与膳食水平提升影响，2035年与2050年粮食总需求预计分别为6.52~7.23亿t与6.34~7.70 亿t，对应耕地需求底线分别为124.55~132.52万km2与103.32~118.52万km2，显示出远期耕地需求压力可能随单产增长而缓解，但近期耕地保有量要求仍较高；③ 耕地保护格局呈现“核心稳定、梯度扩展”特征，黑龙江等14省纳入2050年底线格局，陕西、江西等省随自给水平提高逐步纳入满意与理想格局。【结论】基于此，研究提出实施差异化格局管控和多尺度协同保护机制，优化耕地资源配置，增强国家粮食安全保障能力。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250509" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-002">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于方言地理学的方言分布格局及地理影响因素分析</h3>
+<p>彭大庆; 秦昆; 吴建华; 林珲; 卢宾宾</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260563</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260563" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260563" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于方言地理学的方言分布格局及地理影响因素分析</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260563 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】方言的分布格局是语言历史演变与地理环境长期互动的结果，考察地理要素对方言分布的影响及其作用机制，是方言地理学的核心议题。河南省信阳市地处中原官话与黄孝方言深度接触的前沿地带，兼具南北过渡的地理特征与复杂的方言面貌，具有重要的方言学研究价值。【方法】本文选取该区域的109个方言点的500字读音作为实验数据，采用方言有效对立相似度的方法构建方言相似度矩阵，利用谱聚类逐级分区。通过与中原官话和黄孝方言两大亲缘方言区的比较，计算出黄孝方言接近系数，从而判定信阳方言的归属。利用Kruskal-Wallis检验、偏Mantel检验、卡方检验和中介效应检验等方法分析高程、坡度、河流以及行政区划等地理因素与方言分布格局的相关性及影响机制。【结果】 ① 不同方言小片的地形分布有显著的异质性，为解释信潢小片的形成提供了可能性；② 河流对方言分布的影响具有两重性，在信阳地区均显著；③ 行政边界对方言分布格局的影响显著，且历史县界的影响略强于现行县界；④ 河流对方言分布格局的影响大部分由行政边界介导，而行政边界的作用则主要来源于其直接效应。【结论】本研究为汉语方言分布格局的识别及其形成的地理因素分析提供了定量研究方法，未来可结合更精细的空间分析模型和多类型语言材料，进一步揭示方言分布格局的形成与演化机制。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260563" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-003">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>面向千年尺度极端旱涝事件的序列重建与制图表达</h3>
+<p>刘威; 李爽; 杨煜达; 孙涛; 张人禾</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.250550</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250550" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.250550" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向千年尺度极端旱涝事件的序列重建与制图表达</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.250550 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】空间综合人文学与社会科学的研究范式，为历史气候研究提供了新的视角，其核心在于将空间思维与时空信息技术融入对人文社会现象的解释之中。本文针对历史文献“记异略常”、时空分布不均，以及站点数据可视化以揭示极端旱涝宏观格局等核心问题，构建了一套涵盖数据重建与制图表达的完整方法体系。【方法】基于多源历史文献与器测资料，构建了分阶段、分级别、分区域的评估体系，利用“百分位阈值法”实现了千年尺度极端旱涝事件的均一化识别；采用站点单元分级设色与旱涝等级等值线叠加的可视化方法，并以站点面几何质心替代城市点进行空间插值。【结果】研究识别出中国东部季风区（北方、长江中下游、华南、西南及东北地区）共433个极端旱涝年份，重建了124个站点的千年旱涝等级数据集，并绘制了相应的专题地图。在数据重建结果方面，产出的“全国旱涝等级数据集”与《中国近五百年旱涝分布图集》相比在早期空白时段（1000—1469年）为124个站点重建了11 312个有效数据；在1470—1949年，对原有120个站点的数据进行了大规模修订与增补，共计20 384个数据得到了校正，其中纯新增有效数据达5 459个，实现了数据体系的拓展与质量的提升。验证结果表明，该方法在史料丰富区域实现了高置信度的均一识别，在制图表达上揭示了旱涝事件的空间梯度与“此旱彼涝”等宏观格局。【结论】本文验证了所提方法在历史气候专题制图中的适用性，形成了一套兼具科学严谨性与视觉表现力的技术路径，为处理长时序、时空不均质人文社会数据提供了可借鉴的方法框架。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250550" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-004">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>大运河文化旅游景区游客行为-感知耦合特征研究</h3>
+<p>李源; 霍艳虹; 邬东璠; 齐天语; 吴宜蔓; 胡婷煜</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260184</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260184" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260184" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>大运河文化旅游景区游客行为-感知耦合特征研究</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260184 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】在国家文化公园建设与文旅融合高质量发展背景下，游客游览行为规律与感知体验特征是实现线性遗产文旅空间精细化管理的重要依据。研究旨在构建游客“行为-感知”耦合分析框架，从空间关联视角揭示大运河文旅空间中游客游览模式、视觉感知价值及其空间关系。【方法】以北京通州大运河文化旅游景区为案例地，结合具有主动数字记录习惯的自主出游群体所生成的GPS轨迹与地理标记照片数据进行实证研究。首先，基于804条GPS轨迹提取时空序列特征，运用Ward层次聚类算法识别典型游览模式，并构建马尔科夫链模型分析游客空间转移特征；其次，采用Mask2Former模型对22 522张地理标记照片进行语义分割并提取12类视觉环境要素，量化不同游览模式下的视觉感知内容差异；再次，结合K-means聚类与问卷调查构建游客感知价值体系并进行空间制图；最后，运用核密度估计与双变量空间自相关方法揭示游览强度与感知价值的空间耦合模式。【结果】 ① 景区游客游览模式可划分为大运河森林公园西园游、景区南部游、大运河东岸游、大运河西岸游和大运河水上游5类，整体空间转移呈现“链式主导-局部团簇”的结构特征；② 不同游览模式下游客视觉感知内容呈现明显分异，游客感知价值亦在空间上具有异质性，且各维度得分在不同功能区域表现出差异化特征；③ 游客游览强度与感知价值总体呈显著正向空间自相关关系，双变量全局Moran&#x27;s I为0.428（Z=31.23，P=0.001）；局部LISA分析识别出高游览强度-高感知价值、低游览强度-低感知价值、高游览强度-低感知价值和低游览强度-高感知价值4类空间关联模式，其面积占比分别为13.43%、11.39%、8.64%和24.23%，反映出景区空间供给与游客体验需求之间的匹配与错位关系。【结论】本研究为线性文化遗产旅游空间中游客行为与感知的耦合研究提供新的分析路径，研究结果可为大运河国家文化公园及类似线性遗产景区的游线组织、景观提升与空间优化提供科学参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260184" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-005">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>历史GIS研究的发展动态、热点演进与国内外比较</h3>
+<p>任梦柯; 伍世代; 林小标; 伍博炜</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260279</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260279" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260279" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>历史GIS研究的发展动态、热点演进与国内外比较</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260279 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】历史地理信息系统（历史GIS）是历史地理学与地理信息技术交叉融合的重要研究方向，在历史时空数据整合、可视化表达及人地关系分析中具有独特价值。当前该领域综述性成果多以定性梳理为主，缺乏基于量化数据的系统性分析与可视化呈现。【分析】为了更全面、直观地揭示历史GIS领域的研究动态与知识结构，本文以Web of Science核心合集与CNKI数据库收录的1998—2025年历史GIS相关文献为数据源，采用文献计量学方法，结合节点频次、中介中心性及节点年轮等科学知识图谱关键指标，实现定量与定性相结合的探究。首先，对国内外文献数量和发文机构进行可视化分析，根据分段回归结果将国内外历史GIS研究划分为波动增长、平稳增长和快速增长3个阶段；并从频次、节点年轮、地域分布、合作特征4个方面进行机构特征分析。其次，通过关键词聚类与热点突现分析，揭示国内外历史GIS研究的知识结构与演进趋势，并基于上述阶段划分构建各阶段关键词共现网络图谱，从技术方法、数据基础和研究主题3个层面归纳不同阶段的研究特征。接着，构建国内外研究演进对比框架，在总结整体演进脉络的基础上，归纳中外差异化发展路径。最后，以跨学科属性为核心纽带，构建了贯通理论系统与空间系统的历史GIS认知框架，阐释了历史GIS对地球信息科学的贡献，并从学科体系建构、数据共享机制、人才培养与普及应用、技术融合与智能化发展4个方面分析当前面临的结构性挑战及未来发展方向。【结论】经过上述系统分析，本文总结出1998—2025年国内外历史GIS研究总体呈显著增长态势，并经历波动增长、平稳增长和快速增长3个阶段，研究热点总体呈现技术方法不断深化、数据基础逐步完善和研究主题持续拓展的演进特征。国外更突出跨学科协作、技术方法创新及近现代精细化研究，国内则更多体现历史地理学科传统、长时段历史地理过程研究与数字人文融合，形成了具有不同侧重的发展路径。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260279" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-006">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>多模态大模型驱动的敦煌市旅游短视频智能解析与目的地形象构建研究</h3>
+<p>汪胜兰; 黄银洲; 蒋小荣; 代浩宇; 张杭</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.250502</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250502" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.250502" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>多模态大模型驱动的敦煌市旅游短视频智能解析与目的地形象构建研究</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.250502 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】针对传统人文社会科学研究在处理短视频等高维时空数据时，难以实现跨模态特征融合和动态语义感知的技术瓶颈，本文创新性地构建了一个基于多模态大模型驱动的旅游短视频智能化分析框架，应用于旅游目的地形象（TDI）研究，旨在揭示空间智能驱动下短视频TDI建构的新范式。【方法】本研究以敦煌文旅局官方发布的3 582条短视频为大规模时空数据样本，依托GLM-4V-Plus视频理解大模型自主构建的智能化框架。该框架将短视频视为承载丰富语义信息的高维数据，通过模型解译关键帧，提取高频词TF-IDF值作为核心空间语义特征，并融合情感等信息。基于此，深入分析了短视频多模态符号的协同编码机制、三阶段传播策略的时序性演变，以及由TF-IDF表征的目的地要素在认知与情感维度上的结构性分异。 【结果】 ① 短视频通过多模态符号协同编码，驱动TDI生成范式从静态景观呈现转向沉浸式体验重构，形成“文化符号-情感氛围-总体意象”的递进式建构路径。这表明空间语义在TDI建构中发挥了核心作用。② TDI建构呈现显著的时序性演进，从早期阶段的稳态叙事（大漠奇观）转向发展阶段的虚拟韧性传播（数字敦煌），再到创新阶段的体验消费与形象多元化，体现了短视频媒介影响下TDI具有显著的流动性与动态重构特征。③ 认知与情感维度存在结构性差异的映射关系：通过对视频语义特征的分析，发现资源禀赋类要素主要触发用户对历史的神秘感与沧桑感；而功能体验类要素更易激发即时性的治愈感与交融感。【结论】本研究验证了多模态大模型技术在处理动态人文社会科学复杂数据方面的技术优势，为城市文旅部门构建更精准的空间智能驱动的旅游品牌提供了科学依据和技术借鉴。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250502" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-007">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>虚实空间城市社会融合时空模式分析方法研究</h3>
+<p>李苗苗; 贾涛; 杨心瑞; 秦昆; 刘天元</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.250581</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250581" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.250581" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>虚实空间城市社会融合时空模式分析方法研究</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.250581 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】社会融合是城市研究中的一个重要议题，是个体以特定维度在空间聚集所形成的社会空间交融现象。然而，现有研究大多聚焦居住或者工作空间静态融合，难以捕捉个体在活动空间中的动态接触模式，更忽视了虚拟空间的融合影响，不能为城市政策制定与定量治理提供全面有效依据。为弥补上述研究空白，本文旨在从虚实空间视角，探究城市社会融合的时空模式及其影响因素。【方法】利用轨迹数据识别夜间停留点，通过空间最近邻匹配和房价数据划分个体收入水平。基于现实空间和虚拟空间交互事件的定义，构建现实和虚拟接触网络，结合收入水平，计算现实空间的“暴露隔离”指标与虚拟空间的“虚拟隔离”指标，分析不同城市社会融合的时空分异规律。在城市内部，结合兴趣点（POI）数据，采用地理加权回归模型探究基础设施对社会融合的影响。【结果】为了验证方法的有效性，论文选用吉林省移动通讯数据开展实验，结果发现：在物理空间，隔离程度与城市建成区面积呈现负相关，而城市基础设施类型与空间布局则是影响社会融合的重要变量。设施数量与隔离程度呈指数衰减关系，而设施类型的影响具有空间异质性，例如，文化教育类基础设施在大型城市中表现为隔离的“高点”，而在中小城市却成为融合的“桥梁”。在虚拟空间，隔离程度较低且城市间差异较小，揭示了移动互联时代中的虚拟空间为实现跨阶层平等接触提供了物理空间之外的重要渠道。【结论】论文研究成果结合“暴露隔离”与“虚拟隔离”，拓展了社会融合研究的理论维度，为通过城市规划与数字治理促进社会融合提供了实证依据。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.250581" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-008">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>融合多类型时空需求点模拟与改进鲸鱼优化算法的院前急救站点优化选址</h3>
+<p>韩冰; 周冰; 牟家睿; 高飞; 严智勇; 胡明星; 王培晓; 丁远</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260077</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260077" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260077" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>融合多类型时空需求点模拟与改进鲸鱼优化算法的院前急救站点优化选址</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260077 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】院前急救需求具有显著的时空异质性和随机波动性，传统基于静态需求点、行政单元或历史平均热点的站点选址方法，难以同时刻画规划期急救需求空间不确定性、道路通行时间差异及不同病情对响应时间的敏感性。为支撑城市院前急救资源的精细化配置，本文提出一种融合多类型时空需求点模拟、最大期望生存选址模型与改进鲸鱼优化算法的急救站点优化方法。【方法】以南京市为研究区，基于2023—2024年120急救GPS数据识别急救需求空间分布特征，并结合2007—2024年年度急救需求量预测2030年急救需求规模。以预测结果为需求总量约束，分别采用核密度估计（Kernel Density Estimation，KDE）概率抽样和K-means热点扩散方法生成两类2030年急救模拟需求点。进一步结合南京市现状103个院前急救站点、 2 083个候选医疗服务地块、道路通行时间矩阵、病情类别占比、病情权重和时间—生存效益函数，构建以加权期望生存效益最大化为目标、以目标在途时间和最低服务覆盖率为约束的急救站点选址模型。针对大规模0~1离散组合优化问题，本文在鲸鱼优化算法中引入贪心初始化、Softmax映射和节点交换策略，形成改进鲸鱼优化算法，并通过基础算法对比、改进算法对比和消融实验评价其求解效果。【结果】当新增急救站点规模设定为50个、目标在途时间为8 min、最低服务覆盖率为0.95时，改进鲸鱼优化算法能够在两类需求情景下获得稳定的高质量选址结果。在KDE需求情景下，优化方案的加权期望生存效益为927 944.42，服务覆盖率为97.28%；在K-means需求情景下，加权期望生存效益为925 485.04，服务覆盖率为96.65%，均满足最低服务覆盖率要求。与“贪心解+节点交换”和改进遗传算法等对比方法相比，该算法在保持较高解质量的同时求解耗时分别降低了48.52%和55.81%。消融实验显示，贪心初始化主要提升初始解质量，Softmax映射主要提高离散搜索效率，节点交换策略有助于改善局部站点组合结果。两类需求模拟情景下各新增50个站点，其中39个候选站点被共同选中，占单一情景新增站点数量的78.0%，表明模型识别出的优先布局位置具有较高空间稳定性。【结论】本文方法能够在未来急救需求空间分布不确定条件下，综合考虑需求集聚特征、道路通行时间、病情差异和潜在救治效益，为南京市院前急救站点优化配置提供一种数据驱动的分析框架。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260077" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-009">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>人本与公平视角下的城市热环境研究进展与展望</h3>
+<p>古心悦; 刘庆芳; 张虹鸥</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260545</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260545" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260545" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>人本与公平视角下的城市热环境研究进展与展望</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260545 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】探讨全球变暖背景下人本与公平视角下城市热环境研究的知识结构、演进逻辑与议题进展，辨析热暴露、热风险不平等与热正义相关概念边界，提出未来研究路径。【方法】选取中国知网与 Web of Science 核心合集2022—2026年收录的 216篇文献作为计量样本，并回溯领域经典文献，整合文献计量分析与系统定性梳理方法开展研究。【结果】该领域形成人群动态热暴露与健康脆弱性评估、降温生态服务供需错配与环境公平测度、包容性气候适应与精准空间干预三大核心议题；研究方法以遥感建模为主，时空大数据、机器学习、微气候模拟等新技术快速应用；研究案例地呈现中国、美国双中心、辅以全球多城市比较的格局；沿“热环境变化-群动态暴露-差异化脆弱性-热风险不平等-适应性干预”逻辑链条，可区分静态/动态暴露评估、地表温度/人体热舒适指标适用范围，厘清热暴露差异、热风险不平等、热正义3层概念；当前研究存在理论本土化不足、主客观数据融合欠缺、干预落地与效果评估薄弱等短板。【结论】人本与公平导向的城市热环境（热正义）研究快速发展，后续可围绕本土化热正义理论构建、动态热暴露健康效应因果识别、干预公平评价与成效验证开展研究，为健康、包容、高韧性城市建设提供理论支撑与规划参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260545" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-010">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>感知建成环境对步行行为影响的荟萃分析</h3>
+<p>吴莞姝; 刘晓佳; 王灵萱</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260138</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260138" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260138" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>感知建成环境对步行行为影响的荟萃分析</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260138 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】系统验证感知建成环境对步行行为的影响，明确可步行性、安全性、美观性、多样性和舒适性5类感知的差异化作用特征。【方法】根据步行、步行行为、感知建成环境等关键词在Web of Science核心集和中国知网核心期刊数据库搜索学术论文筛选出67篇，在此基础上利用stata18.0软件进行荟萃分析，评估感知建成环境各维度对步行行为的影响，揭示主观感知因素在步行行为决策中的重要作用。【结果】感知建成环境对步行行为存在显著的积极影响；可步行性是步行行为发生的关键驱动因素；感知安全性并不总是促进步行行为的发生；美观性、多样性与舒适性这几大感知建成环境维度在一定程度上对步行行为有促进作用。【结论】在进行规划设计时不仅要满足步行的功能需求，还要充分考虑人的主观感知。基于荟萃分析的发现为可为“人本导向”的街道设计、社区生活圈规划提供理论依据，为智慧城市建设提供从“技术驱动”转向“体验驱动”的理论支撑。通过融合主观感知研究与智能技术，推动城市空间从“效率优先”向“健康与可持续”转型。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260138" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-011">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于新浪微博的非物质文化遗产关注度场边际识别与结构计算方法</h3>
+<p>周雪; 傅学庆; 张军海</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260308</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260308" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260308" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于新浪微博的非物质文化遗产关注度场边际识别与结构计算方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260308 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】社交媒体中用户生成的关注度数据蕴含丰富的空间语义信息，为揭示非物质文化遗产空间格局与演化规律提供了新途径。然而，如何描述关注度空间形态并识别其分布边际、计算关注热度结构层次、揭示不同非遗项目之间的语义结构关系，是当前研究中的一个实际问题。【方法】本文以新浪微博上国家级非遗剪纸项目的关注度数据为基础，提出一种非物质文化遗产关注度场模型构建与结构计算方法。首先，构建关注热度权重，量化关注度信息量；其次，采用面积占比与信息量占比差值最大化方法，识别关注度场边际；然后，综合运用核密度分析、等值线提取与突变点检测，计算关注热度结构层次；最后，以蔚县剪纸为例，分析其与广灵剪纸、丰宁剪纸之间的语义结构关系，验证该方法在非遗案例研究中的适用性。【结果】蔚县剪纸在国家级非遗剪纸项目关注度场中居于核心位置；非遗项目的关注度场呈现清晰的“核心-边缘”层次结构；同省及邻省范围内关注度空间分布高度一致，空间上主要表现为接纳与借鉴关系。【结论】本文构建的方法能够从社交媒体关注度数据中定量提取场边际并计算其结构，为非遗空间分布特征量化与分析提供参考，也可为同类文化空间结构研究提供方法借鉴。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260308" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-012">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>社区日尺度下建成环境与盗窃犯罪风险关联的空间异质性研究</h3>
+<p>徐子楠; 蒋晓敏; 王家豪; 郑滋椀</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260362</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260362" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260362" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>社区日尺度下建成环境与盗窃犯罪风险关联的空间异质性研究</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260362 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】针对建成环境与盗窃犯罪风险关联研究中存在的社区日尺度案件数据分布特征匹配不足、社区异质性识别与年度稳定性检验脱节等问题，本文构建面向社区日尺度盗窃案件的空间异质性分析框架，旨在为建成环境与犯罪风险关联的社区差异识别及年度延续性检验提供方法参考。【方法】以HN市63个社区连续六年的日盗窃案件为样本，选取节点型设施密度、POI（兴趣点）功能混合度、公交站点密度、建筑密度、土地利用混合度和城市热岛强度作为建成环境指标，并纳入气象、空气质量及星期、季节、节假日等控制变量。基于社区每日案件数量的分布特征，系统比较五种计数模型，优选负二项GTNNWR模型刻画建成环境与盗窃犯罪风险的关联及其社区差异，并通过连续两年结果的对比检验关联分布的年度延续性。 【结果】负二项GTNNWR在模型比较中表现最优，与社区日盗窃案件的分布特征高度契合。节点型设施密度、POI功能混合度、公交站点密度、建筑密度和土地利用混合度与盗窃犯罪风险呈正向关联，城市热岛强度则呈负向关联，且各指标的关联强度均存在显著社区差异。其中，节点型设施密度、POI功能混合度和公交站点密度的正向关联在城市核心及周边社区较强，建筑密度和土地利用混合度的正向关联在外围社区较强，城市热岛强度的负向关联亦在外围社区较强。POI功能混合度与土地利用混合度虽关联方向一致，但强关联社区的空间分布不同，表明设施功能多样性与用地类型多样性具有差异化的风险关联特征，不宜合并处理。连续两年的关联分布总体相近，多数社区的建成环境关联表现出良好的年度延续性。【结论】本文提出的分析框架通过模型比较优选适配社区日尺度案件数据的方法，有效估计建成环境与盗窃犯罪风险关联的社区差异，并检验其年度延续性，为建成环境与社区犯罪风险空间异质性分析提供了可操作的方法路径。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260362" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-013">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于最近参考点匹配及参考点验证结果复用的反向 k 近邻查询方法</h3>
+<p>徐正阳; 李旸; 彭云春; 肖璇; 何蓉; 付雨航; 明梓; 关庆锋</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260513</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260513" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260513" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于最近参考点匹配及参考点验证结果复用的反向 k 近邻查询方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260513 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】反向k近邻（Reverse k Nearest Neighbors，RkNN）查询是地理信息科学中的重要空间查询。CSD-RkNN是目前该类查询在大k值条件下最先进的算法，但其候选验证阶段的kNN判别法累计计算开销较高。本文针对这一问题改进CSD-RkNN，以提高RkNN查询效率。【方法】首先，在CSD-RkNN原始候选验证流程中新增最近参考点匹配策略，利用全局参考点集合中距候选点最近的参考点进行低代价判别，减少kNN判别法的执行次数；然后，针对仍需执行kNN判别法的候选点，提出参考点验证结果复用方法，复用最近参考点的kNN集合及其内、外边界信息，通过边界点替换计算候选点的kNN集合，降低单次kNN判别法的计算代价；最后，将上述两项优化与CSD-RkNN的候选集生成方法相结合，形成NMVR-RkNN查询算法。【结果】基于模拟数据、德国和中国武汉POI数据的基准与案例分析实验表明，所提方法的总耗时和I/O次数均低于CSD-RkNN和SLICE，查询速度最高分别达到两者的4.46倍和12.63倍。消融实验进一步验证了最近参考点匹配和参考点验证结果复用两项优化对查询效率的提升作用。【结论】 NMVR-RkNN通过减少kNN判别法的执行次数和降低单次kNN判别法的计算代价，提高了RkNN查询效率。该算法的提出为利用空间邻近性复用已有计算结果、降低复杂空间查询中的重复计算开销提供了新的思路，有助于推动RkNN查询在大规模地理空间分析与决策中的高效应用。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260513" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-014">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于序列扩展的轨迹流模式挖掘算法SE-TSPM</h3>
+<p>康军; 雷杨博; 翁芳彬; 卜小珂</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260251</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260251" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260251" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于序列扩展的轨迹流模式挖掘算法SE-TSPM</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260251 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】轨迹序列模式挖掘已广泛应用于用户行为分析、移动轨迹分析和异常轨迹检测等领域。传统的时空轨迹序列模式挖掘方法主要面向固定规模轨迹数据集，难以处理数据规模日益膨胀的无限、实时和有序的轨迹流。为了能够适应大规模轨迹流的实时序列模式挖掘，提出了一种基于序列扩展的轨迹流模式挖掘方法（Sequence Extension-based Trajectory Stream Pattern Mining, SE-TSPM）。【方法】该方法实现了有状态的轨迹流序列模式挖掘，以历史轨迹序列集合为状态集，结合各个事件时间窗口内的轨迹流，基于序列扩展方法，实现了轨迹流的闭合序列模式的增量挖掘。【结果】为评估算法的性能，以原始GPS轨迹点经过地图匹配至城市道路网络上的结构化路段序列作为数据源，选择西安市、北京市和葡萄牙波尔图市的真实车辆轨迹数据集进行实验。结果表明：① SE-TSPM算法在各个数据集下，精确率趋近于1，召回率约80%~95%；② 与现有技术（GSP-S、VeTraSPM）相比，SE-TSPM算法的挖掘效率显著提高约2—4倍。【结论】本文针对城市大规模车辆轨迹流，提出解决轨迹流序列模式挖掘问题的算法SE-TSPM。算法解决了轨迹流中大规模历史轨迹序列状态集的存储效率问题，为实时、高效地从轨迹流中挖掘序列模式提出了有效解决方案。同时，算法挖掘的轨迹序列模式能够为路径规划、轨迹预测等应用场景提供可靠的数据支持。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260251" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-015">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>多标签分类策略下建筑物轮廓自适应化简方法</h3>
+<p>郝特; 李蓬勃; 闫浩文; 陈浩东; 禄小敏; 李文德</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260349</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260349" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260349" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>多标签分类策略下建筑物轮廓自适应化简方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260349 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】建筑物轮廓化简是地理空间数据多尺度表达的关键环节。现有的建筑物自适应化简方法多采用单标签分类策略，即为每栋建筑物从算法集合中预测唯一最优算法，但该策略忽视了多种算法可能同时产生近似最优化简结果的客观事实，导致模型训练困难且预测准确率受限。【方法】本研究采用深圳公开数据集（454个样本，覆盖商业与住宅区域）和兰州自建数据集(717个样本，覆盖商业与住宅区域)，共1 171个建筑轮廓。首先，利用归一化Hausdorff距离度量不同化简结果与人工标注化简结果之间的形态相似性，构建包含矩形拟合法、模板匹配法、邻近四点法及迭代法的多标签化简算法数据集；其次，利用面向矢量多边形编码的 LineStringNet神经网络训练多标签分类模型；最终，模型输出一组可行算法集合，并依据概率优先级和制图需求从中选取最终执行算法。【结果】 ① 在深圳市和兰州市商业区、居民区4组数据集上，本文多标签模型的完全准确率（CA）、可行准确率（FA）和F1-score分别达到68.71%~89.90%、73.14%~91.42%和77.47%~91.75%，整体高于单标签模型，表明其能够有效识别建筑物对应的可行化简算法集合；② 将多标签策略迁移至已有的深度学习方法后，深圳商业区和居民区FA分别达99.17%和98.96%，F1-score分别达89.91%和94.16%，较单标签策略提升约10%，说明其可适配现有框架并提升算法决策性能；③ 嵌入空间分析中，多标签模型的Silhouette和KNN-J较单标签模型分别由0.078 8、0.803 0提升至0.180 6、0.830 1，表明其学习到的特征在整体分离性和局部标签一致性上更优；④ 预测实例分析表明，多标签模型能够依据建筑物形态输出多个可行候选算法，但跨区域预测仍受训练样本形态覆盖不足与区域分布差异的影响，泛化能力有待进一步提升。 【结论】综上，基于多标签分类的建筑物轮廓自适应化简方法提升了模型优化效率与特征学习质量，提高了算法自适应决策的准确性与灵活性，为智能化建筑物综合提供了适应性更强的解决方案。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260349" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-016">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>多层级遥感知识图谱引导的细粒度目标识别方法</h3>
+<p>颜秋宇; 王曙; 华一新; 张江水; 曹一冰; 刘唐</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260390</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260390" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260390" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>多层级遥感知识图谱引导的细粒度目标识别方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260390 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】遥感细粒度目标识别旨在实现高空间分辨率遥感影像中的目标定位与精细类别判别，但在目标密集、外观相似及场景依赖显著的条件下，传统视觉模型难以充分利用场景语义、类别谱系、目标关系和属性差异等结构化信息。【方法】针对这一问题，本文引入“场景-实体-特征-时序” 4层细粒度层级知识体系，提出了一种多层级知识图谱引导的遥感细粒度目标识别方法，将结构化知识转化为可计算先验、关系图和优化约束，协同参与模型训练与推理。本文构建了包含92 684条关系三元组的MFOR-Rel关系增强数据集，将场景标签、类别谱系、实例关系与目标属性转化为可计算先验、关系图和优化约束。【结果】在MFOR-Rel数据集上将知识引导模块分别嵌入OrientedFormer、MessDet、Strip R-CNN和O²-RTDETR后，4种模型的mAP均得到提升，对应相对增益为5.24%~5.95%。【结论】本文方法在视觉特征之外有效引入场景、类别层级和实例关系信息，对场景依赖强、类别相似度高及关系敏感目标改善明显，为复杂遥感场景下知识—数据协同的细粒度目标识别提供了可行方法。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260390" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-017">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>面向大尺度生态评估的网格化计算方法框架及应用</h3>
+<p>高洪; 朱艳; 庞军利; 侯春彩; 赵天同</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260467</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260467" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260467" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>面向大尺度生态评估的网格化计算方法框架及应用</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260467 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】针对大尺度生态评估中多尺度空间单元、多源数据、多模型依赖和长流程计算并存，而现有数据格式、资产目录、过程接口、空间网格编码和通用工作流技术分别面向不同规范对象、空间对象与任务及过程结果对象之间领域连接关系不足的问题，构建面向大尺度生态评估的网格化计算方法框架。【方法】以空间对象、任务对象和过程与结果对象3类计算对象为核心，形成“空间识别-任务组织-过程执行-结果谱系-质量反馈”的连续方法链；通过网格方案、唯一编码及基于几何交叠面积的多对多关系组织多尺度空间对象，根据变量测度语义确定跨尺度计算规则；以版本化输入、模型、输出、时空范围、资源需求和前序依赖构成任务对象，并利用有向无环图组织多模型依赖；通过run_ref、quality_state等字段建立过程与结果谱系，并设置引用完整性、生成唯一性和质量门禁3类跨对象约束。【结果】数值算例表明，在给定有效空间域和变量测度语义条件下，所提出规则能够保持可加总量守恒，并正确处理NoData、强度量和比率变量的聚合。在既有全国生态质量与生态服务评估网格化平台上，以2023年全国各省生态系统质量指数（EQI）现状分析任务开展应用，使用平台已有1 km网格FVC、LAI和NPP数据，在单任务独占条件下建立3个独立项目进行相同输入、相同参数的重复运行；3次测试中，平台运行阶段墙钟时间为35~36 s，端到端业务操作总时间为287~295 s。【结论】所提出框架能够在既有平台中建立空间对象、任务配置、具体执行、结果生成和质量反馈之间的实现映射，在给定任务和平台条件下具有工程可实现性；真实多尺度转换任务中的工程适用性及跨平台适用性仍需进一步检验。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260467" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-018">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>MRCCDNet：融合跨模态特征交互与区域一致性引导的光学-SAR遥感影像变化检测方法</h3>
+<p>彭代锋; 鲁梦飞; 管海燕</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260469</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260469" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260469" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>MRCCDNet：融合跨模态特征交互与区域一致性引导的光学-SAR遥感影像变化检测方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260469 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】光学与合成孔径雷达（Synthetic Aperture Radar，SAR）异源遥感影像因成像机制、光谱响应和散射特性差异，易造成真实变化与传感器差异混淆。现有方法在模态特异性信息利用、多尺度跨模态交互、长距离依赖建模及变化区域结构保持方面仍存在不足。【方法】为此，本文提出多模态区域一致性变化检测网络（Multimodal Region-Consistency Change Detection Network，MRCCDNet）。首先，通过模态特异性特征增强与多尺度跨模态融合，保留光学与SAR差异化信息，并自适应聚合不同感受范围内的互补特征；其次，构建基于状态空间模型的全局跨模态交互机制，结合长距离空间依赖建模与双向模态信息交换，增强高层语义特征联合表征；最后，在解码阶段引入区域一致性引导特征恢复，融合高层语义、低层空间细节及局部区域信息，提高变化区域的连续性、完整性与边界定位能力。【结果】 ① 定量结果表明，MRCCDNet在CAU-Flood、Ombria和GF-HCD数据集上的F1分别达到92.27%、83.14%和74.99%，较对应次优方法分别提高0.58%、1.90%和0.54%；IoU分别达到85.65%、71.14%和59.99%，相比对应次优方法分别提高1.00%、2.73%和0.69%。② 目视结果表明，所提方法能够减少洪水变化区域内部的漏检孔洞和边界破碎现象，提高变化区域的空间连续性，并改善小尺度及细长城市变化目标的检测完整性。 ③ 消融实验与模型复杂度分析表明，各功能模块均有助于提升变化检测性能，所提方法在保持较高检测精度的同时，具有适中的模型复杂度和计算开销。【结论】 MRCCDNet能够增强光学-SAR异源影像的模态特异性表征、跨模态交互、长距离语义建模和空间结构恢复能力，在洪水及城市地表变化场景中取得稳定性能。本文相关实现代码已公开： https://github.com/lmf717/MRCCDNet。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260469" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-019">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>顾及空间异质性和残差校正的星载GNSS-R全球中低纬度土壤湿度反演方法</h3>
+<p>李艳艳; 贾元顺; 孙延宁; 陈传法</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260261</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260261" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260261" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>顾及空间异质性和残差校正的星载GNSS-R全球中低纬度土壤湿度反演方法</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260261 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】精准可靠的土壤湿度是灾前旱涝防控预警和灾后应急调控的关键数据。全球导航卫星系统反射测量（GNSS-R）技术凭借全天候、低成本和高时空分辨率等优势，为土壤湿度监测提供了新的观测手段。然而传统经验模型囿于非线性建模问题，而机器学习方法未能充分考虑空间异质性和残差校正，导致土壤湿度反演结果存在预测偏差。【方法】为此，本文提出了一种顾及空间异质性和残差校正的星载GNSS-R全球中低纬度陆地区域土壤湿度反演方法。该方法首先采用聚类分区将全球中低纬度陆地区域划分为若干局部子区，然后在各子区内构建耦合树模型和神经网络的级联模型实现土壤湿度基础预测，最后构建基于残差分布聚类的校正模型进一步削弱基础模型预测产生的系统残差。【结果】以2023—2025年逐日CYGNSS与SMAP数据为研究对象开展土壤湿度反演实验，结果表明，相较于7种对比方法，本文方法在日、月和年尺度上均方根误差（RMSE）分别至少降低了10.49%、10.73%和11.27%；决定系数（R2）分别至少提高了7.03%、7.01%和7.07%；平均绝对百分比误差（MAPE）分别至少降低了10.92%、21.73%和21.68%。【结论】本文方法能在CYGNSS 覆盖范围内改善GNSS-R土壤湿度反演精度，可为全球中低纬度陆地区域高时空分辨率GNSS-R土壤湿度反演方法提供参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260261" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-020">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>基于CGAN和DNN的MODIS逐日地表温度全天候重建</h3>
+<p>周颂清; 徐永明; 胡婷; 贺威; 辛燕; 吉蒙; 祝善友</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260338</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260338" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260338" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>基于CGAN和DNN的MODIS逐日地表温度全天候重建</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260338 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】热红外遥感反演的地表温度具有较高的精度和空间分辨率，被广泛应用于气象、水文、环境、农业、公共健康等领域。然而，热红外遥感无法穿透云层，其反演的地表温度存在较多的数据缺失。针对热红外遥感地表温度（LST）数据缺失的问题，重建云覆盖区域地表温度，以保障观测完整性，能有效提升数据的实用价值。【方法】本文提出一种基于深度学习“先插补后修正”的全天候LST重建方案。插补阶段利用条件生成对抗网络（CGAN）融合空间上下文信息，生成云覆盖像元的晴空理论LST；修正阶段结合ERA5-Land再分析资料，基于深度神经网络（DNN）构建从理论晴空温度向云下真实温度的转换模型，实现温度修正与全天候重建。【结果】以中国为实验区进行验证。插补阶段与传统空间插值（Spline）、时间插值（HANTS）及前沿的扩散模型（DM）进行了对比实验，CGAN验证R2为0.96，MAE和RMSE分别为1.08 ℃和1.58 ℃，Bias为-0.08 ℃；与 3种对比方法中的最优表现相比，R 2提高0.05，MAE和RMSE分别降低0.45 ℃和0.51 ℃。修正阶段基于ERA5-Land和站点实测数据的验证R2分别达0.997和0.89，MAE分别为0.57 ℃和3.64 ℃。【结论】本方法能有效估算云下地表温度，生成高精度的空间连续全天候LST，且所用数据开放易获取，可为相关领域提供可靠的技术参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260338" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-001-V28-I12-021">
+<p class="kicker">地球信息科学学报 · FORMAL_ISSUE</p>
+<h3>仅用蓝光和近红外波段的亚像素不透水面识别及其与城市热岛效应的关联分析</h3>
+<p>任永强; 邸梓炀; 李婷; 董金</p>
+<dl>
+<div><dt>卷期</dt><dd>V28 · I12</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.12082/dqxxkx.2026.260449</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260449" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.12082/dqxxkx.2026.260449" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>仅用蓝光和近红外波段的亚像素不透水面识别及其与城市热岛效应的关联分析</strong></p><p class="abstract-meta">期刊：地球信息科学学报 · DOI：10.12082/dqxxkx.2026.260449 · 语言：zh · 摘要来源：已核验来源</p><p class="abstract-body">【目的】针对像元级不透水面提取受混合像元制约、裸土干扰及现有亚像素模型跨区域普适性不足等问题，开发一种仅需蓝波段与近红外波段的亚像素不透水面识别方法，并揭示不透水面与城市热岛效应（UHI）的空间关联。【方法】构建仅以蓝波段与近红外波段为输入的不透水面指数（ISF），以训练样本中不透水面与背景地物错分总数最小为目标对指数系数进行遍历寻优；以土壤样本ISF值的第5百分位数（-0.074 48）为阈值实现像元级二值化提取；以土地覆盖产品聚合得到的不透水面百分比（ISP）为真值，通过与ISF的分区间均值线性回归构建亚像素不透水面模型（UISP），并经[0, 1]截断构成线性-饱和分段输出，结合Landsat 8/9 Collection 2 Level-2地表温度（LST）产品，采用均值-标准差分级、热点分析与核密度估计解析不透水面与UHI的空间关联。【结果】以天津市中心区为研究区，基于2020—2025年Sentinel-2 MSI影像的实验表明：基于450个验证点，ISF总体精度（OA=0.915 6）优于生物物理组分指数（BCI）与物理不透水面指数（PISI），对裸土与植被的误检抑制显著；UISP模型拟合R²=0.91，独立验证区均方根误差（RMSE=0.269 6）与平均绝对误差（MAE=0.131 2）均在可接受范围；ISP与LST呈显著正相关，ISP随热岛等级升高呈非线性增长，第2—第4级增长最显著，第5级增速趋缓。【结论】研究证明不依赖短波红外波段、仅用蓝与近红外2个波段即可实现不透水面高精度像元级与亚像素级提取，阈值经土壤样本百分位数客观确定，为数据获取受限条件下的不透水面精细识别提供了低成本、可迁移技术路径，可为城市热环境监测与规划提供参考。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.dqxxkx.cn/CN/10.12082/dqxxkx.2026.260449" rel="noopener noreferrer">官方论文页面</a><small>www.dqxxkx.cn · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-031"><h3>International Journal of Health Geographics · 网络首发 6 条</h3>
+<p>官方 Online First 新增 6 篇（Springer/Crossref 摘要覆盖 6/6）。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-031-OF-001">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>Vector control activities, social vulnerability and climate in relation to intra-urban dengue incidence: a Bayesian spatiotemporal study in São José do Rio Preto, Brazil</h3>
+<p>Gerson Laurindo Barbosa; Monica Pirani; Francisco Chiaravalloti-Neto</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00518-x</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00518-x" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00518-x" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Vector control activities, social vulnerability and climate in relation to intra-urban dengue incidence: a Bayesian spatiotemporal study in São José do Rio Preto, Brazil</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00518-x · 语言：en · 摘要来源：Crossref 元数据</p><p class="abstract-body">Background Dengue remains a major public health challenge in Brazil, where recurrent epidemics are driven by complex interactions among environmental, climatic, socioeconomic, and operational factors. Despite extensive vector-control efforts, evidence regarding the long-term effectiveness of these interventions at intraurban scales remains limited. This study investigated the spatial and temporal dynamics of dengue incidence and its association with vector-control activities, socioeconomic conditions, and climatic factors in a medium-sized municipality of São Paulo State, Brazil. Methods An ecological study was conducted using quarterly dengue and vector-control, socioeconomic indicator, and climatic variables data between 2012 and 2024. Bayesian hierarchical spatiotemporal models were fitted using the Integrated Nested Laplace Approximation (INLA) approach to evaluate associations between dengue incidence and explanatory variables while accounting for spatial and temporal dependence. Results Dengue incidence showed marked spatial and temporal heterogeneity throughout the study period, with high-incidence areas shifting across census tracts over time, although elevated incidence recurred in the central and northern sectors of the municipality. Household visits and fogging activities were positively associated with dengue incidence, a pattern consistent with the intensification of control activities during periods of increased transmission. Lower literacy levels and higher relative deprivation were associated with increased dengue incidence, highlighting the role of social vulnerability in sustaining transmission. Climatic factors were also positively associated with dengue occurrence. The spatiotemporal model substantially improved model fit and revealed persistent local variation not explained by observed covariates alone. Conclusion The positive associations between vector-control activities and dengue incidence are consistent with control efforts being intensified in areas and periods of higher transmission, reinforcing the need for more proactive and integrated surveillance and prevention strategies. Social inequalities and climatic conditions were associated with dengue incidence, emphasizing the importance of coordinated interventions that address both environmental and socioeconomic vulnerabilities. Fine-scale spatiotemporal analyses can provide valuable insights for targeting public health actions and improving the effectiveness of dengue control programs.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00518-x" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-031-OF-002">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>The latitude gradient of injury-cause mortality across Chile’s comunas, 2002–2023: an ecological study</h3>
+<p>Francisco Richter</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00517-y</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00517-y" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00517-y" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>The latitude gradient of injury-cause mortality across Chile’s comunas, 2002–2023: an ecological study</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00517-y · 语言：en · 摘要来源：Crossref 元数据</p><p class="abstract-body">Background Chile is 4,300 km long but rarely 200 km wide, so latitude is its dominant spatial axis. Suicide mortality rises toward the south, but the gradient’s covariate structure is rarely characterized, and rarely compared across the other external (injury) causes. Our objective was to describe the comuna-level geography of suicide and six other injury causes over two decades, and to establish which covariate associations persist once spatial structure is modelled explicitly. Methods From national death records (DEIS) and official population denominators (INE) we mapped suicide and six other external-cause groups across 345 of Chile’s 346 comunas, 2002–2023. Primary models were age-adjusted comuna-level negative-binomial models, one per cause, combining three social covariates (poverty, rurality, Indigenous population share) with a thin-plate spatial smooth of comuna centroids, under Benjamini–Hochberg control. Covariates are contemporary measures (2022 poverty estimates; 2017 Census), with temporal stability checked against historical poverty waves 2011–2020. Because the surface contains latitude by construction, the gradient is read descriptively. Results Across 40,725 suicides, the age-standardized rate rises from 8.1 to 15.1 per 100 000 toward the pole ( r=0.77 ), with no period modification detected ( p=0.58 ). Under spatial adjustment, poverty remained associated with six of the seven causes (suicide 1.24 per SD, 95% CI 1.18 – 1.30 ; drowning the exception) and, for suicide, in a Spatial+ analysis ( 1.23 per SD of original poverty; specification-conditional). Temporally matched poverty waves (2011–2022) reproduced it in every aligned sub-period ( 1.13 – 1.30 , spatially adjusted), as did adjacency-based ICAR and BYM models ( 1.22 ). Residual spatial autocorrelation is reduced but not eliminated; weak temporal dependence persists. The latitudinal gradients—steepest for drowning and fire—are robust but mechanistically unidentified. Indigenous share is associated with poisoning, drowning and homicide but not suicide. A harmonic count model confirms an austral-spring peak (peak-to-mean 1.13 , 1.11 – 1.15 ) with no latitude-varying amplitude detected ( p=0.62 ). Conclusions Within this ecological design, injury mortality separates into a poverty association not collinear with the fitted spatial trend and a robust but mechanistically unidentified latitudinal signal. Associations are cause-specific. Linking contemporary characteristics to two decades of pooled comuna-level mortality, they support burden description and hypothesis generation, not individual-level, causal, or intervention conclusions.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00517-y" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-031-OF-003">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>Geographical heterogeneity and factors of knowledge of the ovulatory cycle among women in India: a cross-sectional and multilevel geospatial analysis</h3>
+<p>Sarkar, Sanjit; Dolui, Mriganka; Hasan, Md Sayed; Kujur, Archana; Moosvi, Ali Raza</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00516-z</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00516-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00516-z" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Geographical heterogeneity and factors of knowledge of the ovulatory cycle among women in India: a cross-sectional and multilevel geospatial analysis</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00516-z · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Background Knowledge of the ovulatory cycle (KOC) empowers women to engage in or avoid pregnancy to have a natural family planning process. The absence of or limited knowledge is a notable issue since the ovulatory cycle plays a crucial role in reproductive health and empowering women to make informed decisions. There is limited empirical evidence about the spatial heterogeneity and factors of KOC among the reproductive women. Hence, this study aims to assess the spatial variability and factors associated with KOC among women aged 15–49 years in India. Methods The study used a secondary dataset, the fifth round of the National Family Health Survey (NFHS-5) (2019–2021), with a total sample of 685,416 women in India. Geospatial statistical analyses, including Global Moran’s I, Cluster-outliers, Ordinary Least Squares (OLS), Spatial Lag Model (SLM) and Spatial Error Model (SEM), were utilised to assess geographical dependency and spatial clustering, and to identify the factors associated with KOC at the district level. The statistical analysis was conducted using Stata 17.0 and GeoDa, and ArcGIS 10.8.2 software for spatial mapping. Results The results show, 22.26 per cent of women have accurate KOC, and higher KOC districts were identified primarily in southern, western, and north-eastern states of India. In the presence of autocorrelation, the hotspot districts of KOC are concentrated in the southern, western and north-eastern parts of India, while cold spots of KOC are found in the central, eastern, and northern districts of India. The spatial regression model revealed that women aged less than 30 years (β = 0.442, p &lt; 0.05), literate women (β = 0.167, p &lt; 0.05) and being a non-Scheduled caste/ Scheduled tribe (SC/ST) (β = 0.063, p &lt; 0.05), who were married (β = 0.656, p &lt; 0.05), women having knowledge of contraception (β = 0.949, p &lt; 0.05), and who used any contraception (traditional/ modern) (β = 0.283, p &lt; 0.05) methods were positively associated with accurate KOC in India. Conclusions The results highlighted that factors such as cold spot districts, younger women, educational attainment, social segregation, knowledge and use of contraception should be prioritised to empower women about their reproductive health, and overall well-being. Hence, targeted interventions should be prioritised that can deal with women with limited KOC to enhance their awareness of fertility and family planning.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00516-z" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-031-OF-004">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>Residential coordinate overlap between childhood leukaemia cases and population controls in Rhineland-Palatinate, Germany: a quality-control assessment</h3>
+<p>Hiba Oqba; Emilio Gianicolo</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00521-2</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00521-2" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00521-2" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Residential coordinate overlap between childhood leukaemia cases and population controls in Rhineland-Palatinate, Germany: a quality-control assessment</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00521-2 · 语言：en · 摘要来源：Crossref 元数据</p><p class="abstract-body">Background In case-control studies using spatial data, it is important to assess whether any control record may correspond to a case and to evaluate the quality of recorded residential coordinates. However, direct record linkage is not always possible when common personal identifiers are unavailable. We therefore assessed coordinate occupancy and participant-level uniqueness, exact case-control equality and recorded-coordinate separation in a childhood leukaemia study in Rhineland-Palatinate, Germany, from 1998 to 2022. Methods The study included 737 cases and 3,729 controls. Residential coordinates were analysed in a projected coordinate reference system for metre-based distance calculations. Coordinate occupancy and participant-level uniqueness were assessed at the location and participant levels. Exact case-control coordinate equality was evaluated, and the minimum Euclidean distance from any case coordinate was calculated for each control. Separations were summarised at ≤ 1, ≤5, ≤ 10, ≤25, and ≤ 50 m and interpreted descriptively. A back-geocoding assessment and a same-index-year analysis were additionally performed. Results Among 4,466 participants, 4,201 (94.1%) were assigned to singleton coordinate locations and 265 (5.9%) to locations shared with at least one other participant. At the location level, 125 of 4,326 coordinate locations (2.9%) contained more than one participant, all within the same study group. No case-control pair had identical recorded coordinates. In the full-period analysis, 10 controls (0.3%), 11 (0.3%), 12 (0.3%), 13 (0.4%) and 26 (0.7%) had separations of ≤ 1, ≤5, ≤ 10, ≤25 and ≤ 50 m from a case coordinate, respectively. In the same-index-year analysis, there were no controls within the ≤ 1 m category and one (&lt; 0.1%) was within each of the ≤ 5 to ≤ 50-m categories. In the back-geocoding assessment, 98.0% of control addresses were resolved at point-address level. Conclusions Exact coordinate matching and distance-based summaries provided complementary quality-control information. Small non-zero separations should be interpreted cautiously and do not establish duplicate individuals, shared residence, true physical proximity, or geocoding accuracy. Same-index-year comparisons improve temporal alignment but do not establish concurrent residential occupancy. This approach supports transparent evaluation of residential spatial data quality. Clinical trial number Not applicable.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00521-2" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-031-OF-005">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>County inpatient retention and cross-boundary admissions in Guangdong, China: spatiotemporal patterns, 2015–2024</h3>
+<p>Guochun Xiang; Yixiao Song; Yanqing Liu; Chen Zhong; Jinxiong Lin; Xin’er Peng; Yutao Chen; Rongxin He; Dong Wang</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00520-3</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00520-3" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00520-3" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>County inpatient retention and cross-boundary admissions in Guangdong, China: spatiotemporal patterns, 2015–2024</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00520-3 · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Background County inpatient retention is commonly used to monitor local inpatient service use. Residents also receive care beyond county boundaries. We examined retention, local and out-of-county admissions, and their geographic distribution in Guangdong, China, from 2015 to 2024. Methods Routinely collected admission counts and statistical yearbook data for 57 counties and county-level cities (570 county-years) were analyzed. Analyses covered admission shares, counts, crude population-based rates, reported destinations and spatial clustering. A within–between model separated associations with persistent county differences from those with within-county change. Geographic proximity was measured from population-weighted centroids based on a 2020 population grid. Spatial panel models and geographically and temporally weighted regression (GTWR) were supplementary analyses. Results The unweighted mean out-of-county share fell from 25.4% in 2015 to 20.3% in 2024 (mean change, − 5.15% points; 95% confidence interval, − 7.33 to − 3.10), while external admissions increased by 5.3% and their crude rate rose from 27.7 to 30.7 per 1,000 residents. Global Moran’s I based on population-weighted origins increased from 0.075 to 0.307. External shares were higher in eastern and northern counties (27.3% and 22.2%) than in western counties (14.6%), with regional differences in reported destinations. Across counties, higher equipment density (β = −5.19% points per pooled standard deviation; 95% confidence interval, − 8.39 to − 2.00) and more outpatient visits per resident (β = −4.68; 95% confidence interval, − 7.33 to − 2.03) were associated with lower external shares. Within counties, a 10-percentage-point increase in bed occupancy was associated with a 1.31-percentage-point lower share (β = −1.31; 95% confidence interval, − 2.27 to − 0.35). Within-county estimates for equipment density and outpatient visits were not statistically significant. GTWR did not improve whole-county holdout prediction. Conclusions Retention increased while both local and out-of-county admissions grew. County service evaluations should consider external admission volumes and destinations alongside local retention. Resource planning should distinguish persistent differences between counties from changes within individual counties.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00520-3" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-031-OF-006">
+<p class="kicker">International Journal of Health Geographics · ONLINE_FIRST</p>
+<h3>Spatiotemporal patterns and socioeconomic variables associated with gonorrhea incidence in mainland China, 2006–2022</h3>
+<p>Shuqun Shen; Yuxuan Xu; Yitao Ren; Yifei Wang; Jinxiong Lin</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1186/s12942-026-00519-w</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00519-w" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 2027-01-01 12:16 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1186/s12942-026-00519-w" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-01 12:16 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Spatiotemporal patterns and socioeconomic variables associated with gonorrhea incidence in mainland China, 2006–2022</strong></p><p class="abstract-meta">期刊：International Journal of Health Geographics · DOI：10.1186/s12942-026-00519-w · 语言：en · 摘要来源：已核验来源</p><p class="abstract-body">Background Gonorrhea, caused by Neisseria gonorrhoeae, remains an important public health concern in China. Its reported incidence may vary across space and time in relation to demographic, socioeconomic, healthcare, transportation, and educational conditions. This study examined provincial-level spatiotemporal patterns of reported gonorrhea incidence in mainland China from 2006 to 2022 and explored ecological associations with selected macro-level socioeconomic variables. Methods Annual gonorrhea incidence data from 31 mainland Chinese provinces between 2006 and 2022 were analyzed. Incidence maps and global Moran’s I were used to describe spatial patterns and spatial autocorrelation. Kernel density curves were used as a univariate descriptive method to examine changes in the distribution of provincial incidence rates over time, rather than to estimate spatial point intensity. Geographically weighted principal component analysis was applied to reduce multicollinearity among 12 socioeconomic indicators and summarize them into four interpretable components: economic level, medical resource level, transportation level, and education level. These components were then entered into geographically and temporally weighted regression to examine spatially and temporally varying ecological associations with reported gonorrhea incidence. Results From 2006 to 2022, national reported gonorrhea incidence decreased from 12.14 to 6.83 per 100,000 population, with a fluctuating pattern characterized by decline, increase, and subsequent decline. Higher incidence was mainly observed in eastern coastal provinces, while lower incidence was generally found in northeastern and some western provinces. Global Moran’s I values were positive and statistically significant throughout the study period, indicating spatial clustering of provincial incidence. Kernel density curves suggested a leftward shift in the distribution of provincial incidence rates and persistent interprovincial heterogeneity. The GTWR model showed better fit than OLS, GWR, and TWR based on AICc, residual sum of squares, and adjusted R². The economic, medical, and education components were generally negatively associated with reported incidence, whereas the transportation component was generally positively associated. However, the magnitude and direction of local coefficients varied across provinces and years. Conclusion This study describes long-term provincial spatiotemporal patterns of reported gonorrhea incidence in mainland China and identifies macro-level socioeconomic variables associated with these patterns. The findings support geographically differentiated surveillance and prevention strategies, especially in eastern coastal and selected southwestern border provinces. Because this is an ecological study using aggregated surveillance data, the results should be interpreted as associations rather than causal effects.</p><p class="abstract-meta"><span class="evidence"><a href="https://link.springer.com/article/10.1186/s12942-026-00519-w" rel="noopener noreferrer">官方论文页面</a><small>link.springer.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>地球信息科学学报</strong>：新完整期 2026-V28-I12，具体题名与摘要见完整期次卡片；网络首发新登记 0 条。</li><li><strong>International Journal of Health Geographics</strong>：已见表 — 保持；网络首发新登记 6 条。</li><li><strong>Computational Intelligence</strong>：官方目录未完整取得，基线/已见表 2026-V42-I6 保持，本批无新题名可提示。</li><li><strong>Statistics in Medicine</strong>：官方目录未完整取得，基线/已见表 2026-V45-I25-27 保持，本批无新题名可提示。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>地球信息科学学报（REG-001）：官方当期已更新至 2026-V28-I12（出版日期 2026-12-25），确认 21 篇正式学术论文（官方目录另列 2 条会议/编委会通知未计入论文）；21/21 篇均取得官方中文摘要。2027-V29-I1 尚未上线；官方 just_accepted 页面为前端壳未返回可解析目录，不以 Crossref 冒充。 源健康 <code>OFFICIAL_PAGE_OK</code>，结果 COMPLETED。</li><li>International Journal of Health Geographics（REG-031）：年度连续出版单期卷：官方卷期页最高仍为 Volume 25 Issue 1（共 62 篇，26-1 尚未开启），且 Online First 仍有 24 篇 2026 年 12 月文章，2026-V25-I1 尚未关闭，保持候选不 claim 整期。经 article gate 去重后新增登记 6 篇网络首发（6/6 篇含摘要），重复抑制 80 篇。 源健康 <code>OFFICIAL_PAGE_OK_VIA_PLAYWRIGHT</code>，结果 COMPLETED。</li><li>Computational Intelligence（REG-061）：Wiley 官方目录（curl 与 Playwright 均返回 HTTP 403 Cloudflare 验证页）降级，失败闭锁不确认新期次或差异。RSS（HTTP 200，14 条）与 Crossref（HTTP 200）仅作发现信号：提示已简报的 2026-V42-I6 在 2026 年 12 月新增约 6 篇后续论文，待官方目录恢复后执行差异复核；2027-V43-I1 尚未在发现源出现。 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>Statistics in Medicine（REG-091）：Wiley 官方目录（curl 与 Playwright 均返回 HTTP 403 Cloudflare 验证页）降级，失败闭锁不确认新期次。RSS（HTTP 200，8 条，含 V46-I1-2 及 1 条勘误发现信号）与 Crossref（HTTP 200，提示 2026-V45-I28-30 约 32 条、2027-V46-I1-2 约 9 条）仅作发现信号保留为未 claim 候选，待官方目录恢复后核验。 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-048 job 74（PENDING，due_on=2026-08-18）、REG-078 job 88（PENDING，due_on=2026-08-18）、REG-019 job 60（PENDING，due_on=2026-08-19）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 1 组任务。本轮选取 4 个非本组历史到期任务（REG-048、REG-078、REG-019、REG-017），已核对各任务账本最近期次与当前来源可达性；不越界 claim 非本组期次，全部保持原开放状态待所属轮检组处理。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2026-12-31，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 1 组例行扫描；本地提交成功后 active_month 更新至 2027-01、current_cycle 推进至 9，next_group=2，并将 schedule_reconciled_through 推进到 2027-01-01。</li><li><details><summary>逐项来源访问记录</summary><div class="table-wrap"><table><caption>本次来源访问记录</caption><thead><tr><th scope="col">来源编号</th><th scope="col">来源</th><th scope="col">证据角色</th><th scope="col">访问结果</th><th scope="col">核查时间</th></tr></thead><tbody><tr><td>REG-001</td><td><a href="https://www.dqxxkx.cn/CN/current" rel="noopener noreferrer">官方当期目录</a> www.dqxxkx.cn</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-001</td><td><a href="https://www.dqxxkx.cn/CN/Y2026/V28/I12" rel="noopener noreferrer">官方 2026-V28-I12 期次目录</a> www.dqxxkx.cn</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-001</td><td><a href="https://www.dqxxkx.cn/CN/just_accepted" rel="noopener noreferrer">官方录用定稿页</a> www.dqxxkx.cn</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-001</td><td><a href="https://api.crossref.org/journals/1560-8999/works?sort=published&amp;order=desc&amp;rows=40" rel="noopener noreferrer">Crossref 元数据</a> api.crossref.org</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-031</td><td><a href="https://link.springer.com/journal/12942/volumes-and-issues" rel="noopener noreferrer">官方卷期列表（Playwright）</a> link.springer.com</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-031</td><td><a href="https://link.springer.com/journal/12942/volumes-and-issues/25-1" rel="noopener noreferrer">官方 Volume 25 Issue 1（Playwright）</a> link.springer.com</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-031</td><td><a href="https://link.springer.com/journal/12942/online-first" rel="noopener noreferrer">官方 Online First 目录（Playwright）</a> link.springer.com</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-031</td><td><a href="https://api.crossref.org/journals/1476-072X/works?sort=created&amp;order=desc&amp;rows=40" rel="noopener noreferrer">Crossref 元数据</a> api.crossref.org</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-061</td><td><a href="https://onlinelibrary.wiley.com/toc/14678640/2026/42/6" rel="noopener noreferrer">官方期次目录（42/6）</a> onlinelibrary.wiley.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-061</td><td><a href="https://onlinelibrary.wiley.com/toc/14678640/0/0" rel="noopener noreferrer">官方 Early View</a> onlinelibrary.wiley.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-061</td><td><a href="https://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1467-8640" rel="noopener noreferrer">Wiley RSS 发现源</a> onlinelibrary.wiley.com</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-061</td><td><a href="https://api.crossref.org/journals/1467-8640/works?sort=created&amp;order=desc&amp;rows=40" rel="noopener noreferrer">Crossref 元数据</a> api.crossref.org</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-091</td><td><a href="https://onlinelibrary.wiley.com/toc/10970258/2026/45/28-30" rel="noopener noreferrer">官方期次目录（45/28-30）</a> onlinelibrary.wiley.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-091</td><td><a href="https://onlinelibrary.wiley.com/toc/10970258/2027/46/1-2" rel="noopener noreferrer">官方期次目录（46/1-2）</a> onlinelibrary.wiley.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-091</td><td><a href="https://onlinelibrary.wiley.com/toc/10970258/0/0" rel="noopener noreferrer">官方 Early View</a> onlinelibrary.wiley.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-091</td><td><a href="https://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1097-0258" rel="noopener noreferrer">Wiley RSS 发现源</a> onlinelibrary.wiley.com</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr><tr><td>REG-091</td><td><a href="https://api.crossref.org/journals/1097-0258/works?sort=created&amp;order=desc&amp;rows=50" rel="noopener noreferrer">Crossref 元数据</a> api.crossref.org</td><td>发现或补全</td><td>HTTP 200</td><td>2027-01-01T12:15:51+08:00</td></tr></tbody></table></div></details></li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>e84f3a7a-7780-467f-b5e6-0b28912bd2f8</code></li>
+<li>Commit ID：<code>DAILY-20270101-120627-e84f3a7a</code></li>
+<li>Brief ID：<code>DAILY-20270101</code></li>
+<li>去重抑制：121 · 增量复核：0 · 对账任务：4 · 官方源失败计数：2 · 降级期刊：2 · 勘误撤稿：0</li>
+<li>正式期刊：REG-001、REG-031、REG-061、REG-091 · 本批 claim REG-001:2026-V28-I12</li>
+<li>下一次计划扫描日：2027-01-02（第 2 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 2</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 21/21 · 网络首发摘要 6/6</li>
+</ul></details>
+<p><img src="assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png" width="1600" height="900" alt="第1组每日摘要图：4刊，有更新2，新完整期1，正式论文21，归期0，网络首发6，降级2，重复抑制121"></p>
+</section>
+</main>
+</body>
+</html>
