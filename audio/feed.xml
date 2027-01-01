@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Fri, 01 Jan 2027 13:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 03:30:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -178,6 +178,26 @@
     <itunes:duration>00:21:47</itunes:duration>
     <itunes:author>GIS-AI 日报</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026-10-12 · 第 12 组 · IJGIS 14 篇 · Big Earth Data 25 篇 · Data Mining and Knowledge Discovery 24 篇（63 篇）</title>
+    <itunes:title>2026-10-12 · 第 12 组（63 篇）</itunes:title>
+    <description>本期为 2026-10-12 第 12 组日报，63 篇带完整摘要的论文逐篇忠实播报。International Journal of Geographical Information Science 14 篇：GeoAI 研究主题结构与演化综述、城市声学地标、MAPLID 多标签场所识别、RiverLakeBasins 全球嵌套流域数据集、QQESPM-GS 地理文本检索、Geo-SAM 结构属性匹配、MGTWR 两步标定算法、图卷积网络地理计算强度预测、MRVd 多分辨率可视域、GeoAgent 层次化多智能体空间分析、面向制图综合的 GeoAI 议程、稀疏开放数据出行时间预测，以及网络首发的感知邻里划分框架与地名录地名起源检索（均已注明网络首发）。Big Earth Data 25 篇：自主船治理有害藻华、社交媒体洪涝景观制图、地理空间不确定性量化、捷克十种降水数据集评估、志愿地理信息质量、类比集合与校正扩散降尺度比较、可变面元问题敏感性、OpenStreetMap 建筑完整性、OGC 与 ISO 覆盖标准、AI 立方体、大语言模型遥感多智能体系统、GeoJSON 智能体、GeoAutoModuler、大语言模型洪水研究格局、遥感测量误差与森林清查、城市环境传感器质量控制、秸秆留存类别识别、土地覆盖目视解译工具箱、TSDP 数据下载与预处理、南极雪藻 Sentinel-2 数据集、高亚洲河湖连通性数据集、PM2.5 归因过早死亡数据集、MODIS 向外长波辐射产品，以及网络首发的民航排放数据集与 SAGE-Loop 语义演化框架（均已注明网络首发）。Data Mining and Knowledge Discovery 24 篇：三元组节点影响力、阿尔茨海默病图嵌入、同构感知图对齐、情感分析科学计量、稀疏斜向规则提升、一步式张量低频学习、DTW 对角片段步态分析、模态失衡知识图谱补全、最长频繁项集最小长度估计、层次图网络乳腺癌分型、掩膜聚合可解释时间序列回归、图增强双向 GRU 异常检测、聚焦式正例无标签学习、随机卷积核时间序列分类、大规模结构化子空间聚类、泊松子空间聚类、错误发现率受控差异网络分析、分类器链系统综述、方向感知多标签特征选择、知识图谱课程推荐比较审计、嵌套狄利克雷混合计数聚类、公平感知社区发现、霍夫丁自适应分裂树、生成式人工智能前后数字技能需求网络。另有 1 条无摘要条目及统计汇总、发布说明等非学术内容未播报。</description>
+    <itunes:summary>International Journal of Geographical Information Science 14 篇 · Big Earth Data 25 篇 · Data Mining and Knowledge Discovery 24 篇，共 63 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/9pX9UpbMVc" length="64638058" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-12</guid>
+    <pubDate>Mon, 12 Oct 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>01:29:46</itunes:duration>
+  </item>
+  <item>
+    <title>2026-10-11 · 第 11 组 · 自然资源学报 16 篇（16 篇）</title>
+    <itunes:title>2026-10-11 · 第 11 组（16 篇）</itunes:title>
+    <description>本期为 2026-10-11 第 11 组日报，自然资源学报 16 篇带完整摘要的正式期次论文逐篇忠实播报：中国式现代化与文旅强国、农垦国有农用地权利体系构建、全民所有自然资源资产损害赔偿制度、洞庭湖区人地关系动态耦合、川滇黔长征国家文化公园景区丰度与网络关注度空间错位、自然保护区向国家公园转型的减污降碳扩绿增长协同效应、长江经济带数字新基建与民生福祉、家庭特殊饮食需求与生态农产品溢价、全球稀土相互依存网络、林业产业集聚的共同富裕效应、EOD 理念下风光资源开发利用、耕地保护责任制度执行组态路径、沅江流域城市空间生长、农民工返乡务农与农业碳排放、农产品贸易开放的农业碳减排效应、中国农业碳边际减排成本空间关联网络。另有 47 条无摘要或仅题名条目、统计汇总与发布说明等非学术内容未播报。</description>
+    <itunes:summary>自然资源学报 16 篇，共 16 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/OCPRTokANO" length="17522042" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2026-10-11</guid>
+    <pubDate>Sun, 11 Oct 2026 13:30:00 +0800</pubDate>
+    <itunes:duration>00:24:20</itunes:duration>
   </item>
   <item>
     <title>2026-10-10 · 第 10 组 · 地理科学进展 2026-V45-I9 15 篇 · Geocarto International 网络首发 12 篇（27 篇）</title>
