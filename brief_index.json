@@ -1323,7 +1323,7 @@
       "release_summary_image": "releases/DAILY-20270101-120627-e84f3a7a/2027/01/assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png",
       "report": "2027/01/2027-01-01_GIS-AI期刊每日轮检简报_第1组.html",
       "scheduled_date": "2027-01-01",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 1 组共检查 4 种正式期刊；确认 1 个新完整期次、21 篇正式论文（含归期 0 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 6 条，重复抑制 121 条。新完整期为 地球信息科学学报 claim 2026-V28-I12（21 篇，归期 0 篇）。International Journal of Health Geographics 基线 2025-V24-I1 尚未简报，按不回溯规则保持；Computational Intelligence 已见表 2026-V42-I6 保持；Statistics in Medicine 已见表 2026-V45-I25-27 保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2027/01/assets/2027-01-01_GIS-AI期刊每日摘要_第1组.png",
       "summary_image_sha256": "e7146d48050a69be346f3138a9853fdb4281f2c7f3aaec78f87a34e7450afcd2",
