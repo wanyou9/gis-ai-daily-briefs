@@ -1323,7 +1323,7 @@
       "release_summary_image": "releases/DAILY-20270102-120415-1690dcc0/2027/01/assets/2027-01-02_GIS-AI期刊每日摘要_第2组.png",
       "report": "2027/01/2027-01-02_GIS-AI期刊每日轮检简报_第2组.html",
       "scheduled_date": "2027-01-02",
-      "status": "LOCAL_COMMITTED",
+      "status": "PUBLISHED",
       "summary": "第 2 组共检查 4 种正式期刊；确认 1 个新完整期次、10 篇正式论文（含归期 3 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 2 条，重复抑制 28 条。新完整期为 IEEE Intelligent Systems claim 2026-V41-I6（10 篇，归期 3 篇）。测绘学报 基线 2026-V55-I6 尚未简报，按不回溯规则保持；Annals of GIS 已见表 2026-V32-I3 保持；Journal of Statistical Software 已见表 2026-V117-I8 保持。其中 2 种期刊因官方源问题降级完成。",
       "summary_image": "2027/01/assets/2027-01-02_GIS-AI期刊每日摘要_第2组.png",
       "summary_image_sha256": "6757443a7c1df0482567266b2f6cc6d3ea10cb49eb045da4a708b22598604360",
