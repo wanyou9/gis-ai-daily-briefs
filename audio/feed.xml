@@ -9,7 +9,7 @@
   <language>zh-cn</language>
   <copyright>wanyou9</copyright>
   <generator>GIS-AI daily briefs pipeline</generator>
-  <lastBuildDate>Sat, 02 Jan 2027 03:30:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:30:00 +0800</lastBuildDate>
   <image>
     <url>https://aka.doubaocdn.com/s/yziqxdbCmt</url>
     <title>GIS-AI 日报 · 音频概览</title>
@@ -25,6 +25,16 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>2027-01-02 · 第 2 组 · IEEE Intelligent Systems 第 37 卷（11 篇）</title>
+    <itunes:title>2027-01-02 · 第 2 组（11 篇）</itunes:title>
+    <description>本期为 2027-01-02 第 2 组日报，11 篇带完整摘要的论文逐篇忠实播报。IEEE Intelligent Systems 正式期次 10 篇：递归式自我改进的安全性与博弈论分析、从文本梯度到可信的自我改进人工智能、人工智能会推理吗、因果表征学习的设定与可识别性、智能体与白宫超级智能协定的控制议题、NTEWS++ 大语言模型驱动的恐怖袭击早期预警、物联网服务组合的信任与服务质量融合、大语言模型驱动的群体智能评估、从用户评论定位移动应用 Java 缺陷方法、面向人机协作的神经符号数字孪生权重空间协调。另有 IEEE Intelligent Systems 网络首发 1 篇（从幸福感到整体存在）已注明网络首发。本期另有 1 条无摘要条目（Annals of GIS 网络首发：内罗毕城市拥堵测度）及统计汇总、发布说明等非学术内容未播报。</description>
+    <itunes:summary>IEEE Intelligent Systems 10 篇 · IEEE Intelligent Systems 1 篇（网络首发），共 11 篇论文</itunes:summary>
+    <enclosure url="https://aka.doubaocdn.com/s/ifnPLslJxu" length="11542927" type="audio/mpeg"/>
+    <guid isPermaLink="false">gisai-audio-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 13:30:00 +0800</pubDate>
+    <itunes:duration>00:16:01</itunes:duration>
+  </item>
   <item>
     <title>2027-01-01 · 第 1 组 · 地球信息科学学报 2026-V28-I12 21 篇 · International Journal of Health Geographics 网络首发 6 篇（27 篇）</title>
     <itunes:title>2027-01-01 · 第 1 组（27 篇）</itunes:title>
