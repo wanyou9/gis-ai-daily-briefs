@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS-AI 期刊每日轮检简报 · 2027-01-02 · 第 2 组</title>
+<style>:root{--ink:#17324a;--muted:#526877;--bg:#edf4f2;--paper:#fff;--brand:#075f68;--line:#c9d8d6;--ok:#147748;--warn:#9a5b00;--bad:#aa2430}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.62;overflow-wrap:anywhere;overflow-x:hidden}a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:#075f68;text-decoration:underline;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}.skip{position:fixed;top:-80px;left:12px;background:#fff;padding:8px 14px;z-index:99}.skip:focus{top:12px}.hero{padding:25px max(22px,calc((100vw - 1180px)/2)) 28px;background:linear-gradient(135deg,#073d58,#08737a);color:#fff}.crumbs a{color:#fff}.hero h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:.3rem 0}.lead{font-size:clamp(1rem,2vw,1.25rem);max-width:1060px}.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.metric{background:#ffffff1c;border:1px solid #ffffff45;border-radius:13px;padding:10px 13px}.metric strong{display:block;font-size:1.7rem}.metric span{font-size:.84rem}.attention{margin-top:13px;background:#fff4d1;color:#4d3b0d;border-left:5px solid #e1a62b;padding:11px 14px;border-radius:8px}.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:6px;overflow-x:auto}.nav a{padding:5px 10px;white-space:nowrap;text-decoration:none}main{max-width:1180px;margin:auto;padding:22px 18px 60px}section{scroll-margin-top:68px;margin-bottom:28px}.summary{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px}.summary img{display:block;width:100%;height:auto}.head{display:flex;align-items:center;gap:11px}.head b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff}.panel,.alert,.issue,.discover,.paper,.jcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.alert{border-left:6px solid var(--warn);margin:12px 0}.pass{color:var(--ok)}.degraded{color:var(--warn)}.failed{color:var(--bad)}.evidence{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:3px 12px 7px 0;max-width:100%}.evidence small{color:var(--muted);font-size:.7rem}.missing{color:var(--bad)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.paper{scroll-margin-top:70px}.kicker{color:var(--brand);font-weight:800;font-size:.78rem}.paper h3{font-size:1rem}.paper dl{display:grid;grid-template-columns:1fr 1fr;gap:7px}.paper dl div{background:#f4f9f8;padding:7px;border-radius:8px}.paper dt{font-size:.72rem;color:var(--muted)}.paper dd{margin:0}.discover{margin:12px 0}.discover summary{display:flex;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:1100px}th,td{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead{background:#e4efed}.mobile{display:none}.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.audit div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.audit strong{display:block;font-size:1.35rem}.foot{border-top:1px solid var(--line);padding-top:17px;color:var(--muted)}@media(max-width:900px){.metrics{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr}.audit{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{padding:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:7px}.metric{padding:7px 9px}.metric strong{font-size:1.35rem}.nav{position:static;justify-content:flex-start}main{padding:14px 11px 50px}.table-wrap{display:none}.mobile{display:grid;gap:10px}.paper dl{grid-template-columns:1fr}.discover summary{flex-direction:column}.evidence{margin-right:0}.summary{padding:6px}}
+/* g15 overflow fixes */
+img, .summary img { max-width: 100%; height: auto; }
+body, main, header, footer { max-width: 100%; overflow-x: hidden; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+table { width: 100%; }
+.evidence a { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Abstract drawers (NotebookLM-oriented progressive disclosure) */
+.paper details.abstract-drawer,
+article.paper details.abstract-drawer,
+.abstract-drawer {
+  margin: 10px 0 6px;
+  border: 1px solid var(--line, #c9d8d6);
+  border-radius: 10px;
+  background: #f7fbfa;
+  padding: 0 12px;
+}
+.abstract-drawer > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--brand, #075f68);
+}
+.abstract-drawer > summary::-webkit-details-marker { display: none; }
+.abstract-drawer > summary::after {
+  content: "展开";
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--muted, #526877);
+}
+.abstract-drawer[open] > summary::after { content: "收起"; }
+.abstract-drawer .abstract-body {
+  margin: 0 0 12px;
+  padding-top: 2px;
+  color: var(--ink, #17324a);
+  font-size: .95rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.abstract-drawer .abstract-meta {
+  margin: 0 0 10px;
+  color: var(--muted, #526877);
+  font-size: .72rem;
+}
+.abstract-drawer .abstract-missing {
+  margin: 0 0 12px;
+  color: var(--muted, #526877);
+  font-size: .9rem;
+}
+/* Current brief: readable header navigation and responsive tables */
+.hero a, .hero a:visited { color: #fff; }
+.metric span, .evidence small, .paper dd, .paper dt { font-size: 14px; }
+.paper .kicker, .abstract-drawer .abstract-meta, .abstract-drawer > summary::after { font-size: 14px; }
+#formal .paper h4 { margin-top: 0; }
+@media(max-width:620px) {
+  .table-wrap { display: block; max-width: 100%; overflow-x: auto; }
+  #daily-summary table { min-width: 0; }
+}
+.toc ol { display: flex; flex-wrap: wrap; gap: 0 28px; padding-left: 24px; }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#overview">跳到期刊总览</a>
+<header class="hero">
+<nav class="crumb" aria-label="面包屑">
+<a href="../../../../index.html">根索引</a> / <a href="../../../../2027/index.html">2027</a> / <a href="../../../../2027/01/index.html">1 月</a> / 第 2 组
+</nav>
+<h1>GIS-AI 期刊每日轮检简报 · 第 2 组</h1>
+<p class="lead">第 2 组共检查 4 种正式期刊；确认 1 个新完整期次、10 篇正式论文（含归期 3 篇），已见表期次差异复核 0 篇；登记网络首发/在编新条目 2 条，重复抑制 28 条。新完整期为 IEEE Intelligent Systems claim 2026-V41-I6（10 篇，归期 3 篇）。测绘学报 基线 2026-V55-I6 尚未简报，按不回溯规则保持；Annals of GIS 已见表 2026-V32-I3 保持；Journal of Statistical Software 已见表 2026-V117-I8 保持。其中 2 种期刊因官方源问题降级完成。</p>
+<p>逻辑日期 2027-01-02（北京时间）· 实际完成 2027-01-02 12:04 CST · 任务类型 ROUTINE · 第 2 组</p>
+<div class="metrics" role="list">
+<div class="metric" role="listitem"><strong>4</strong><span>已检查正式期刊</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>有更新期刊</span></div>
+<div class="metric" role="listitem"><strong>1</strong><span>新完整期次</span></div>
+<div class="metric" role="listitem"><strong>10</strong><span>新增正式论文</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>网络首发</span></div>
+<div class="metric" role="listitem"><strong>2</strong><span>失败或待修复</span></div>
+</div>
+<p class="next"><a href="https://wanyou9.github.io/gis-ai-daily-briefs/2027/01/2027-01-01_GIS-AI%E6%9C%9F%E5%88%8A%E6%AF%8F%E6%97%A5%E8%BD%AE%E6%A3%80%E7%AE%80%E6%8A%A5_%E7%AC%AC1%E7%BB%84.html">上一篇：2027-01-01 第 1 组</a> · 下一篇计划：2027-01-03 第 3 组（尚未发布）</p>
+</header>
+<main>
+<nav class="toc" aria-label="页内目录">
+<strong>目录</strong>
+<ol>
+<li><a href="#task-ROUTINE-20270102-G02">扫描任务</a></li>
+<li><a href="#attention">需要关注</a></li>
+<li><a href="#overview">期刊总览</a></li>
+<li><a href="#formal">完整期次与逐篇卡片</a></li>
+<li><a href="#delta">差异复核</a></li>
+<li><a href="#online-first">网络首发</a></li>
+<li><a href="#corrections">勘误撤稿</a></li>
+<li><a href="#themes">主题与阅读路线</a></li>
+<li><a href="#health">数据源健康</a></li>
+<li><a href="#audit">审计与状态</a></li>
+</ol>
+</nav>
+<section id="attention"><h2>需要关注</h2>
+<ul>
+<li><span class="tag">源阻断</span> <strong>测绘学报</strong> — OFFICIAL_CONNECTION_CLOSED 核查时间 2027-01-02 12:04 CST。 <span class="evidence"><a href="https://html.rhhz.net/chxb/html/top.htm" rel="noopener noreferrer">官方期次目录（本次不可访问）</a><small>html.rhhz.net · 2027-01-02 12:04 CST · 链接核验失败</small></span></li>
+<li><span class="tag">源阻断</span> <strong>Annals of GIS</strong> — OFFICIAL_403_CLOUDFLARE 核查时间 2027-01-02 12:04 CST。 <span class="evidence"><a href="https://www.tandfonline.com/action/showFeed?feed=rss&amp;jc=tagi20&amp;type=etoc" rel="noopener noreferrer">官方期次目录（本次不可访问）</a><small>www.tandfonline.com · 2027-01-02 12:04 CST · 链接核验失败</small></span></li>
+<li><span class="tag">新期次</span> <strong>IEEE Intelligent Systems</strong> — claim 2026-V41-I6，正式论文 10 篇（归期 3）。IEEE Xplore 官方最新期次页确认 2026-V41-I6（Vol. 41 No. 6, Nov.-Dec. 2026, isnumber=11873798）完整上线；32 条目录记录中筛选 10 篇正式学术/专题文章并获取 100% 官方全文摘要，其中 3 篇由 Early Access 正式归期；另于 CSDL Preprints 登记 1 篇新网络首发（10.1109/MIS.202 核查时间 2027-01-02 12:04 CST。 <span class="evidence"><a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9670" rel="noopener noreferrer">官方期次目录</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 一级证据</small></span> <span class="evidence"><a href="https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=11873798&amp;punumber=9670" rel="noopener noreferrer">官方期次目录</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 一级证据</small></span></li>
+</ul>
+</section>
+<section id="task-ROUTINE-20270102-G02"><h2>扫描任务</h2><div class="table-wrap"><table><caption>本次扫描任务</caption><thead><tr><th scope="col">Task_ID</th><th scope="col">Task_Type</th><th scope="col">Coverage_Month</th><th scope="col">Scheduled_Date</th><th scope="col">组号</th><th scope="col">执行顺序</th><th scope="col">Run_Mode</th><th scope="col">实际执行时间</th><th scope="col">状态</th><th scope="col">失败原因</th></tr></thead><tbody><tr><td>ROUTINE-20270102-G02</td><td>ROUTINE</td><td>2027-01</td><td>2027-01-02</td><td>2</td><td>1</td><td>CURRENT</td><td>2027-01-02T12:04:15+08:00</td><td>已扫描</td><td>无</td></tr></tbody></table></div></section>
+<section id="overview"><h2>期刊总览</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">期刊</th><th scope="col">本期结论</th><th scope="col">新完整期</th><th scope="col">正式论文</th><th scope="col">归期</th><th scope="col">差异</th><th scope="col">网络首发</th><th scope="col">源健康</th><th scope="col">结果</th></tr></thead>
+<tbody>
+<tr><td>REG-002<br><strong>测绘学报</strong></td><td>官方平台 xb.sinomaps.com（home/current/showNewArticle）在 curl HTTP/2、HTTP/1.1 及 Playwright 下均连接重置/关闭（ERR_CONNECTION_CLOSED / B</td><td>N/A</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_CONNECTION_CLOSED</code></td><td>DEGRADED</td></tr><tr><td>REG-032<br><strong>Annals of GIS</strong></td><td>官方 Taylor &amp; Francis 目录页（/toc/tagi20/current、/32/4、showAxaArticles）在 curl 与 Playwright 下均返回 HTTP 403 Cloudflare 质询，不满足完整期</td><td>N/A</td><td>0</td><td>0</td><td>0</td><td>1</td><td><code>OFFICIAL_403_CLOUDFLARE</code></td><td>DEGRADED</td></tr><tr><td>REG-062<br><strong>IEEE Intelligent Systems</strong></td><td>claim 2026-V41-I6（10 篇，归期 3）；网络首发新登记 1 条</td><td>1</td><td>10</td><td>3</td><td>0</td><td>1</td><td><code>OFFICIAL_PAGE_OK</code></td><td>COMPLETED</td></tr><tr><td>REG-092<br><strong>Journal of Statistical Software</strong></td><td>保持已见表 2026-V117-I8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td><code>OFFICIAL_PAGE_OK</code></td><td>COMPLETED</td></tr>
+</tbody></table></div></section>
+<section id="daily-summary"><h2>每日摘要图</h2><img src="assets/2027-01-02_GIS-AI期刊每日摘要_第2组.png" width="1600" height="900" alt="第2组每日摘要图：4种正式期刊，有更新2，新完整期1，正式论文10，网络首发2，降级2"><div class="table-wrap"><table><caption>每日摘要图对应计数</caption><thead><tr><th scope="col">已检查正式期刊</th><th scope="col">有更新期刊</th><th scope="col">已确认新完整期</th><th scope="col">正式论文</th><th scope="col">网络首发</th><th scope="col">降级期刊</th><th scope="col">重复抑制</th></tr></thead><tbody><tr><td>4</td><td>2</td><td>1</td><td>10</td><td>2</td><td>2</td><td>28</td></tr></tbody></table></div></section>
+<section id="formal"><h2>完整期次</h2>
+<section class="issue" id="issue-REG-062-79026ffd2dea"><h3>IEEE Intelligent Systems · 2026-V41-I6 · 正式 10 篇；其中归期 3 篇</h3>
+<p>IEEE Xplore 官方最新期次页（punumber=9670, isnumber=11873798）返回 HTTP 200，确认 Volume 41 Issue 6（Nov.-Dec. 2026）完整目录共 32 条官方记录，含 10 篇具作者与摘要的正式学术/专题文章（其余 22 条为封面、刊头、目录页及单页广告/通告，不计入论文卡片）；与 Crossref V41-I6 30 条记录比对无遗漏。其中 3 篇此前已登记为 Early Access，本轮正式归期。 <span class="evidence"><a href="https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=11873798&amp;punumber=9670" rel="noopener noreferrer">官方期次目录</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 一级证据</small></span></p>
+<article class="paper" id="REG-062-V41-I6-001">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Is Recursive Self-Improvement Safe?: How about: We don’t even understand the risks</h3>
+<p>Vincent Conitzer</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3752248</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873854/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3752248" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Is Recursive Self-Improvement Safe?: How about: We don’t even understand the risks</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3752248 · 摘要来源：已核验来源</p><p class="abstract-body">The phrase “recursive self-improvement” (RSI) refers to the idea of an artificial intelligence (AI) system designing and creating another, better AI system, which in turn designs and creates an even better one, and so on. While the idea has a long history, it has always been an abstract, futuristic idea, until recently. Today’s frontier AI has attained a set of abilities, including in programming, mathematics, research, tool use, and working coherently over extended periods of time, that make RSI seem plausible. AI companies are starting to pursue it, but many of the involved people are also expressing concerns, asking whether humanity should really set this in motion and under what conditions. I will discuss the situation, argue that we do not even have clear frameworks for thinking about the likely outcomes of RSI, and do a quick game-theoretic analysis of how to choose whether to initiate RSI when another party is making the same choice.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873854/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-002">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>From Textual Gradients to Trustworthy Self-Improving Artificial Intelligence</h3>
+<p>Sheng Liu</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3751377</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873852/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3751377" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>From Textual Gradients to Trustworthy Self-Improving Artificial Intelligence</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3751377 · 摘要来源：已核验来源</p><p class="abstract-body">Artificial intelligence (AI) systems are built from interacting components rather than a single model. They retrieve information, execute code, call tools, maintain memory, and coordinate among agents. This creates a new optimization problem: when a system fails, what needs to change may be a prompt, a plan, a reasoning strategy, or interactions between modules. Approaches like TextGrad suggest that natural-language feedback can provide an optimization interface, communicating what went wrong, where the failure occurred, and what should change. This opens a path toward improving AI systems and systems that iteratively improve themselves. Yet self-improvement introduces a bottleneck: generating candidate improvements may become easier than determining whether they are genuine. For real-world problems, evaluation itself becomes part of the problem. The future of self-improving AI will depend not only on generating feedback, but also on reliably verifying, auditing, and consolidating improvements. Simulation and world models may enable faster, more grounded evaluation.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873852/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-003">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Does Artificial Intelligence Reason?</h3>
+<p>Francesca Rossi</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3750628</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873848/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3750628" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Does Artificial Intelligence Reason?</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3750628 · 摘要来源：已核验来源</p><p class="abstract-body">Reasoning is a process, not the result of a process. In this article I discuss why that distinction matters for how we evaluate, build, and trust artificial intelligence systems.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873848/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-004">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Advances in Causal Representation Learning: Settings, Principles, and Methodology</h3>
+<p>Kun Zhang; Xinshuai Dong; Yujia Zheng; Xiangchen Song; Jiaqi Sun; Shaoan Xie; Zijian Li; Guangyi Chen</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3728544</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873870/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3728544" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Advances in Causal Representation Learning: Settings, Principles, and Methodology</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3728544 · 摘要来源：已核验来源</p><p class="abstract-body">Causality is a core pillar of science and engineering, and it is also transforming how we approach modern machine learning and artificial intelligence, especially by learning and leveraging hidden variables and their relations. Uncovering the causal process underlying observed data naturally helps us answer “why ” and “what if” questions, guide optimal decision making, and enable adaptive prediction. In many scenarios, observed variables, such as image pixels and questionnaire responses, are often merely manifestations of the underlying hidden causal variables rather than being causal variables themselves. Causal representation learning (CRL) aims to reveal the underlying hidden causal variables and their relations, usually from purely observational data. In this article, we consider various CRL settings and investigate the assumptions under which CRL is possible with identifiability guarantees. We further discuss how identifiable CRL can directly benefit applications in psychometric studies, neuroscience, health care, and generative artificial intelligence, including image generation and editing, large language model knowledge representation, and extrapolative data generation.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873870/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-005">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Intelligent Agents and The White House Accord on Super Intelligence: Implications, Applications, and Extensions</h3>
+<p>Daniel E. O’Leary</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3752396</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873842/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3752396" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Intelligent Agents and The White House Accord on Super Intelligence: Implications, Applications, and Extensions</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3752396 · 摘要来源：已核验来源</p><p class="abstract-body">Recent reports described intelligent agent experiments that have resulted in unexpected or unwanted activities and behavior. Those agents also are finding major limitations in the digital security world. These reports underscore the call by the President of the United States and frontier AI firm executives for organizations to establish controls governing “super intelligence.” However, other enterprises also are increasingly experimenting with, building, and deploying intelligent agents across organizational processes. Thus, this article extends that call for controls beyond frontier enterprises that build and deploy agents, to any enterprise building and using intelligent agents, and to those organizations responsible for the digital assets with which intelligent agents interact. The article also reviews recent developments involving apparently rogue agents, examines some of the associated control issues, and considers their implications for both agent developers and the broader digital environment, including emerging issues in security.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873842/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-006">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>NTEWS++: A Large Language Models-Enabled Framework to Predict Terror Attacks</h3>
+<p>Valerio La Gatta; Marco Postiglione; Lirika Sola; V.S. Subrahmanian</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3737764</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873862/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3737764" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>NTEWS++: A Large Language Models-Enabled Framework to Predict Terror Attacks</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3737764 · 摘要来源：已核验来源</p><p class="abstract-body">Terrorist groups are destroying the lives of millions, especially in Africa and Asia. Although the ability to forecast terror attacks has been studied previously, the ability to do so early has been severely understudied. Human coding of features used in attack prediction typically take months, making predictions too late to be useful. The Northwestern Terror Early Warning System (NTEWS) has generated monthly forecast reports for six major terror groups since October 2024; it currently has more than 110 subscribers from around the world. We propose NTEWS++, a novel prediction architecture and early warning system that combines trajectories of variables, involves cross learning across terror groups, estimates multi-horizon attack probabilities via Monte Carlo rollouts, and leverages large language models (LLMs). Using data about four major, active terror groups collected over a 15-plus year period, NTEWS++ provides four statistically rigorous findings: 1) using LLM-based coding of 83 features per group enables us to forecast to common types of attacks per group over six time windows with the same accuracy of human coding, except that these forecasts can be made significantly sooner than human-coding methods; 2) the five LLMs used for feature extraction all yield approximately similar predictive performance; 3) no single LLM emerges as the best feature extractor because the ranking flips with the metric: DeepSeek gives the best recall of all coders but the worst area under the curve, while Gemma-27B is the strongest LLM on precision and the weakest on recall; and 4) NTEWS++ outperforms the NTEWS prediction models in terms of predictive performance.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873862/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-007">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Integrating Trust and QoS for IoT Service Composition</h3>
+<p>Lidia Fotia; Fabrizio Messina; Domenico Rosaci; Giuseppe M. L. Sarnè</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3728837</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11673833/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3728837" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Integrating Trust and QoS for IoT Service Composition</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3728837 · 摘要来源：已核验来源</p><p class="abstract-body">Complex and scalable Internet of Things (IoT) services increasingly rely on collaborative agreements across multicloud and edge–cloud environments. Such cooperation enables the dynamic composition of service workflows by leveraging both local and external resources, thus addressing the variability and surge in data traffic and computational demand typical of IoT scenarios. In this article, we propose a trust-based model for dynamic IoT service composition that integrates system-level quality-of-service (QoS) metrics, operational costs, and user-generated feedback. The approach combines graph-based QoS prediction with trust-driven feedback aggregation and cost-aware heuristics, enabling more informed and adaptive service selection. A qualitative comparison with existing approaches highlights how the proposed model addresses key limitations in current solutions by jointly considering trust, QoS, and cost in a unified framework. Simulation-based experiments demonstrate that the proposed approach improves the reliability and responsiveness of service orchestration in heterogeneous IoT environments.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11673833/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-008">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Large Language Model-Powered Swarms: A New Frontier or a Conceptual Stretch?</h3>
+<p>Muhammad Atta Ur Rahman; Melanie Schranz; Samira Hayat</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3728883</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11673795/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3728883" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Large Language Model-Powered Swarms: A New Frontier or a Conceptual Stretch?</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3728883 · 摘要来源：已核验来源</p><p class="abstract-body">Swarm intelligence describes how simple, decentralized agents can collectively produce complex behaviors. Recently, the concept of swarming has been extended to large language model (LLM)-powered systems, such as OpenAI’s Swarm (OAS) framework, where agents coordinate through natural language prompts. This article evaluates whether such systems capture the fundamental principles of classical swarm intelligence: decentralization, simplicity, emergence, and scalability. Using OAS, we implement and compare classical and LLM-based versions of two well-established swarm algorithms: Boids and Ant Colony Optimization. Results indicate that while LLM-powered swarms can emulate swarm-like dynamics, they are constrained by substantial computational overhead. For instance, our LLM-based Boids simulation required roughly 300· more computation time than its classical counterpart, highlighting current limitations in applying LLM-driven swarms to real-time systems.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11673795/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-009">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>From Words to Bug Identification: An NLP-Driven Approach for Linking User Reviews to Java Methods in Mobile Applications</h3>
+<p>Nesrine Mansouri; Makram Soui; Marouane Kessentini</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>KNOWN_PREPUBLICATION</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3749179</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11783307/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3749179" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>From Words to Bug Identification: An NLP-Driven Approach for Linking User Reviews to Java Methods in Mobile Applications</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3749179 · 摘要来源：已核验来源</p><p class="abstract-body">Every day, hundreds of users submit reviews on mobile apps, sharing their preferences and areas of dissatisfaction. These reviews provide valuable insights into user needs, bug reports, and expectations. In this study, we aim to mine user reviews to identify potential bugs in mobile apps and determine the Java methods likely responsible for issues highlighted in user feedback. We deploy a multistage natural language processing pipeline to preprocess reviews, calculate their polarity, and retain negative ones. Reviews are clustered using BERT and K-means, followed by calculating cosine similarity with embeddings extracted from Java methods using RoBERTa. The Java method with the highest similarity score is identified as the one requiring fix. The quantitative and qualitative studies were conducted on 44,683 user reviews of 10 open-source mobile apps. The obtained results confirm the efficiency of the proposed approach in extracting the Java methods that need to be inspected based on user feedback.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11783307/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+<article class="paper" id="REG-062-V41-I6-010">
+<p class="kicker">IEEE Intelligent Systems · FORMAL_ISSUE</p>
+<h3>Neurosymbolic Digital Twins for Human–Artificial Intelligence Collaboration: A Position on Actionable Reconciliation in Weight Space</h3>
+<p>Stylianos Loukas Vasileiou; William Yeoh</p>
+<dl>
+<div><dt>卷期</dt><dd>V41 · I6</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3754224</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873869/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3754224" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>Neurosymbolic Digital Twins for Human–Artificial Intelligence Collaboration: A Position on Actionable Reconciliation in Weight Space</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3754224 · 摘要来源：已核验来源</p><p class="abstract-body">Human–artificial intelligence (AI) collaboration depends on how well an AI system models the human it works with. While symbolic human models, such as those in model reconciliation, make a human’s understanding explicit so that updates can be stated as explanations, they may capture what a human knows better than how they reason. Neural models can learn such patterns from behavior, but their contents are harder to inspect and cannot be easily expressed as facts or rules. We propose actionable weight-space reconciliation, in which a personalized neurosymbolic digital twin would pair the two to offset each other’s limitations. Building on recent advances in weight-space programming, an AI system could edit the neural model’s weights, guided by the symbolic model, to simulate desirable changes in the human’s understanding. We argue that such changes should count only if a feasible explanation, demonstration, or other intervention could induce them, and we outline a research agenda for this vision of adaptive human–AI collaboration.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11873869/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="delta"><h2>差异复核</h2>
+<p>本批无已见表期次差异复核（已核查，0 项）。</p>
+</section>
+<section id="online-first"><h2>网络首发</h2>
+<section class="issue" id="online-first-reg-032"><h3>Annals of GIS · 网络首发 1 条</h3>
+<p>通过官方 RSS 与 Crossref 发现 2026-V32-I4 新增 1 篇论文，因官网 Cloudflare 403 暂未验证完整期目录，仅登记先导发现。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-032-OF-001">
+<p class="kicker">Annals of GIS · ONLINE_FIRST</p>
+<h3>Measuring urban congestion using origin-destination travel times and road-segment traffic levels: evidence from Nairobi</h3>
+<p>Robert Marty; Sveta Milusheva</p>
+<dl>
+<div><dt>卷期</dt><dd>V32 · I4</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1080/19475683.2026.2751812</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/19475683.2026.2751812" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1080/19475683.2026.2751812" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（暂无）</summary><p class="kicker">论文题名</p><p><strong>Measuring urban congestion using origin-destination travel times and road-segment traffic levels: evidence from Nairobi</strong></p><p class="abstract-meta">期刊：Annals of GIS · DOI：10.1080/19475683.2026.2751812</p><p class="abstract-missing">本条暂无已入库或可核验摘要；题名与元数据见上。</p><p class="abstract-meta"><span class="evidence"><a href="https://www.tandfonline.com/doi/full/10.1080/19475683.2026.2751812" rel="noopener noreferrer">官方论文页面</a><small>www.tandfonline.com · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+<section class="issue" id="online-first-reg-062"><h3>IEEE Intelligent Systems · 网络首发 1 条</h3>
+<p>CSDL Preprints 新增 1 篇 Early Access（From Wellbeing to Wholebeing），已补齐 IEEE Xplore 官方摘要。 题名与摘要见下方卡片。</p>
+<article class="paper" id="REG-062-OF-001">
+<p class="kicker">IEEE Intelligent Systems · ONLINE_FIRST</p>
+<h3>From Wellbeing to Wholebeing</h3>
+<p>Balsam Alkouz; Osama Amin; Basem Shihada</p>
+<dl>
+<div><dt>卷期</dt><dd>V · I—</dd></div>
+<div><dt>门控</dt><dd>NEW_ARTICLE</dd></div>
+<div><dt>DOI</dt><dd>10.1109/mis.2026.3763023</dd></div>
+<div><dt>证据层级</dt><dd>METADATA</dd></div>
+</dl><p>
+<span class="evidence"><a href="https://ieeexplore.ieee.org/document/11844190/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 2027-01-02 12:04 CST · 论文身份与出版状态证据</small></span>
+<span class="evidence"><a href="https://doi.org/10.1109/mis.2026.3763023" rel="noopener noreferrer">DOI</a><small>doi.org · 2027-01-02 12:04 CST · 规范化论文身份</small></span>
+</p>
+<details class="abstract-drawer"><summary>摘要（可展开，供朗读/NotebookLM）</summary><p class="kicker">论文题名</p><p><strong>From Wellbeing to Wholebeing</strong></p><p class="abstract-meta">期刊：IEEE Intelligent Systems · DOI：10.1109/mis.2026.3763023 · 摘要来源：已核验来源</p><p class="abstract-body">Human and Wellbeing Digital Twins have predominantly focused on physical and mental health, overlooking the broader interdependent dimensions that define human flourishing. This article advocates for an expanded framework—‘Wholebeing’—spanning multiple interconnected life domains, and proposes a computational model for Wholebeing Digital Twins (WhDTs) that dynamically prioritizes these domains and captures their inter-domain links to deliver a holistic, context-aware, and personalized representation of wellbeing. By moving beyond siloed metrics, WhDTs enable concrete use cases such as proactive student wellbeing monitoring on smart campuses, workforce wellbeing assessment in workplaces, context-aware diagnostics in healthcare, and non-intrusive multi-domain monitoring for aging populations.</p><p class="abstract-meta"><span class="evidence"><a href="https://ieeexplore.ieee.org/document/11844190/" rel="noopener noreferrer">官方论文页面</a><small>ieeexplore.ieee.org · 论文页面</small></span></p></details>
+<p class="back"><a href="#top">返回页首</a></p></article>
+</section>
+</section>
+<section id="corrections"><h2>勘误与撤稿</h2>
+<p>本批新登记条目中未见新的勘误或撤稿公告（计数 0）。</p>
+</section>
+<section id="themes"><h2>主题与阅读路线</h2>
+<p>以下仅根据已取得的题名与摘要做浏览提示；不补充未出现的方法、数据、结果或创新点。</p>
+<ul>
+<li><strong>测绘学报</strong>：官方目录未完整取得，基线/已见表 2026-V55-I6 保持，本批无新题名可提示。</li><li><strong>Annals of GIS</strong>：官方目录页未取得，基线/已见表 2026-V32-I3 保持；RSS / Crossref 发现源新登记网络首发/在编 1 条，题名见网络首发卡片，不作为完整期证据。</li><li><strong>IEEE Intelligent Systems</strong>：新完整期 2026-V41-I6，具体题名与摘要见完整期次卡片；网络首发新登记 1 条。</li><li><strong>Journal of Statistical Software</strong>：已见表 2026-V117-I8 保持；网络首发新登记 0 条。</li>
+</ul></section>
+<section id="health"><h2>数据源健康</h2>
+<ul>
+<li>测绘学报（REG-002）：官方平台 xb.sinomaps.com（home/current/showNewArticle）在 curl HTTP/2、HTTP/1.1 及 Playwright 下均连接重置/关闭（ERR_CONNECTION_CLOSED / Broken pipe）；rhhz 镜像仅返回静态顶部导航栏（home.htm 404），Crossref ISSN 1001-1595 返回 404。如实降级并保持 retry_flag=true，不推进期次。 源健康 <code>OFFICIAL_CONNECTION_CLOSED</code>，结果 DEGRADED。</li><li>Annals of GIS（REG-032）：官方 Taylor &amp; Francis 目录页（/toc/tagi20/current、/32/4、showAxaArticles）在 curl 与 Playwright 下均返回 HTTP 403 Cloudflare 质询，不满足完整期官方目录证据要求，不 claim 2026-V32-I4。RSS（13 条）与 Crossref（12 条）显示 2026-V32-I4 新增 1 篇未登记论文（10.1080/19475683.2026.2751812），仅作先导发现登记，并抑制 20 篇已入账重复记录。 源健康 <code>OFFICIAL_403_CLOUDFLARE</code>，结果 DEGRADED。</li><li>IEEE Intelligent Systems（REG-062）：IEEE Xplore 官方最新期次页确认 2026-V41-I6（Vol. 41 No. 6, Nov.-Dec. 2026, isnumber=11873798）完整上线；32 条目录记录中筛选 10 篇正式学术/专题文章并获取 100% 官方全文摘要，其中 3 篇由 Early Access 正式归期；另于 CSDL Preprints 登记 1 篇新网络首发（10.1109/MIS.2026.3763023，含官方摘要）。 源健康 <code>OFFICIAL_PAGE_OK</code>，结果 COMPLETED。</li><li>Journal of Statistical Software（REG-092）：官方归档与 Volume 117 目录页（HTTP 200）及 Atom 源确认最新仍为 v117i01–v117i08（8 篇单文单期），v118 尚未发布（重定向至登录页），与已简报期次 2026-V117-I8 一致，无新增。 源健康 <code>OFFICIAL_PAGE_OK</code>，结果 COMPLETED。</li><li>有界对账 4 项（limit=4，newly_enqueued=0）：REG-048 job 74（PENDING，due_on=2026-08-18）、REG-078 job 88（PENDING，due_on=2026-08-18）、REG-019 job 60（PENDING，due_on=2026-08-19）、REG-017 job 58（FAILED_RETRYABLE，due_on=2026-08-13）。例外复核不替代当天第 2 组任务。本轮选取 4 个非本组历史到期任务（REG-048、REG-078、REG-019、REG-017），已核对各任务账本最近期次与当前来源可达性；不越界 claim 非本组期次，全部保持原开放状态待所属轮检组处理。</li><li>漏扫对账：开工时 publication_queue 开放项为 0；schedule_reconciled_through 已至 2027-01-01，从次日到昨天的区间为空，无缺失的 31 日审计。本日为第 2 组例行扫描；本地提交成功后 active_month 保持 2027-01、current_cycle 保持 9，next_group=3，并将 schedule_reconciled_through 推进到 2027-01-02。</li><li><details><summary>逐项来源访问记录</summary><div class="table-wrap"><table><caption>本次来源访问记录</caption><thead><tr><th scope="col">来源编号</th><th scope="col">来源</th><th scope="col">证据角色</th><th scope="col">访问结果</th><th scope="col">核查时间</th></tr></thead><tbody><tr><td>REG-002</td><td><a href="https://xb.sinomaps.com/CN/1001-1595/home.shtml" rel="noopener noreferrer">测绘学报官方首页</a> xb.sinomaps.com</td><td>官方目录</td><td>连接失败；验证页</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-002</td><td><a href="https://html.rhhz.net/chxb/html/top.htm" rel="noopener noreferrer">测绘学报 rhhz 镜像</a> html.rhhz.net</td><td>官方目录</td><td>HTTP 200；验证页</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-032</td><td><a href="https://www.tandfonline.com/toc/tagi20/current" rel="noopener noreferrer">Annals of GIS 官方当期页</a> www.tandfonline.com</td><td>官方目录</td><td>HTTP 403；验证页</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-032</td><td><a href="https://www.tandfonline.com/action/showFeed?feed=rss&amp;jc=tagi20&amp;type=etoc" rel="noopener noreferrer">Annals of GIS 官方 eTOC RSS</a> www.tandfonline.com</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-032</td><td><a href="https://api.crossref.org/journals/1947-5683/works?sort=published&amp;order=desc&amp;rows=30" rel="noopener noreferrer">Annals of GIS Crossref API</a> api.crossref.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-062</td><td><a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9670" rel="noopener noreferrer">IEEE Intelligent Systems IEEE Xplore 最新期次页</a> ieeexplore.ieee.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-062</td><td><a href="https://www.computer.org/csdl/magazine/ex/preprints" rel="noopener noreferrer">IEEE Intelligent Systems CSDL Preprints</a> www.computer.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-062</td><td><a href="https://api.crossref.org/journals/1541-1672/works?sort=published&amp;order=desc&amp;rows=30" rel="noopener noreferrer">IEEE Intelligent Systems Crossref API</a> api.crossref.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-092</td><td><a href="https://www.jstatsoft.org/issue/view/v117" rel="noopener noreferrer">JSS Volume 117 官方目录页</a> www.jstatsoft.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-092</td><td><a href="https://www.jstatsoft.org/issue/archive" rel="noopener noreferrer">JSS 官方归档页</a> www.jstatsoft.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr><tr><td>REG-092</td><td><a href="https://www.jstatsoft.org/atom" rel="noopener noreferrer">JSS 官方 Atom 源</a> www.jstatsoft.org</td><td>官方目录</td><td>HTTP 200</td><td>2027-01-02T12:04:15+08:00</td></tr></tbody></table></div></details></li>
+</ul></section>
+<section id="audit"><h2>证据与审计信息</h2>
+<details open><summary>运行标识与计数</summary>
+<ul>
+<li>Run ID：<code>1690dcc0-af19-4e7d-8b89-16b9d1453513</code></li>
+<li>Commit ID：<code>DAILY-20270102-120415-1690dcc0</code></li>
+<li>Brief ID：<code>DAILY-20270102</code></li>
+<li>去重抑制：28 · 增量复核：0 · 对账任务：4 · 官方源失败计数：2 · 降级期刊：2 · 勘误撤稿：0</li>
+<li>正式期刊：REG-002、REG-032、REG-062、REG-092 · 本批 claim REG-062:2026-V41-I6</li>
+<li>下一次计划扫描日：2027-01-03（第 3 组）· 扫前 health --strict PASS · next_group 在本地提交成功后应为 3</li>
+<li>摘要抽屉：共享渲染器=ON · 正式论文摘要 10/10 · 网络首发摘要 1/2</li>
+</ul></details>
+<p><img src="assets/2027-01-02_GIS-AI期刊每日摘要_第2组.png" width="1600" height="900" alt="第2组每日摘要图：4刊，有更新2，新完整期1，正式论文10，归期3，网络首发2，降级2，重复抑制28"></p>
+</section>
+</main>
+</body>
+</html>

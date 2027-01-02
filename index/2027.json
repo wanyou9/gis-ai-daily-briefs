@@ -1,9 +1,9 @@
 {
-  "brief_count": 1,
+  "brief_count": 2,
   "level": "YEAR",
   "months": [
     {
-      "brief_count": 1,
+      "brief_count": 2,
       "index": "2027/01/index.html",
       "manifest": "index/2027/01.json",
       "month": "01",
@@ -13,6 +13,6 @@
   ],
   "schema_version": "2.1",
   "timezone": "Asia/Shanghai",
-  "updated_date": "2027-01-01",
+  "updated_date": "2027-01-02",
   "year": 2027
 }
